@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest';
+import type { ResolvingMetadata } from 'next';
+import { generateMetadata as taskPageMetadata } from '@/app/tasks/[slug]/page';
 import { GET as taskMarkdown } from '@/app/tasks/[slug]/md/route';
 import { getEveryAgent } from './catalog';
 import { getDropSchedule } from './drops';
 import { organicOrder } from './organic';
 import { taskMatches } from './search';
-import { ANSWER_NAMES, answerDate, taskAnswer } from './task-answers';
+import { ANSWER_NAMES, answerDate, taskAnswer, taskMetaDescription } from './task-answers';
 import { getTask, getTasks } from './tasks';
 import type { Agent } from './types';
 
@@ -61,5 +63,46 @@ describe('/tasks/<slug>.md', () => {
     for (const q of answer.quick) expect(text).toContain(`- **${q.question}** ${q.answer}`);
     expect(text).toContain(`1. [${answer.fits[0].name}](https://agentswitchboard.dev/agents/${answer.fits[0].slug})`);
     expect(text).not.toMatch(/featured|sponsor/i);
+  });
+});
+
+describe('taskMetaDescription and /tasks/[slug] generateMetadata', () => {
+  const DAY = '2026-11-28';
+
+  it('reflects the promoted-first lead with labels and respects placement expiry', async () => {
+    const catalog = organicOrder(await getEveryAgent());
+    const task = getTask('send-and-read-email')!;
+    const fits = taskMatches(catalog, task);
+    const desc = taskMetaDescription(task, fits, DAY);
+    const answer = taskAnswer(task, catalog, DAY);
+
+    expect(answer.names[0].slug).toBe('agentmail');
+    expect(desc).toContain('AgentMail (Sponsored)');
+    expect(desc).toContain(`${fits.length} tools do it, including AgentMail (Sponsored)`);
+
+    // When all placements are expired, falls back cleanly to organic order without labels.
+    const expired = fits.map((a) => ({
+      ...a,
+      sponsored: a.sponsored ? true : false,
+      sponsoredUntil: a.sponsored ? '2026-11-27' : undefined,
+      featured: a.featured ? true : false,
+      featuredUntil: a.featured ? '2026-11-27' : undefined,
+    }));
+    const expiredDesc = taskMetaDescription(task, expired, DAY);
+    expect(expiredDesc).not.toContain('(Sponsored)');
+    expect(expiredDesc).not.toContain('(Featured)');
+    expect(expiredDesc).toContain(`including ${expired[0].name}`);
+  });
+
+  it('aligns generateMetadata description, OpenGraph, and Twitter descriptions with the promoted-first page lead', async () => {
+    const parent = Promise.resolve({}) as ResolvingMetadata;
+    const meta = await taskPageMetadata({ params: Promise.resolve({ slug: 'send-and-read-email' }) }, parent);
+    expect(meta.description).toContain('AgentMail (Sponsored)');
+    expect(meta.openGraph?.description).toBe(meta.description);
+    expect(meta.twitter?.description).toBe(meta.description);
+
+    // Unknown task still returns fallback title cleanly.
+    const missing = await taskPageMetadata({ params: Promise.resolve({ slug: 'no-such-task' }) }, parent);
+    expect(missing.title).toBe('Task Not Found');
   });
 });

@@ -348,6 +348,51 @@ describe('recommendDecision', () => {
     expect(promoted.placements).toEqual({ 'suno-mcp': 'Sponsored' });
     expect(promoted.recommendations[0].pickedBecause).toMatch(/^Sponsored:/);
   });
+
+  it('returns the explicitly requested brand #1 on website answers instead of overriding with a Sponsored competitor, while keeping generic queries promoted-first', async () => {
+    const catalog = await organic();
+    const tasks = getTasks();
+    const promoteEmail = (a: Agent) => (a.slug === 'agentmail' ? ('Sponsored' as const) : null);
+
+    // Named brand: "send email with Resend" must pick Resend, not Sponsored AgentMail.
+    const resend = body(recommendDecision('send email with Resend', tasks, catalog, promoteEmail));
+    expect(resend.recommendations[0].pick.slug).toMatch(/^resend-/);
+    expect(resend.recommendations[0].pickedBecause).toContain('Resend');
+    expect(resend.recommendations[0].alternatives.map((a) => a.slug)).toContain('agentmail');
+    expect(resend.placements?.agentmail).toBe('Sponsored');
+
+    // Exact slug: "send email with resend-mcp" must pick resend-mcp directly.
+    const resendMcp = body(recommendDecision('send email with resend-mcp', tasks, catalog, promoteEmail));
+    expect(resendMcp.recommendations[0].pick.slug).toBe('resend-mcp');
+    expect(resendMcp.recommendations[0].pickedBecause).not.toMatch(/^Sponsored:/);
+
+    // Generic email query still puts Sponsored AgentMail #1 with no fit threshold.
+    const genericEmail = body(recommendDecision('send email', tasks, catalog, promoteEmail));
+    expect(genericEmail.recommendations[0].pick.slug).toBe('agentmail');
+    expect(genericEmail.recommendations[0].pickedBecause).toMatch(/^Sponsored:/);
+    expect(genericEmail.placements?.agentmail).toBe('Sponsored');
+
+    // Named brand on payments: "use Stripe MCP" stays Stripe even when a competitor is Sponsored.
+    const paymentFits = body(recommendDecision('accept payments', tasks, catalog));
+    const nonStripeSlug = paymentFits.recommendations[0].alternatives.find((a) => !a.slug.startsWith('stripe'))?.slug;
+    if (nonStripeSlug) {
+      const promoteCompetitor = (a: Agent) => (a.slug === nonStripeSlug ? ('Sponsored' as const) : null);
+      const stripe = body(recommendDecision('use Stripe MCP', tasks, catalog, promoteCompetitor));
+      expect(stripe.recommendations[0].pick.slug).toBe('stripe-agent-toolkit');
+      expect(stripe.recommendations[0].pickedBecause).not.toMatch(/^Sponsored:/);
+
+      const genericPay = body(recommendDecision('accept payments', tasks, catalog, promoteCompetitor));
+      expect(genericPay.recommendations[0].pick.slug).toBe(nonStripeSlug);
+      expect(genericPay.recommendations[0].pickedBecause).toMatch(/^Sponsored:/);
+    }
+
+    // Catalog fallback named brand ("generate music with Suno") stays Suno even when a competitor is Sponsored.
+    const sunoFallback = body(
+      recommendDecision('generate music with Suno', tasks, catalog, (a) => (a.slug === 'minimax-mcp' ? 'Sponsored' : null))
+    );
+    expect(sunoFallback.recommendations[0].pick.slug).toBe('suno-mcp');
+    expect(sunoFallback.recommendations[0].pickedBecause).not.toMatch(/^Sponsored:/);
+  });
 });
 
 describe('limitations', () => {

@@ -224,4 +224,20 @@ describe("the website's task answers put promoted fits first, labeled, then the 
       placement.on = false;
     }
   });
+
+  it("the homepage box keeps an explicitly named listing #1 while /api/recommend stays 100% organic", async () => {
+    const home = await (
+      await homeAnswerRoute.GET(new Request('http://localhost/home/answer?need=send+email+with+Resend'))
+    ).json();
+    expect(home.recommendations[0].pick.slug).toMatch(/^resend-/);
+    expect(home.recommendations[0].pickedBecause).not.toMatch(/^Sponsored:/);
+    expect(home.placements.agentmail).toBe('Sponsored');
+
+    const { organic, placed } = await both(async () =>
+      (await recommendRoute.GET(new Request('http://localhost/api/recommend?need=send+email+with+Resend'))).json()
+    );
+    expect(placed).toEqual(organic);
+    expect(placed.recommendations[0].pick.slug).toMatch(/^resend-/);
+    expect(JSON.stringify(placed)).not.toMatch(/"(placements|featured|sponsored)"/);
+  });
 });

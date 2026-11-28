@@ -21,7 +21,17 @@ import {
 } from './compare';
 import { COMPARE_MAX, compareHref } from './compare-link';
 import { BASE_URL } from './env';
-import { asksOf, DOING, narrowed, OPERATOR_ALTERNATIVES, pickedBecause, putThrough, type OperatorPart } from './operator';
+import {
+  asksOf,
+  DOING,
+  isExactNamedListing,
+  isExplicitlyNamed,
+  narrowed,
+  OPERATOR_ALTERNATIVES,
+  pickedBecause,
+  putThrough,
+  type OperatorPart,
+} from './operator';
 import type { Promotion } from './promoted';
 import { decisionAgent } from './public-api';
 import { alternativeWhy, getAlternatives, MAX_ALTERNATIVES, MIN_ALTERNATIVES } from './related';
@@ -195,7 +205,7 @@ export const RECOMMEND_BASIS =
 
 /** RECOMMEND_BASIS as the website's homepage box answers: promoted listings first, labeled. */
 export const SITE_BASIS =
-  'Among the tools that do each need, Featured and Sponsored ones that have what the need asks for come first, labeled; ' +
+  'Among the tools that do each need, Featured and Sponsored ones that have what the need asks for come first, labeled (unless you name a specific listed tool); ' +
   'then the directory’s own matching rules pick, the same for every visitor and with no model.';
 
 const NEXT_STEP_LABEL: Record<BundleHow, string> = {
@@ -291,11 +301,21 @@ function catalogFallback(
   const { kept, met } = narrowed(matches, asksOf(wordsOf(text)), unmet, false, 'matching this');
   const has = (a: Agent) => met.every((ask) => ask.keeps(a));
   const placed = promote ? matches.filter((a) => promote(a) !== null && has(a)) : [];
-  const order = [...new Set([...placed, kept[0], ...matches.filter(has)])];
+  const exactMatch = promote ? kept.find((a) => isExactNamedListing(text, a)) : undefined;
+  const namedPick = promote
+    ? exactMatch ?? (kept[0] && isExplicitlyNamed(text, kept[0]) ? kept[0] : null)
+    : null;
+  const promotedLead = namedPick
+    ? placed.filter((a) => (exactMatch ? isExactNamedListing(text, a) : isExplicitlyNamed(text, a)))
+    : placed;
+  const promotedRest = namedPick ? placed.filter((a) => !promotedLead.includes(a)) : [];
+  const primary = namedPick ?? kept[0];
+  const order = [...new Set([...promotedLead, primary, ...promotedRest, ...matches.filter(has)])];
   const pick = order[0];
   if (!pick) return null;
 
-  const promoLabel = placed.includes(pick) ? promote?.(pick) : null;
+  const isPromotedPick = promotedLead.includes(pick) && !(namedPick !== null && pick === primary);
+  const promoLabel = isPromotedPick ? promote?.(pick) : null;
   const metList = met.map((ask) => ask.has);
   const pickedReason = promoLabel
     ? promotedBecause(promoLabel)

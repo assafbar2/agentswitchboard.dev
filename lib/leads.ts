@@ -11,7 +11,7 @@
 
 import { bucketClient, type ClientBucket } from './log';
 
-export type LeadKind = 'zero_results' | 'missing_tool' | 'unmatched_recommend';
+export type LeadKind = 'zero_results' | 'missing_tool' | 'unmatched_recommend' | 'sponsor_inquiry';
 export type LeadSurface = 'site' | 'rest' | 'mcp';
 
 /** next/headers' read-only headers are not a Headers instance, but have get(). */

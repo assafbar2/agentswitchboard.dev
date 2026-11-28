@@ -223,17 +223,17 @@ test.describe('/advertise, the manual sponsor flow', () => {
     const section = page.locator('main section[aria-labelledby="packages"]');
     await expect(section).not.toContainText('Contact for pricing');
     await expect(section).toContainText('come off the day the first paying sponsor goes live');
-    expect(await page.locator('main a[href*="stripe"], main a[href*="buy."], main form, main button').count()).toBe(0);
+    expect(await page.locator('main a[href*="stripe"], main a[href*="buy."]').count()).toBe(0);
   });
 
-  test('"Request a slot" opens a prefilled email to the maintainer', async ({ page }) => {
+  test('has the sponsor request intake form with manual review and no on-site payment', async ({ page }) => {
     await page.goto('/advertise');
-    const href = await page.getByRole('link', { name: /Request a slot/ }).getAttribute('href');
-    const url = new URL(href);
-    expect(url.protocol).toBe('mailto:');
-    expect(url.pathname).toBe('barnir@agentmail.to');
-    expect(url.searchParams.get('subject')).toBe('Sponsored slot request — Agent Switchboard');
-    expect(url.searchParams.get('body')).toContain('Package (1 week, 4 weeks, 12 weeks):');
+    const form = page.locator('main form');
+    await expect(form).toBeVisible();
+    await expect(form.getByLabel('Company or listing')).toBeVisible();
+    await expect(form.getByLabel('Work email')).toBeVisible();
+    await expect(form.getByLabel('Package')).toBeVisible();
+    await expect(form.getByRole('button', { name: 'Request a slot' })).toBeVisible();
   });
 
   test('/pro redirects to /advertise', async ({ request }) => {

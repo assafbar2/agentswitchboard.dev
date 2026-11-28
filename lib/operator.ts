@@ -44,6 +44,80 @@ const BUILT = new Set(['first', 'native', 'friendly', 'ready', 'powered', 'based
 /** Who a tool can be built for, as in "agent-first": these then tell, though alone they are filler. */
 const BUILT_FOR = new Set(['agent', 'agents', 'ai', 'llm', 'llms']);
 
+/** Generic trailing suffixes stripped from a listing's name to extract its core product/brand name. */
+const NAME_SUFFIX =
+  /(?:\s+(?:mcp\s+server|mcp|api|cli|sdk|agent\s+toolkit|agent|server|plugin|extension|toolkit|tool|bot))+$/i;
+
+/** Generic domain/platform words that never identify a specific brand on their own. */
+const NON_BRAND_WORDS = new Set([
+  'ai', 'agent', 'agents', 'llm', 'llms', 'mcp', 'api', 'cli', 'sdk',
+  'server', 'servers', 'tool', 'tools', 'toolkit', 'plugin', 'plugins',
+  'extension', 'extensions', 'bot', 'bots', 'app', 'apps', 'service', 'services',
+  'platform', 'platforms', 'cloud', 'web', 'code', 'data', 'search', 'mail',
+  'email', 'inbox', 'inboxes', 'mailbox', 'chat', 'voice', 'audio', 'video',
+  'image', 'images', 'music', 'doc', 'docs', 'document', 'documents', 'pdf',
+  'file', 'files', 'database', 'databases', 'sql', 'browser', 'payment', 'payments',
+  'calendar', 'task', 'tasks', 'memory', 'sandbox', 'official', 'free', 'open',
+  'source', 'pro', 'plus', 'remote', 'local', 'hosted', 'dev', 'studio', 'hub',
+]);
+
+const normalizeName = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+function containsWholePhrase(haystack: string, needle: string): boolean {
+  const h = ` ${normalizeName(haystack)} `;
+  const n = ` ${normalizeName(needle)} `;
+  return n.length > 2 && h.includes(n);
+}
+
+function isDistinctBrand(candidate: string, own: readonly string[]): boolean {
+  const normalized = normalizeName(candidate);
+  if (normalized.length < 2) return false;
+  const meaningful = wordsOf(normalized).filter(
+    (t) =>
+      t.length >= 2 &&
+      !REQUEST_FILLER.has(t) &&
+      !DOING.has(t) &&
+      !GENERIC.has(t) &&
+      !BUILT.has(t) &&
+      !NON_BRAND_WORDS.has(t) &&
+      !accessAlias(t) &&
+      !own.some((w) => sameWord(w, t))
+  );
+  return meaningful.length > 0;
+}
+
+/** True when `text` contains `agent`'s exact name or slug as a whole phrase (excluding generic-only names). */
+export function isExactNamedListing(text: string, agent: Agent, task?: Task | null): boolean {
+  const own = task ? ownWords(task) : [];
+  for (const cand of [agent.slug, agent.name]) {
+    if (isDistinctBrand(cand, own) && containsWholePhrase(text, cand)) return true;
+  }
+  return false;
+}
+
+/**
+ * True when `text` explicitly names `agent` — by exact slug/name, its core name
+ * without generic access suffixes (e.g. "Resend" for "Resend MCP", "Stripe" for
+ * "Stripe Agent Toolkit"), or its brand provider name when the listing is named
+ * after that brand (e.g. "Resend" for "Resend Inboxes"). Generic task/domain
+ * words never match.
+ */
+export function isExplicitlyNamed(text: string, agent: Agent, task?: Task | null): boolean {
+  if (isExactNamedListing(text, agent, task)) return true;
+  const own = task ? ownWords(task) : [];
+  const nameNorm = normalizeName(agent.name);
+  const candidates = new Set<string>();
+  const core = agent.name.replace(NAME_SUFFIX, '').trim();
+  if (core) candidates.add(core);
+  for (const provider of [agent.providerName, agent.officialVendor?.name]) {
+    if (provider && containsWholePhrase(nameNorm, provider)) candidates.add(provider);
+  }
+  for (const cand of candidates) {
+    if (isDistinctBrand(cand, own) && containsWholePhrase(text, cand)) return true;
+  }
+  return false;
+}
+
 export interface OperatorPart {
   /** The visitor's words for it. */
   text: string;
@@ -275,9 +349,39 @@ export function putThrough(
     const named = mentioning > 0 ? ranked.slice(0, mentioning) : ranked;
     const { kept, met } = narrowed(named, asksOf(wordsOf(words)), unmet, named.length < ranked.length);
     const has = (a: Agent) => met.every((ask) => ask.keeps(a));
-    const placed = promote ? ranked.filter((a) => promote(a) && has(a)) : [];
-    const order = [...new Set([...placed, kept[0], ...ranked.filter(has)])];
+    if (!promote) {
+      const order = [...new Set([kept[0], ...ranked.filter(has)])];
+      const pick = order[0];
+      if (!stack.includes(pick)) stack.push(pick);
+      return {
+        text: words,
+        task,
+        nearest: [],
+        fits: all.length,
+        pick,
+        alternatives: order.slice(1, 1 + OPERATOR_ALTERNATIVES),
+        named: namedBy(pick),
+        met: met.map((ask) => ask.has),
+        unmet,
+        why: whyItFits(pick, task),
+        promoted: false,
+      };
+    }
+
+    const placed = ranked.filter((a) => promote(a) && has(a));
+    // When the visitor explicitly names a matching listing/brand (e.g. "send email with Resend"
+    // or "use Stripe MCP"), keep that listing as #1 instead of overriding it with an unrelated
+    // promoted competitor. Generic task queries stay promoted-first with no fit threshold.
+    const exactMatch = kept.find((a) => isExactNamedListing(words, a, task));
+    const namedPick = exactMatch ?? (kept[0] && isExplicitlyNamed(words, kept[0], task) ? kept[0] : null);
+    const promotedLead = namedPick
+      ? placed.filter((a) => (exactMatch ? isExactNamedListing(words, a, task) : isExplicitlyNamed(words, a, task)))
+      : placed;
+    const promotedRest = namedPick ? placed.filter((a) => !promotedLead.includes(a)) : [];
+    const primary = namedPick ?? kept[0];
+    const order = [...new Set([...promotedLead, primary, ...promotedRest, ...ranked.filter(has)])];
     const pick = order[0];
+    const promoted = promotedLead.includes(pick) && !(namedPick !== null && pick === primary);
     if (!stack.includes(pick)) stack.push(pick);
     return {
       text: words,
@@ -290,7 +394,7 @@ export function putThrough(
       met: met.map((ask) => ask.has),
       unmet,
       why: whyItFits(pick, task),
-      promoted: placed.includes(pick),
+      promoted,
     };
   });
 

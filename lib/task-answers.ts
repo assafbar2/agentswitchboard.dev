@@ -9,7 +9,7 @@
 
 import { getDropSchedule } from './drops';
 import { organicOrder } from './organic';
-import { labeledName, promotedFirst, promotion } from './promoted';
+import { labeledName, promotedFirst, promotion, today } from './promoted';
 import { taskMatches } from './search';
 import type { Task } from './tasks';
 import type { Agent } from './types';
@@ -106,4 +106,18 @@ export function taskAnswer(task: Task, catalog: readonly Agent[], day?: string):
     fits,
     promoted,
   };
+}
+
+/**
+ * Meta description for a website task page: aligned with the promoted-first
+ * page lead so SEO and social previews reflect the actual top listings and
+ * clearly label active Sponsored/Featured placements.
+ */
+export function taskMetaDescription(task: Task, fits: readonly Agent[], day: string = today()): string {
+  const ordered = promotedFirst(fits, day);
+  if (ordered.length === 0) return task.blurb;
+  const tools = `${ordered.length} ${pluralize(ordered.length, 'tool')}`;
+  const verb = ordered.length === 1 ? 'does' : 'do';
+  const top = ordered.slice(0, ANSWER_NAMES).map((a) => labeledName(a, day));
+  return `${task.blurb} ${tools} ${verb} it, including ${joinList(top)}.`;
 }
