@@ -18,6 +18,7 @@ import {
   serializeCompiledCatalog,
   writeCompiledCatalog,
 } from '@/lib/catalog-compile';
+import { loadHealthMapSync } from '@/lib/health';
 import { iconPath, type IconRecord } from '@/lib/icons';
 import { vendorForUrl, type OfficialVendor } from '@/lib/official';
 import { isFeaturedLive, today } from '@/lib/promoted';
@@ -47,6 +48,7 @@ function referenceCatalog(): Agent[] {
   const cats = readJson<Category[]>(path.join(CONTENT, 'categories.json'));
   const vendors = readJson<OfficialVendor[]>(path.join(CONTENT, 'official-vendors.json'));
   const icons = readJson<Record<string, IconRecord>>(path.join(CONTENT, 'icons.json'));
+  const health = loadHealthMapSync(path.join(CONTENT, 'health.json'));
   const bySlug = new Map(cats.map((c) => [c.slug, c]));
   const day = today();
   return fs
@@ -57,6 +59,7 @@ function referenceCatalog(): Agent[] {
         Record<string, unknown> & { slug: string; agentUrl: string; official?: boolean; categories?: string[] }
       >(path.join(AGENTS_DIR, f));
       const vendor = data.official ? vendorForUrl(data.agentUrl, vendors) : null;
+      const healthRecord = health[data.slug];
       return {
         ...data,
         categories: (data.categories ?? []).map((slug) => bySlug.get(slug)).filter(Boolean),
@@ -66,6 +69,12 @@ function referenceCatalog(): Agent[] {
         official: !!vendor,
         officialVendor: vendor ? { slug: vendor.slug, name: vendor.name } : undefined,
         iconUrl: icons[data.slug] ? iconPath(data.slug, icons[data.slug]) : undefined,
+        ...(healthRecord
+          ? {
+              lastCheckedAt: healthRecord.lastCheckedAt,
+              healthStatus: healthRecord.healthStatus,
+            }
+          : {}),
       } as Agent;
     })
     .filter((a) => a.status === 'published')
@@ -131,6 +140,7 @@ describe('compiled catalog artifact & parity', () => {
     expect(reads.count(path.join(CONTENT, 'categories.json'))).toBe(0);
     expect(reads.count(path.join(CONTENT, 'official-vendors.json'))).toBe(0);
     expect(reads.count(path.join(CONTENT, 'icons.json'))).toBe(0);
+    expect(reads.count(path.join(CONTENT, 'health.json'))).toBe(0);
   });
 
   it('produces byte-identical deterministic JSON across repeated compilations', () => {
@@ -259,6 +269,27 @@ describe('compiled catalog artifact & parity', () => {
       fs.utimesSync(compiledOut, older, older);
       fs.unlinkSync(path.join(agentsDir, 'beta.json'));
       expect(checkCompiledCatalogFreshness(tmp)).toEqual({ fresh: false });
+
+      // Updating optional content/health.json marks the artifact stale and propagates into compiled output.
+      writeCompiledCatalog(tmp);
+      expect(checkCompiledCatalogFreshness(tmp)).toEqual({ fresh: true, agentFileCount: 1 });
+      fs.utimesSync(compiledOut, older, older);
+      fs.writeFileSync(
+        path.join(contentDir, 'health.json'),
+        JSON.stringify({
+          alpha: {
+            lastCheckedAt: '2026-11-28T20:00:00Z',
+            healthStatus: 'ok',
+            checkedEndpoints: { homepage: { status: 'ok', code: 200 } },
+          },
+        })
+      );
+      expect(checkCompiledCatalogFreshness(tmp)).toEqual({ fresh: false });
+      writeCompiledCatalog(tmp);
+      expect(checkCompiledCatalogFreshness(tmp)).toEqual({ fresh: true, agentFileCount: 1 });
+      const recompiled = readJson<{ agents: Agent[] }>(compiledOut);
+      expect(recompiled.agents[0]?.lastCheckedAt).toBe('2026-11-28T20:00:00Z');
+      expect(recompiled.agents[0]?.healthStatus).toBe('ok');
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
@@ -280,6 +311,7 @@ describe('catalog direct filesystem fallback (when compiled artifact is missing)
     expect(reads.count(path.join(CONTENT, 'categories.json'))).toBe(1);
     expect(reads.count(path.join(CONTENT, 'official-vendors.json'))).toBe(1);
     expect(reads.count(path.join(CONTENT, 'icons.json'))).toBe(1);
+    expect(reads.count(path.join(CONTENT, 'health.json'))).toBe(1);
   });
 
   it('reads each agent file exactly once', async () => {

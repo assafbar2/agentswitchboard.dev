@@ -249,6 +249,8 @@ export function detailAgent(a: Agent) {
     tier: a.tier,
     createdAt: a.createdAt ?? null,
     updatedAt: a.updatedAt ?? null,
+    lastCheckedAt: a.lastCheckedAt ?? null,
+    healthStatus: a.healthStatus ?? null,
     ...truthFields(a),
     limitations: mergeLimitations(a),
     ...howToUseFields(a),

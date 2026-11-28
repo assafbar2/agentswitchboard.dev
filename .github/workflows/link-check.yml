@@ -1,17 +1,28 @@
-name: Weekly link-rot check
+name: Weekly endpoint health & link-rot check
 
 on:
   schedule:
     - cron: '0 6 * * 1' # Mondays 06:00 UTC
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: 'Optional listing count to sample (leave empty for full catalog)'
+        required: false
+        default: ''
 
 permissions:
+  contents: write
+  pull-requests: write
   issues: write
-  contents: read
+
+concurrency:
+  group: weekly-health-check
+  cancel-in-progress: false
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -22,15 +33,95 @@ jobs:
 
       - run: npm ci
 
-      - name: Run link check
+      - name: Run protocol-level endpoint health probe
         id: check
+        env:
+          SAMPLE_INPUT: ${{ inputs.sample }}
         run: |
           set +e
-          npx tsx scripts/check-links.ts --md > report.md
-          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          EXTRA_ARGS=()
+          if [[ "$SAMPLE_INPUT" =~ ^[1-9][0-9]*$ ]]; then
+            EXTRA_ARGS=(--sample "$SAMPLE_INPUT" --merge)
+          fi
+          npx tsx scripts/check-links.ts --md --write-health "${EXTRA_ARGS[@]}" > report.md
+          EXIT_CODE=$?
+          echo "exit_code=$EXIT_CODE" >> "$GITHUB_OUTPUT"
           cat report.md >> "$GITHUB_STEP_SUMMARY"
+          if [ "$EXIT_CODE" -eq 2 ]; then
+            exit 2
+          fi
 
-      - name: Open issue if dead links found
+      - name: Validate updated content/health.json
+        run: npx tsx scripts/validate-content.ts
+
+      - name: Check if content/health.json changed
+        id: diff
+        run: |
+          if git diff --quiet -- content/health.json && [ -z "$(git ls-files --others --exclude-standard content/health.json)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit updated content/health.json and open/update PR
+        if: steps.diff.outputs.changed == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { execFileSync } = require('child_process');
+            const fs = require('fs');
+            const today = new Date().toISOString().slice(0, 10);
+            const branch = 'chore/health-check';
+            const base = context.payload.repository?.default_branch || 'main';
+
+            execFileSync('git', ['config', 'user.name', 'github-actions[bot]']);
+            execFileSync('git', ['config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com']);
+            execFileSync('git', ['checkout', '-B', branch]);
+            execFileSync('git', ['add', 'content/health.json']);
+            execFileSync('git', ['commit', '-m', `chore: update endpoint health check (${today})`]);
+            execFileSync('git', ['push', '--force', 'origin', branch]);
+
+            const report = fs.readFileSync('report.md', 'utf8');
+            const title = `chore: weekly endpoint health check (${today})`;
+            const body = [
+              'Automated weekly protocol-level endpoint health refresh (`content/health.json`).',
+              '',
+              'Editorial `updatedAt` timestamps in `content/agents/*.json` are untouched.',
+              '',
+              report,
+            ].join('\n');
+
+            try {
+              const { data: existing } = await github.rest.pulls.list({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'open',
+                head: `${context.repo.owner}:${branch}`,
+                base,
+              });
+              if (existing.length > 0) {
+                await github.rest.pulls.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  pull_number: existing[0].number,
+                  title,
+                  body,
+                });
+              } else {
+                await github.rest.pulls.create({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  title,
+                  head: branch,
+                  base,
+                  body,
+                });
+              }
+            } catch (err) {
+              core.warning(`Updated branch ${branch}, but could not open/update PR: ${err.message}`);
+            }
+
+      - name: Open issue if dead endpoints found
         if: steps.check.outputs.exit_code == '1'
         uses: actions/github-script@v7
         with:
@@ -41,7 +132,7 @@ jobs:
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: `💀 Link-rot report ${today} — dead links in directory`,
+              title: `💀 Link-rot report ${today} — dead endpoints in directory`,
               body,
               labels: ['link-rot'],
             });

@@ -10,9 +10,10 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
+import { loadHealthMapSync } from './health';
 import { iconPath, type IconRecord } from './icons';
 import { vendorForUrl, type OfficialVendor } from './official';
-import type { Agent, Category } from './types';
+import type { Agent, Category, HealthMap } from './types';
 
 export const COMPILED_CATALOG_VERSION = 1 as const;
 export const COMPILED_CATALOG_REL_PATH = path.join('generated', 'catalog.compiled.json');
@@ -59,7 +60,8 @@ export function sortStringsAscii(values: string[]): string[] {
 
 /**
  * Hydrate one raw listing JSON object with Category objects, official vendor
- * metadata, default array fields, and the verified local icon path.
+ * metadata, default array fields, verified local icon path, and optional
+ * automated endpoint health metadata from `content/health.json`.
  * Shared by scripts/compile-catalog.ts and lib/catalog.ts's filesystem fallback
  * so both paths produce identical Agent objects.
  */
@@ -67,12 +69,21 @@ export function hydrateAgent(
   data: RawAgentData,
   categoriesBySlug: Map<string, Category>,
   vendors: OfficialVendor[],
-  icons: Record<string, IconRecord>
+  icons: Record<string, IconRecord>,
+  health: HealthMap = {}
 ): Agent {
   const vendor = data.official ? vendorForUrl(data.agentUrl, vendors) : null;
-  const { iconUrl: _rawIconUrl, officialVendor: _rawOfficialVendor, ...rest } = data;
+  const {
+    iconUrl: _rawIconUrl,
+    officialVendor: _rawOfficialVendor,
+    lastCheckedAt: _rawLastCheckedAt,
+    healthStatus: _rawHealthStatus,
+    ...rest
+  } = data;
   void _rawIconUrl;
   void _rawOfficialVendor;
+  void _rawLastCheckedAt;
+  void _rawHealthStatus;
 
   const hydrated: Record<string, unknown> = {
     ...rest,
@@ -89,6 +100,11 @@ export function hydrateAgent(
   }
   if (icons[data.slug]) {
     hydrated.iconUrl = iconPath(data.slug, icons[data.slug]);
+  }
+  const healthRecord = health[data.slug];
+  if (healthRecord) {
+    hydrated.lastCheckedAt = healthRecord.lastCheckedAt;
+    hydrated.healthStatus = healthRecord.healthStatus;
   }
   return hydrated as unknown as Agent;
 }
@@ -138,12 +154,13 @@ export function compileCatalog(root: string = process.cwd()): CompiledCatalog {
   const icons = JSON.parse(
     fs.readFileSync(path.join(contentDir, 'icons.json'), 'utf8')
   ) as Record<string, IconRecord>;
+  const health = loadHealthMapSync(path.join(contentDir, 'health.json'));
 
   const bySlug = new Map(categories.map((c) => [c.slug, c]));
   const files = sortStringsAscii(fs.readdirSync(agentsDir).filter((f) => f.endsWith('.json')));
   const agents: CompiledAgent[] = files.map((file) => {
     const raw = JSON.parse(fs.readFileSync(path.join(agentsDir, file), 'utf8')) as RawAgentData;
-    const hydrated = hydrateAgent(raw, bySlug, officialVendors, icons);
+    const hydrated = hydrateAgent(raw, bySlug, officialVendors, icons, health);
     return {
       ...hydrated,
       categories: hydrated.categories.map((c) => c.slug),
@@ -192,6 +209,7 @@ export function writeCompiledCatalog(root: string = process.cwd()): WriteCompile
 }
 
 const FRESHNESS_META_FILES = ['categories.json', 'official-vendors.json', 'icons.json'] as const;
+const OPTIONAL_FRESHNESS_META_FILES = ['health.json'] as const;
 
 export type FreshnessCheck =
   | { fresh: true; agentFileCount: number }
@@ -199,9 +217,10 @@ export type FreshnessCheck =
 
 /**
  * Check whether `generated/catalog.compiled.json` is newer than every input
- * file under `content/` (agents, categories, official-vendors, icons) and
- * record the current agent file count so additions/deletions are caught even
- * when filesystem timestamps collide. Used outside production only.
+ * file under `content/` (agents, categories, official-vendors, icons, and
+ * optional health.json) and record the current agent file count so
+ * additions/deletions are caught even when filesystem timestamps collide.
+ * Used outside production only.
  */
 export function checkCompiledCatalogFreshness(root: string = process.cwd()): FreshnessCheck {
   const outPath = compiledCatalogPath(root);
@@ -219,6 +238,14 @@ export function checkCompiledCatalogFreshness(root: string = process.cwd()): Fre
       if (mtimeNs > compiledMtimeNs) return { fresh: false };
     } catch {
       return { fresh: false };
+    }
+  }
+  for (const name of OPTIONAL_FRESHNESS_META_FILES) {
+    try {
+      const mtimeNs = fs.statSync(path.join(contentDir, name), { bigint: true }).mtimeNs;
+      if (mtimeNs > compiledMtimeNs) return { fresh: false };
+    } catch {
+      // Optional metadata file (e.g. health.json) may be absent in minimal workspaces.
     }
   }
 

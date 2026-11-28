@@ -17,6 +17,7 @@ import { COMPARE_MAX } from './compare-link';
 import { stackEntries, stacksInOrder, type Stack } from './stacks';
 import { taskTitle, type Task } from './tasks';
 import { tryThis } from './try-this';
+import { HEALTH_STATUS_LABELS } from './health-format';
 import { DEPLOYMENT_LABELS, LIFECYCLE_LABELS, PRICING_LABELS } from './truth-fields';
 import type { Agent, Category } from './types';
 import { howToUse, INSTALL_LABELS } from './use-it-now';
@@ -41,6 +42,15 @@ export function renderAgentMarkdown(agent: Agent, organicCatalog: Agent[]): stri
     `- **Official:** ${agent.officialVendor ? `Yes (${agent.officialVendor.name})` : 'No'}`,
     `- **Verified:** ${agent.verified ? verifiedNote(checked) : 'No (not verified yet)'}`,
     ...(checked ? [`- **Last checked:** ${checked}`] : []),
+    ...(agent.healthStatus
+      ? [
+          `- **Endpoint health:** ${HEALTH_STATUS_LABELS[agent.healthStatus]} (\`${agent.healthStatus}\`)${
+            agent.lastCheckedAt ? ` · checked ${agent.lastCheckedAt}` : ''
+          }`,
+        ]
+      : agent.lastCheckedAt
+        ? [`- **Endpoint last checked:** ${agent.lastCheckedAt}`]
+        : []),
     `- **Access methods:** ${agent.accessMethods.length > 0 ? agent.accessMethods.join(', ') : 'None listed'}`,
     `- **Auth:** ${authTypeLabel(agent.authType)} (\`${agent.authType}\`)`,
     ...(agent.pricing || agent.pricingUrl

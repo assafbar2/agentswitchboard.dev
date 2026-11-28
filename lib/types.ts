@@ -36,6 +36,33 @@ export type DeploymentModel = (typeof DEPLOYMENT_MODELS)[number];
 export const LIFECYCLE_STATES = ['active', 'beta', 'acquired', 'deprecated'] as const;
 export type LifecycleState = (typeof LIFECYCLE_STATES)[number];
 
+export const HEALTH_STATUSES = ['ok', 'degraded', 'dead'] as const;
+export type HealthStatus = (typeof HEALTH_STATUSES)[number];
+
+export const CHECKED_ENDPOINT_KEYS = ['homepage', 'mcpEndpoint', 'apiBaseUrl', 'quickstartUrl'] as const;
+export type CheckedEndpointKey = (typeof CHECKED_ENDPOINT_KEYS)[number];
+
+export interface EndpointCheckResult {
+  status: HealthStatus;
+  /** HTTP status code (e.g. 200, 401, 404) or short error code (e.g. "TIMEOUT", "ENOTFOUND"). */
+  code: number | string;
+  /** Short protocol classification detail when informative (e.g. "mcp-jsonrpc", "oauth-required"). */
+  detail?: string;
+}
+
+export type CheckedEndpoints = Partial<Record<CheckedEndpointKey, EndpointCheckResult>>;
+
+export interface AgentHealth {
+  /** ISO 8601 UTC timestamp of the latest automated endpoint probe. */
+  lastCheckedAt: string;
+  /** Aggregate health across all probed endpoints for this listing. */
+  healthStatus: HealthStatus;
+  /** Per-endpoint probe results keyed by field name. */
+  checkedEndpoints: CheckedEndpoints;
+}
+
+export type HealthMap = Record<string, AgentHealth>;
+
 export interface HomepageAgent {
   agent: Agent;
   label: AgentLabel;
@@ -96,6 +123,16 @@ export interface Agent {
    * content/icons.json; absent when it has none. See lib/icons.ts.
    */
   iconUrl?: string;
+  /**
+   * ISO 8601 UTC timestamp of the latest automated endpoint health probe,
+   * loaded from content/health.json. Kept separate from editorial updatedAt.
+   */
+  lastCheckedAt?: string;
+  /**
+   * Automated endpoint health status from content/health.json ("ok", "degraded",
+   * or "dead"); absent when the listing has not yet been probed.
+   */
+  healthStatus?: HealthStatus;
   status: 'published' | 'draft' | 'archived';
   featured: boolean;
   /** YYYY-MM-DD (UTC) inclusive last day of the featured placement. */

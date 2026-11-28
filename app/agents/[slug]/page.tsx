@@ -21,6 +21,7 @@ import { hasUseItNow, UseItNow } from '@/components/UseItNow';
 import { comparisonsWith, curatedComparisons } from '@/lib/compare';
 import { COMPARE_MAX, compareHref } from '@/lib/compare-link';
 import { limitations } from '@/lib/decide';
+import { HEALTH_STATUS_LABELS, formatHealthDate } from '@/lib/health-format';
 import { listingFeedbackUrl } from '@/lib/feedback';
 import { alternativesPage, getRelatedAgents } from '@/lib/related';
 import { isFeaturedLive, isSponsoredLive, today } from '@/lib/promoted';
@@ -327,6 +328,8 @@ export default async function AgentPage({
     ['streaming', agent.supportsStreaming ? 'true' : 'false'],
     ['push', agent.supportsPushNotifications ? 'true' : 'false'],
     ['verified', agent.verified ? 'true' : 'false'],
+    ...(agent.healthStatus ? [['health_status', agent.healthStatus] as [string, string]] : []),
+    ...(agent.lastCheckedAt ? [['last_checked_at', agent.lastCheckedAt] as [string, string]] : []),
     ['official', agent.officialVendor ? `true · ${agent.officialVendor.name}` : 'false'],
     ['sponsored', sponsored ? 'true · paid placement: first, labeled, in the website’s task answers; never changes keyword search or API ranking' : 'false'],
     ['tags', agent.tags.join(', ') || '—'],
@@ -525,6 +528,21 @@ export default async function AgentPage({
                   <span aria-hidden="true" className="dir-row-leader" />
                 </dt>
                 <dd className="font-bold">{skillCount}</dd>
+              </div>
+            )}
+            {agent.lastCheckedAt && agent.healthStatus && (
+              <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-1 border-b border-[var(--dir-rule)]! py-2.5">
+                <dt className="flex min-w-0 flex-1 items-baseline gap-1.5">
+                  <span className="dir-label shrink-0">Endpoint check</span>
+                  <span aria-hidden="true" className="dir-row-leader" />
+                </dt>
+                <dd className="font-bold">
+                  <span>{HEALTH_STATUS_LABELS[agent.healthStatus]}</span>
+                  <span className="font-normal text-[var(--dir-muted)]">
+                    {' · '}
+                    <time dateTime={agent.lastCheckedAt}>{formatHealthDate(agent.lastCheckedAt)}</time>
+                  </span>
+                </dd>
               </div>
             )}
           </dl>

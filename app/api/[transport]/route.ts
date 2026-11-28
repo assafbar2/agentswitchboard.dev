@@ -83,7 +83,11 @@ import {
 import { REQUESTED_MAX, requestedStackSlugs } from '@/lib/shared-stack';
 import { getTask, getTasks } from '@/lib/tasks';
 import { mergeLimitations, truthFields } from '@/lib/truth-fields';
-import { DEPLOYMENT_MODELS, LIFECYCLE_STATES, PRICING_MODELS, type Agent } from '@/lib/types';
+import {
+  HEALTH_STATUS_DESCRIPTION,
+  LAST_CHECKED_AT_DESCRIPTION,
+} from '@/lib/health-format';
+import { DEPLOYMENT_MODELS, HEALTH_STATUSES, LIFECYCLE_STATES, PRICING_MODELS, type Agent } from '@/lib/types';
 import { howToUseJson } from '@/lib/use-it-now';
 import { lastChecked } from '@/lib/verified';
 
@@ -363,6 +367,8 @@ const handler = createMcpHandler(
           addedAt: z.string().optional(),
           updatedAt: z.string().nullable().describe('ISO 8601 timestamp when the listing last changed; null if unset'),
           lastChecked: z.string().nullable().describe(LAST_CHECKED_DESCRIPTION),
+          lastCheckedAt: z.string().nullable().describe(LAST_CHECKED_AT_DESCRIPTION),
+          healthStatus: z.enum(HEALTH_STATUSES).nullable().describe(HEALTH_STATUS_DESCRIPTION),
           pricing: z.enum(PRICING_MODELS).nullable().describe('Structured pricing model when known; null when not recorded'),
           pricingUrl: z.string().nullable().describe('Official pricing page URL; null when not recorded'),
           openSource: z.boolean().nullable().describe('Whether the product is open source; null when not recorded'),
@@ -399,6 +405,8 @@ const handler = createMcpHandler(
           addedAt: agent.createdAt,
           updatedAt: agent.updatedAt ?? null,
           lastChecked: lastChecked(agent),
+          lastCheckedAt: agent.lastCheckedAt ?? null,
+          healthStatus: agent.healthStatus ?? null,
           ...truthFields(agent),
           limitations: mergeLimitations(agent),
           ...howToUseFields(agent),

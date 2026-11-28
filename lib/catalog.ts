@@ -39,6 +39,7 @@ import {
   type HydratedCatalog,
   type RawAgentData,
 } from './catalog-compile';
+import { loadHealthMap } from './health';
 import { pickHomepageAgents } from './homepage';
 import { type IconRecord } from './icons';
 import { groupOfficialAgents, type OfficialGroup, type OfficialVendor } from './official';
@@ -123,11 +124,12 @@ async function loadCompiledCatalog(): Promise<HydratedCatalog | null> {
 async function loadCatalogFromFs(): Promise<HydratedCatalog> {
   const dir = path.join(CONTENT_DIR, 'agents');
   const files = sortStringsAscii((await fs.promises.readdir(dir)).filter((f) => f.endsWith('.json')));
-  // Categories, vendors and icons are shared by every agent: load each once per pass.
-  const [categories, officialVendors, icons] = await Promise.all([
+  // Categories, vendors, icons and automated health checks are shared by every agent: load each once per pass.
+  const [categories, officialVendors, icons, health] = await Promise.all([
     loadCategoriesRaw(),
     loadOfficialVendorsRaw(),
     loadIconsRaw(),
+    loadHealthMap(),
   ]);
   // categories are stored as slugs; hydrate to Category objects
   const bySlug = new Map(categories.map((c) => [c.slug, c]));
@@ -141,7 +143,7 @@ async function loadCatalogFromFs(): Promise<HydratedCatalog> {
         const raw = await readFileBounded(path.join(dir, f));
         if (failed) return null;
         const data = JSON.parse(raw) as RawAgentData;
-        return hydrateAgent(data, bySlug, officialVendors, icons);
+        return hydrateAgent(data, bySlug, officialVendors, icons, health);
       } catch (error) {
         failed = true;
         throw error;
