@@ -4,6 +4,33 @@ Every release of [Agent Switchboard](https://agentswitchboard.dev), newest first
 
 Versions follow MAJOR.MINOR.PATCH: a minor version adds features, a patch fixes or adjusts. Versions before 2.2.0 were assigned afterwards, reconstructed from the git history. "Directory" lines summarize catalog changes since the previous release; the full log of every listing added, updated or removed is on [/changelog](https://agentswitchboard.dev/changelog), and batch by batch on [/drops](https://agentswitchboard.dev/drops). From 2.2.0 on, each minor release opens with its highlights, what you can do now with a link to try it, which [/whats-new](https://agentswitchboard.dev/whats-new) also shows.
 
+## [2.21.0] - 2026-11-28 - MCP Resources, A2A Agent Card, endpoint health probes, lighter pages, and CLI
+
+### Highlights
+- Agents and clients can now discover Agent Switchboard via the A2A Agent Card (`/.well-known/agent-card.json`), request clean Markdown directly via `Accept: text/markdown` on `/`, `/agents/<slug>`, and `/tasks/<slug>`, and read 3 organic MCP Resources (`switchboard://tasks`, `switchboard://categories`, `switchboard://agent/{slug}`) on MCP `v1.14.0`. [Try it](https://agentswitchboard.dev/for-agents)
+- Automated protocol-level endpoint health probes now check homepages, MCP servers, API base URLs, and quickstart links weekly, surfacing `lastCheckedAt` and `healthStatus` (`ok`, `degraded`, `dead`) across listing pages, REST, MCP, WebMCP, and Markdown without touching editorial `updatedAt`. [Try it](https://agentswitchboard.dev/agents/agentmail)
+- Heavy pages are dramatically lighter and faster: `/switchboard` HTML shrank by 96% using a static `board.json`, `/categories/[slug]` pages are paginated under 150 KB, `FAQPage` and `Dataset` JSON-LD are live, and a build-time compiled catalog cuts cold load by 88%. [Try it](https://agentswitchboard.dev/switchboard)
+- Query Agent Switchboard straight from any terminal or bash-first coding agent with the zero-dependency `npx agentswitchboard` CLI (`packages/cli`), and inspect live-verified pricing, license, deployment, and limitation facts backfilled across 40 top-task and Official listings. [Try it](https://agentswitchboard.dev/agents/firecrawl)
+- Request sponsorship slots directly from the minimal `/advertise` inquiry form, see promoted-first metadata aligned on `/tasks/[slug]`, and get accurate named-brand picks from the homepage answer box. [Try it](https://agentswitchboard.dev/advertise)
+
+### Added
+- A2A Agent Card at `public/.well-known/agent-card.json` (`protocolVersion: "0.3.0"`, `v1.14.0`, organic-only skills and machine-doc references), linked from `/llms.txt` and `/for-agents` ([#495](https://github.com/assafbar2/agentswitchboard.dev/pull/495)).
+- `Accept: text/markdown` content negotiation in `proxy.ts` (`lib/content-negotiation.ts`) rewriting `/`, `/agents/<slug>`, and `/tasks/<slug>` to their organic Markdown twins with `Vary: Accept, Accept-Encoding` while leaving browser HTML requests untouched ([#495](https://github.com/assafbar2/agentswitchboard.dev/pull/495)).
+- Organic MCP Resources (`lib/mcp-resources.ts`) on `/api/mcp` (`v1.14.0`): `switchboard://tasks`, `switchboard://categories`, and the `switchboard://agent/{slug}` template, declared in `public/.well-known/mcp.json` and locked in CI by `tests/a6a-discovery.test.ts` and `tests/manifest-parity.test.ts` ([#495](https://github.com/assafbar2/agentswitchboard.dev/pull/495)).
+- Protocol-level automated endpoint health probes (`lib/health-probe.ts`, `lib/health.ts`, `content/health.json`, `scripts/check-links.ts`) and an updated weekly GitHub Actions workflow (`.github/workflows/link-check.yml`) exposing `lastCheckedAt` and `healthStatus` across REST (`GET /api/agents/{slug}`), MCP `get_agent`, WebMCP `get_agent`, `/agents/<slug>.md`, OpenAPI, and `/agents/[slug]` UI separate from editorial `updatedAt` ([#499](https://github.com/assafbar2/agentswitchboard.dev/pull/499)).
+- Static `/switchboard/board.json` payload (`lib/board.ts`, `components/SwitchboardPanels.tsx`), paginated `/categories/[slug]/page/[page]` routes (`lib/category-pages.ts`, `components/CategoryPageView.tsx`), and `FAQPage` (on `/tasks/[slug]`) and `Dataset` (on `/`) JSON-LD helpers (`lib/jsonld.ts`) ([#500](https://github.com/assafbar2/agentswitchboard.dev/pull/500)).
+- Build-time pre-compiled catalog artifact (`scripts/compile-catalog.ts`, `lib/catalog-compile.ts`, `generated/catalog.compiled.json`) wired into `predev` and `prebuild`, cutting cold catalog load by 88% and serverless function file tracing by 61% ([#498](https://github.com/assafbar2/agentswitchboard.dev/pull/498)).
+- Zero-dependency `npx agentswitchboard` CLI package (`packages/cli`) supporting `recommend`, `search`, `get`, `compare`, `alternatives`, `bundle`, `tasks`, `categories`, and `request-missing` with human, `--json`, and `--markdown` output ([#494](https://github.com/assafbar2/agentswitchboard.dev/pull/494)).
+- Minimal sponsorship inquiry form on `/advertise` (`components/SponsorInquiryForm.tsx`, `lib/sponsor-inquiry.ts`, `POST /api/sponsor-inquiry`) with package selection and private lead logging ([#497](https://github.com/assafbar2/agentswitchboard.dev/pull/497)).
+
+### Changed
+- Shrank `/switchboard` HTML by 96% by loading board rows from static `/switchboard/board.json`, paginated `/categories/[slug]` HTML under 150 KB, and softened AI training bot `Crawl-delay` in `app/robots.ts` to `5` while keeping `Lightpanda` and `Bytespider` disallowed ([#500](https://github.com/assafbar2/agentswitchboard.dev/pull/500)).
+- Aligned `/tasks/[slug]` metadata descriptions with promoted-first website picks and improved named-brand handling in homepage `/home/answer` queries so naming a brand (such as "send email with Resend") ranks that tool first while generic task queries remain promoted-first ([#497](https://github.com/assafbar2/agentswitchboard.dev/pull/497)).
+- Bumped MCP server and static machine manifests (`server.json`, `public/.well-known/mcp.json`, `public/.well-known/webmcp.json`, `public/.well-known/agent-card.json`) to `v1.14.0` and updated `README.md` and `DISTRIBUTION.md` to match.
+
+### Directory
+- Backfilled live-verified structured truth fields (`pricing`, `pricingUrl`, `openSource`, `license`, `deployment`, `lifecycle`, `limitations`) across 40 top-task and Official listings including AgentMail, Firecrawl, Stripe Agent Toolkit, Supabase MCP, Playwright MCP, Sentry MCP, Linear, GitHub MCP, Notion MCP, Slack MCP, Vercel MCP, and Resend Inboxes ([#496](https://github.com/assafbar2/agentswitchboard.dev/pull/496)).
+
 ## [2.20.0] - 2026-11-28 - Static /compare shell, headless scraper edge blocking, and cleaner analytics
 
 ### Highlights
