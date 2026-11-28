@@ -7,9 +7,12 @@ or browser-extension access. Live at **[agentswitchboard.dev](https://agentswitc
 A listing marked **Verified** is one we checked works: its URLs load and its
 declared access (API, MCP, CLI or extension) responds. Re-checked monthly; the
 label drops if it stops working. Beside the badge, listing pages and the
-homepage answer say "Verified: link and access path checked, <month>", dated by
-the listing's last update (there is no separate recheck log), linking the
-explanation on [/about](https://agentswitchboard.dev/about#verification).
+homepage answer say "Verified: link and access path checked, <month>", linking
+the explanation on [/about](https://agentswitchboard.dev/about#verification).
+Separately, automated weekly protocol-level endpoint health probes check every
+listing's homepage, MCP endpoint, API base URL, and quickstart link, recording
+`lastCheckedAt` and `healthStatus` (`ok`, `degraded`, `dead`) in
+`content/health.json` without changing editorial `updatedAt`.
 
 The homepage starts from the job: one box, "What do you need your agent to
 do?", answered in place by `recommend` (one pick, why, the next step with its
@@ -29,17 +32,31 @@ Point any MCP client at it and query the catalog with native tools:
 }
 ```
 
-Tools: `search_agents` · `get_agent` · `list_categories` · `list_tasks` · `compare_agents` ·
+Tools (10): `search_agents` · `get_agent` · `list_categories` · `list_tasks` · `compare_agents` ·
 `alternatives_to` · `connect_bundle` (one MCP client config for up to 10
 listings) · `recommend` (one pick and the next step for a need, in a sentence) ·
 `submit_listing` (files a public GitHub issue for review; publishes
 nothing) · `request_missing_tool` (tells the maintainer privately that nothing
-fits a job). Streamable HTTP, no auth. Stdio-only clients:
+fits a job).
+
+MCP Resources (3, organic, MCP `v1.14.0`): `switchboard://tasks`,
+`switchboard://categories`, and template `switchboard://agent/{slug}`.
+Streamable HTTP, no auth. Stdio-only clients:
 `npx -y mcp-remote https://agentswitchboard.dev/api/mcp`
 
 Setup for Grok, Grok Bot, the xAI API, Claude, and ChatGPT:
 [agentswitchboard.dev/connect](https://agentswitchboard.dev/connect).
 Also listed as a verified remote connector on [Glama](https://glama.ai/mcp/connectors/io.github.assafbar2/agentswitchboard).
+
+### Zero-dependency CLI
+
+Query Agent Switchboard directly from any terminal or bash-first coding agent with zero runtime dependencies ([`packages/cli`](packages/cli)):
+
+```bash
+npx agentswitchboard recommend "query Postgres and send email"
+npx agentswitchboard search browser --access mcp --official --json
+npx agentswitchboard get agentmail --markdown
+```
 
 ### Coding-agent skill & SDK cookbook
 
@@ -80,21 +97,26 @@ server don't count toward it.
 OpenAPI: [`/openapi.json`](https://agentswitchboard.dev/openapi.json).
 Connector skill: [`/skill.md`](https://agentswitchboard.dev/skill.md).
 
-Also machine-readable: [`/llms.txt`](https://agentswitchboard.dev/llms.txt)
+Also machine-readable: [`/.well-known/agent-card.json`](https://agentswitchboard.dev/.well-known/agent-card.json)
+(A2A Agent Card), [`/.well-known/mcp.json`](https://agentswitchboard.dev/.well-known/mcp.json)
+(MCP v1.14.0 manifest), [`/.well-known/webmcp.json`](https://agentswitchboard.dev/.well-known/webmcp.json)
+(WebMCP manifest), [`/llms.txt`](https://agentswitchboard.dev/llms.txt)
 (compact site guide), [`/llms-full.txt`](https://agentswitchboard.dev/llms-full.txt)
 (full organic LLM reference with tasks, categories, stacks and copy-ready Official MCPs),
 [`/agents/<slug>.md`](https://agentswitchboard.dev/agents/firecrawl.md)
 (organic Markdown twin of every listing with access methods, auth, verification status,
-copy-ready setup where available, skills and limitations),
+endpoint health, copy-ready setup where available, skills and limitations),
 [`/agents.json`](https://agentswitchboard.dev/agents.json)
 (an index of the full catalog in pages of 50, each listing with its `authType`, CORS-open),
 a Markdown twin of every task page at `/tasks/<slug>.md` (its dated answer and best fits),
+`Accept: text/markdown` content negotiation on `/`, `/agents/<slug>`, and `/tasks/<slug>`,
 in-browser tools via WebMCP (`document.modelContext`), and an agent-optimized view on every
 page (the "For Agents" toggle).
 
 Listings also support optional structured truth fields (`pricing`, `pricingUrl`,
-`openSource`, `license`, `deployment`, `lifecycle`, `lifecycleNote`, and `limitations`),
-exposed across listing pages, `GET /api/agents/<slug>`, MCP `get_agent`, and
+`openSource`, `license`, `deployment`, `lifecycle`, `lifecycleNote`, and `limitations`)
+plus automated endpoint health fields (`lastCheckedAt`, `healthStatus`),
+exposed across listing pages, `GET /api/agents/<slug>`, MCP `get_agent`, WebMCP `get_agent`, and
 `/agents/<slug>.md`. Retired slugs render static archived tombstone pages with
 their removal reason and organic active alternatives instead of a blank 404.
 
@@ -119,13 +141,15 @@ content/
   tasks.json            task definitions (jobs -> matching listings)
   stacks.json           curated multi-tool stacks
   official-vendors.json registered first-party vendor registry
+  health.json           automated weekly endpoint probe status (lastCheckedAt, healthStatus)
   changelog.json        public audit log (rendered at /changelog)
 ```
 
 There is no database and no CMS. Editing content = editing files. Merging to
 `main` = publishing. Every entry is schema-validated in CI
 ([`scripts/validate-content.ts`](scripts/validate-content.ts)) — a bad entry
-cannot merge. A weekly job link-checks every listing's agent and provider URLs.
+cannot merge. A weekly job probes every listing's homepage, MCP endpoint, API
+base URL, and quickstart link, updating `content/health.json`.
 
 **Want to add or fix a listing? See [CONTRIBUTING.md](CONTRIBUTING.md).**
 Non-developers: [agentswitchboard.dev/submit](https://agentswitchboard.dev/submit) ·
@@ -141,11 +165,12 @@ npm run dev          # no env vars needed — content is right here
 | Command | |
 |---|---|
 | `npm run dev` | dev server |
-| `npm run build` | production build (SSG, all pages) |
+| `npm run build` | production build (compiles catalog + SSG, all pages) |
+| `npm run compile:catalog` | pre-compile `content/` into `generated/catalog.compiled.json` |
 | `npm test` | unit tests |
 | `npm run lint` / `npm run typecheck` | quality gates |
 | `npx tsx scripts/validate-content.ts` | validate the catalog |
-| `npx tsx scripts/check-links.ts` | link-rot sweep |
+| `npx tsx scripts/check-links.ts` | protocol-level endpoint health & link-rot sweep |
 | `npx tsx scripts/cms.ts` | content ops: find / feature / update / unpublish |
 | `npx tsx scripts/weekly-drop.ts` | batch-add agents (see file header) |
 | `npx tsx scripts/drop-impact.ts` | what a content change does elsewhere on the site, compared with `origin/main` |
