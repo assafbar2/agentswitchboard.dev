@@ -42,6 +42,20 @@
   "mcpEndpoint": "https://mcp.sentry.dev/mcp",
   "mcpCommand": "npx @sentry/mcp-server",
   "quickstartUrl": "https://mcp.sentry.dev/",
+  "pricing": "freemium",
+  "pricingUrl": "https://sentry.io/pricing/",
+  "openSource": false,
+  "license": "FSL-1.1-Apache-2.0",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free Developer plan is limited to 1 user and 30-day lookback; Team ($26/month+) is required for multiple users and Seer AI add-on",
+    "Hosted MCP server (mcp.sentry.dev) uses OAuth for Sentry Cloud; self-hosted Sentry requires running the local sentry mcp CLI",
+    "Source code is licensed under FSL-1.1-Apache-2.0 (source-available, converts to Apache-2.0 after 2 years)"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

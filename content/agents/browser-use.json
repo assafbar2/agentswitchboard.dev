@@ -48,6 +48,20 @@
   "authType": "apiKey",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
+  "pricing": "usage-based",
+  "pricingUrl": "https://browser-use.com/pricing",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Cloud signup includes a one-time $1 credit; cloud browsers cost $0.06/hour (1-min minimum) plus $5/GB home-IP proxy traffic",
+    "Cloud concurrency starts at 10 browsers and scales by cumulative spend ($100 paid for 50, $1,000 for 250)",
+    "Bringing your own LLM key adds a 0.2x surcharge on provider rates and does not support BU 4.0 models"
+  ],
   "status": "published",
   "featured": true,
   "verified": true,

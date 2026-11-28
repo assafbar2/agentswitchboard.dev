@@ -48,6 +48,18 @@
   "authType": "apiKey",
   "supportsStreaming": false,
   "supportsPushNotifications": true,
+  "pricing": "freemium",
+  "pricingUrl": "https://resend.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free plan caps at 3 inboxes, 3,000 emails/month, and 100 emails/day with no pay-as-you-go overages",
+    "Every email sent or received through an inbox counts toward your plan's transactional email quota",
+    "30-day email and log retention on self-serve plans; API rate limits do not increase with plan upgrades"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

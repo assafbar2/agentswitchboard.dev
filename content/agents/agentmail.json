@@ -54,6 +54,18 @@
   "authType": "apiKey",
   "supportsStreaming": true,
   "supportsPushNotifications": true,
+  "pricing": "freemium",
+  "pricingUrl": "https://www.agentmail.to/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free plan caps at 3 inboxes, 1 custom domain, 3,000 emails/month, 100 emails/day, and 3 GB storage",
+    "Free plan appends a \"Sent via AgentMail\" footer; removing it requires a paid plan",
+    "EU region cloud, BYO cloud, dedicated IPs, and OIDC/SAML SSO require an Enterprise plan"
+  ],
   "status": "published",
   "featured": true,
   "featuredUntil": "2026-12-31",

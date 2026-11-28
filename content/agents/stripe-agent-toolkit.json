@@ -22,6 +22,19 @@
   "mcpEndpoint": "https://mcp.stripe.com",
   "quickstartUrl": "https://docs.stripe.com/agents",
   "apiBaseUrl": "https://api.stripe.com",
+  "pricing": "usage-based",
+  "pricingUrl": "https://stripe.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "OAuth refresh tokens expire after 14 days and require reconnecting your MCP client",
+    "Sensitive actions like refunds and Treasury transfers require human confirmation in the Stripe Dashboard within 24 hours",
+    "Connected-account calls via Stripe-Account header require an agent API key rather than OAuth",
+    "Legacy @stripe/agent-toolkit and @stripe/mcp packages are deprecated in favor of hosted mcp.stripe.com"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

@@ -43,6 +43,20 @@
     "command": "brew install livekit-cli"
   },
   "quickstartUrl": "https://docs.livekit.io/agents/start/voice-ai/",
+  "pricing": "freemium",
+  "pricingUrl": "https://livekit.com/pricing",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "LiveKit Cloud Build free tier includes 1,000 agent session minutes/month, $2.50 in inference credits, and 1 free phone number",
+    "Self-hosted agents require running your own LiveKit WebRTC server and supplying separate STT, LLM, and TTS provider keys",
+    "Region pinning, RBAC, private links, and HIPAA require Scale ($500/month) or Enterprise"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

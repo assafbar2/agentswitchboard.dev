@@ -45,6 +45,21 @@
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.neon.tech/mcp",
   "quickstartUrl": "https://neon.com/docs/ai/neon-mcp-server",
+  "pricing": "freemium",
+  "pricingUrl": "https://neon.com/pricing",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "acquired",
+  "lifecycleNote": "Neon was acquired by Databricks (2025) and continues operating Lakebase Postgres and its hosted MCP server at neon.com and mcp.neon.tech.",
+  "limitations": [
+    "Neon recommends MCP for development and testing only, not production databases",
+    "Local stdio package (@neondatabase/mcp-server-neon) is deprecated and legacy /sse endpoints return 410 Gone",
+    "Free plan caps projects at 100 CU-hours/month, 1 GB storage per project (20 GB total), 10 branches, and 5 GB egress",
+    "SQL tools return up to 100 rows by default (max 10,000 via max_rows)"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

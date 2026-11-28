@@ -41,6 +41,20 @@
   "mcpEndpoint": "https://mcp.mongodb.com",
   "mcpCommand": "npx -y mongodb-mcp-server@latest --readOnly",
   "quickstartUrl": "https://www.mongodb.com/docs/mcp-server/get-started/",
+  "pricing": "freemium",
+  "pricingUrl": "https://www.mongodb.com/pricing",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Local MCP server requires Node.js 22.13+ (Node 20.x support is deprecated)",
+    "Remote Atlas MCP server does not accept static API keys over HTTP; use OAuth or the mongodb-atlas-mcp-remote stdio bridge",
+    "MongoDB Atlas management tools require Atlas Service Account API credentials"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

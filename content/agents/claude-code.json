@@ -26,6 +26,19 @@
     "command": "curl -fsSL https://claude.ai/install.sh | bash"
   },
   "quickstartUrl": "https://code.claude.com/docs/en/quickstart",
+  "pricing": "paid",
+  "pricingUrl": "https://claude.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Not included on Claude Free; requires Pro ($20/month), Max, Ultra, Team, Enterprise, or pay-as-you-go Console API credits",
+    "Subscription usage shares rolling 5-hour and weekly limits across Claude web, desktop, mobile, and Claude Code",
+    "SSO, SCIM, audit logs, custom data retention, and org spend controls require Team or Enterprise plans"
+  ],
   "status": "published",
   "featured": true,
   "verified": true,

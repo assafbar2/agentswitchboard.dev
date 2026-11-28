@@ -39,6 +39,18 @@
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.slack.com/mcp",
   "quickstartUrl": "https://docs.slack.dev/ai/slack-mcp-server/",
+  "pricing": "freemium",
+  "pricingUrl": "https://slack.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Does not support SSE or Dynamic Client Registration; clients must use a fixed Slack Marketplace or internal app ID",
+    "Subject to Slack Web API rate limits per tool (20-100+ req/min depending on method) and workspace admin app approval",
+    "Free Slack workspaces retain only 90 days of message history and allow up to 10 apps"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

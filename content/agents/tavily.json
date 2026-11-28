@@ -22,6 +22,18 @@
   "mcpCommand": "npx -y tavily-mcp@latest",
   "quickstartUrl": "https://docs.tavily.com/",
   "apiBaseUrl": "https://api.tavily.com",
+  "pricing": "freemium",
+  "pricingUrl": "https://www.tavily.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free Researcher tier caps at 1,000 API credits/month and blocks requests until the 1st of the next month when exhausted",
+    "Advanced search, extract, and crawl calls consume more credits per request than basic search",
+    "Custom rate limits and SLAs require an Enterprise plan"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

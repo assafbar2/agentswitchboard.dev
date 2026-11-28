@@ -46,6 +46,19 @@
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.figma.com/mcp",
   "quickstartUrl": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+  "pricing": "freemium",
+  "pricingUrl": "https://www.figma.com/pricing/",
+  "openSource": false,
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Desktop MCP server requires a paid Dev or Full seat on Professional, Education, Organization, Government, or Enterprise",
+    "Writing to the canvas outside drafts requires the remote server and a Full seat (free in beta; planned usage-based pricing)",
+    "Figma for Government supports the local Desktop MCP server only, not the remote endpoint"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

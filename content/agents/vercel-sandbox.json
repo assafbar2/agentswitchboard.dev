@@ -56,6 +56,18 @@
   },
   "quickstartUrl": "https://vercel.com/docs/sandbox/quickstart",
   "apiBaseUrl": "https://api.vercel.com",
+  "pricing": "freemium",
+  "pricingUrl": "https://vercel.com/docs/sandbox/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Hobby plan caps at 5 active CPU hours/month, 10 concurrent sandboxes, and 45-minute sessions (pauses when quota is hit)",
+    "Max 4 vCPUs/8 GB RAM on Hobby, 8 vCPUs/16 GB on Pro, and 32 vCPUs/64 GB on Enterprise (64 GB ephemeral disk)",
+    "Default session timeout is 5 minutes (extendable up to 24 hours on Pro/Enterprise); snapshots expire after 30 days by default"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

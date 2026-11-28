@@ -49,6 +49,18 @@
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.notion.com/mcp",
   "quickstartUrl": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+  "pricing": "freemium",
+  "pricingUrl": "https://www.notion.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free plan limits block storage and caps file uploads at 5 MB (512 MB total); SAML SSO and private teamspaces require Business",
+    "Zero data retention with LLM providers, SCIM, and audit logs require an Enterprise plan",
+    "Access is governed by workspace admin MCP controls and the authenticated user's Notion permissions"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

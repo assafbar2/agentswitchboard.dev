@@ -40,6 +40,20 @@
   "authType": "apiKey",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "pricingUrl": "https://scrapegraphai.com/pricing",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free cloud tier includes 500 one-time API credits, 10 requests/min, 1 monitor, and 1 concurrent crawl",
+    "Enabling stealth anti-bot bypass adds +5 credits per request; PDF processing defaults to a 25-page cap",
+    "Basic proxy rotation requires Growth plan; custom rate limits and SLAs require Enterprise"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

@@ -51,6 +51,20 @@
     "command": "npm install -g @posthog/cli"
   },
   "quickstartUrl": "https://posthog.com/docs/api",
+  "pricing": "freemium",
+  "pricingUrl": "https://posthog.com/pricing",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free tier caps at 1 project and 1-year event retention (1M events, 5K replays, 100K exceptions/month); overages are dropped until paid",
+    "LLM-powered MCP tools bill as PostHog AI spend and require AI data processing to be enabled in org settings",
+    "SSO, audit logs, and custom roles require paid Platform packages"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

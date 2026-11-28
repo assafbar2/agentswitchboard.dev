@@ -50,6 +50,19 @@
   "mcpCommand": "npx -y @brave/brave-search-mcp-server --transport stdio",
   "quickstartUrl": "https://api-dashboard.search.brave.com/app/documentation/web-search/get-started",
   "apiBaseUrl": "https://api.search.brave.com/res/v1",
+  "pricing": "usage-based",
+  "pricingUrl": "https://brave.com/search/api/",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Prepaid credit billing requires a credit card on file ($5/1k Search requests at 50 QPS; Answers at 2 QPS)",
+    "Web search queries are capped at 400 characters and 50 words, with max 20 results per page and offset 9",
+    "Storing search results or training models on Brave data requires a custom Enterprise plan"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

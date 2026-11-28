@@ -20,6 +20,18 @@
   "supportsPushNotifications": false,
   "quickstartUrl": "https://developers.clay.com/quickstart",
   "apiBaseUrl": "https://api.clay.com/public/v0",
+  "pricing": "freemium",
+  "pricingUrl": "https://www.clay.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free plan caps at 500 actions/month, 100 data credits/month, and 200 rows per table",
+    "Phone enrichment, signal tracking, and email sequencing require Launch ($60/month+)",
+    "CRM auto-sync, custom HTTP API integrations, and webhook automation require Growth ($205/month+) or higher"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

@@ -41,6 +41,19 @@
   "mcpCommand": "npx -y @paypal/mcp --tools=all",
   "quickstartUrl": "https://developer.paypal.com/api/rest/",
   "apiBaseUrl": "https://api-m.paypal.com",
+  "pricing": "usage-based",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Local MCP server requires Node.js 18+ and a PayPal Developer Dashboard access token or client ID/secret",
+    "Sandbox testing requires the separate mcp.sandbox.paypal.com endpoint or PAYPAL_ENVIRONMENT=SANDBOX",
+    "PayPal docs note a known connection issue for Windows Cursor clients using the remote MCP server"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

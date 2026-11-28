@@ -23,6 +23,18 @@
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.atlassian.com/v2/mcp",
   "quickstartUrl": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/",
+  "pricing": "freemium",
+  "pricingUrl": "https://www.atlassian.com/software/jira/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Requires an Atlassian Cloud site; legacy /v1/sse endpoint loses support after June 30, 2026 (use /v2/mcp)",
+    "Jira delete and manage tools are disabled by default until enabled by an organization admin",
+    "Jira Service Management tools support API token auth only (admin-enabled), while Compass tools support OAuth 2.1 only"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

@@ -41,6 +41,20 @@
   "mcpCommand": "npx square-mcp-server start",
   "quickstartUrl": "https://developer.squareup.com/docs/mcp",
   "apiBaseUrl": "https://connect.squareup.com/v2",
+  "pricing": "usage-based",
+  "pricingUrl": "https://squareup.com/us/en/pricing",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "beta",
+  "lifecycleNote": "Square MCP server is currently in Beta; Square recommends testing against a Sandbox environment locally before production use.",
+  "limitations": [
+    "Hosted remote server (mcp.squareup.com) accesses production resources only; sandbox testing requires running the local server",
+    "Remote server uses an allowlist for dynamic OAuth client registration; unlisted clients must run locally"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,
