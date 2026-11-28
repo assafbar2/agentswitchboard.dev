@@ -13,6 +13,7 @@ import { dropAdditions, dropHighlights, getDropSchedule } from '@/lib/drops';
 import { isNew, NEW_DAYS, newSince } from '@/lib/freshness';
 import { sponsoredAgents } from '@/lib/homepage';
 import { inlineMarkdownToText } from '@/lib/inline-markdown';
+import { buildHomepageDatasetSchema } from '@/lib/jsonld';
 import { OPERATOR_EXAMPLES, operatorHref, RECOMMEND_EXAMPLE } from '@/lib/request-parts';
 import { recommendDecision } from '@/lib/decide';
 import { organicOrder } from '@/lib/organic';
@@ -126,6 +127,13 @@ export default async function HomePage() {
         },
       ],
     },
+    buildHomepageDatasetSchema({
+      agentCount,
+      categoryCount: categories.length,
+      providerCount,
+      dateModified: latestDrop?.date ?? null,
+      baseUrl: BASE_URL,
+    }),
   ];
 
   return (

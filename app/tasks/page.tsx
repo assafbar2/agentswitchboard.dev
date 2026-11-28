@@ -59,8 +59,7 @@ export default async function TasksPage() {
     <>
       <JsonLd schema={listSchema} />
 
-      {/* ── Human view ─────────────────────────────────────────────── */}
-      <div className="human-only container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
+      <div className="container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
         <div className="max-w-3xl">
           <div className="mb-6 border-b-[3px] border-[var(--dir-ink)]! pb-6">
             <h1 className="mb-3 text-4xl font-extrabold leading-[0.95] tracking-[-0.02em] sm:text-5xl">Tasks</h1>
@@ -98,27 +97,6 @@ export default async function TasksPage() {
             </Link>
             .
           </p>
-        </div>
-      </div>
-
-      {/* ── Agent view ─────────────────────────────────────────────── */}
-      <div className="agent-only">
-        <div className="container-wide py-10 max-w-4xl">
-          <div className="mb-6">
-            <div className="agent-accent text-base font-bold mb-1">/tasks</div>
-            <div className="agent-dim text-xs">
-              {all.length} tasks · each lists the listings that fit it, best first · as JSON: GET /api/tasks
-            </div>
-          </div>
-
-          <div className="agent-section-title">i need to…</div>
-          {all.map(({ task, fits }) => (
-            <Link key={task.slug} href={`/tasks/${task.slug}`} className="agent-row no-underline hover:underline">
-              <span className="agent-accent">/tasks/{task.slug}</span>
-              <span className="agent-dim">{fits.length} fit</span>
-              <span className="agent-dim">{task.label}</span>
-            </Link>
-          ))}
         </div>
       </div>
     </>

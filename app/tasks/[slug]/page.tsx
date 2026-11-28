@@ -9,6 +9,7 @@ import { TaskEvents } from '@/components/TaskEvents';
 import { TaskComparison } from '@/components/TaskComparison';
 import { TaskRow } from '@/components/TaskRow';
 import { getAllCategories, getOrganicAgents } from '@/lib/catalog';
+import { buildTaskFaqSchema } from '@/lib/jsonld';
 import { pageMetadata } from '@/lib/metadata';
 import { PROMOTED_NOTE, promotedFirst, promotion, today } from '@/lib/promoted';
 import { taskMatches } from '@/lib/search';
@@ -106,9 +107,12 @@ export default async function TaskPage({ params }: Props) {
     })),
   };
 
+  const faqSchema = buildTaskFaqSchema(task, answer, BASE_URL);
+
   return (
     <>
       <JsonLd schema={listSchema} />
+      <JsonLd schema={faqSchema} />
 
       {/* ── Human view ─────────────────────────────────────────────── */}
       <div className="human-only container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">

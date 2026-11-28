@@ -17,7 +17,6 @@ import {
 } from '@/lib/drops';
 import { sponsoredAgents } from '@/lib/homepage';
 import { pageMetadata } from '@/lib/metadata';
-import { isSponsoredLive } from '@/lib/promoted';
 import { dropCard, dropCardImage } from '@/lib/share-cards';
 import { getStacks, stackEntries, stackForDrop } from '@/lib/stacks';
 import { formatDay, joinList } from '@/lib/utils';
@@ -94,8 +93,7 @@ export default async function DropPage({ params }: Props) {
     <>
       <JsonLd schema={listSchema} />
 
-      {/* ── Human view ─────────────────────────────────────────────── */}
-      <div className="human-only container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
+      <div className="container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
         <div className="mb-6 border-b-[3px] border-[var(--dir-ink)]! pb-5">
           <p className="dir-label mb-2.5 text-[15px] font-bold uppercase tracking-[0.12em]">
             <Link href="/drops" className="text-[var(--dir-ink)] no-underline hover:underline">
@@ -186,112 +184,6 @@ export default async function DropPage({ params }: Props) {
             <span />
           )}
         </nav>
-      </div>
-
-      {/* ── Agent view ─────────────────────────────────────────────── */}
-      <div className="agent-only">
-        <div className="container-wide py-10 max-w-4xl">
-          <div className="mb-6">
-            <div className="agent-accent text-base font-bold mb-1">/drops/{drop.date}</div>
-            <div className="agent-dim text-xs">
-              {drop.added.length} added · {official.length} official · {drop.updated.length} updated ·{' '}
-              {drop.removed.length} removed · days {drop.days.join(', ')}
-            </div>
-            {drop.intro && <div className="agent-dim text-xs mt-1">{drop.intro}</div>}
-          </div>
-
-          {stack && (
-            <>
-              <div className="agent-section-title">stack of the week</div>
-              <Link href={`/stacks/${stack.slug}`} className="agent-row no-underline hover:underline">
-                <span className="agent-accent">/stacks/{stack.slug}</span>
-                <span className="agent-dim">{stackItems.length} tools</span>
-                <span className="agent-dim">{stack.title}</span>
-              </Link>
-            </>
-          )}
-
-          {drop.added.length > 0 && (
-            <>
-              <div className="agent-section-title">added</div>
-              {listed.map((agent) => (
-                <Link key={agent.slug} href={`/agents/${agent.slug}`} className="agent-row no-underline hover:underline">
-                  <span className="agent-accent">{agent.slug}</span>
-                  <span className="agent-dim">
-                    {agent.providerName}
-                    {agent.official ? ' · official' : ''}
-                    {isSponsoredLive(agent) ? ' · sponsored' : ''}
-                  </span>
-                  <span className="agent-dim">{agent.accessMethods.join('+') || '—'}</span>
-                </Link>
-              ))}
-              {gone.map((item) => (
-                <div key={item.slug} className="agent-row">
-                  <span className="agent-dim">{item.slug}</span>
-                  <span className="agent-dim">since removed</span>
-                  <span className="agent-dim">{item.date}</span>
-                </div>
-              ))}
-              {!newer && listed.length > 0 && (
-                <Link href="/switchboard" className="agent-row no-underline hover:underline">
-                  <span className="agent-accent">/switchboard</span>
-                  <span className="agent-dim">every listing on one board, these {listed.length} lit</span>
-                  <span className="agent-dim" />
-                </Link>
-              )}
-            </>
-          )}
-
-          {sponsored.length > 0 && (
-            <div data-sponsored-slot="">
-              <div className="agent-section-title">sponsored · paid placements, never change keyword search results</div>
-              {sponsored.map((agent) => (
-                <Link key={agent.slug} href={`/agents/${agent.slug}`} className="agent-row no-underline hover:underline">
-                  <span className="agent-accent">{agent.slug}</span>
-                  <span className="agent-dim">{agent.providerName} · sponsored</span>
-                  <span className="agent-dim">{agent.accessMethods.join('+') || '—'}</span>
-                </Link>
-              ))}
-            </div>
-          )}
-
-          {(['updated', 'removed'] as const).map(
-            (kind) =>
-              drop[kind].length > 0 && (
-                <div key={kind}>
-                  <div className="agent-section-title">{kind}</div>
-                  {drop[kind].map((item) => (
-                    <div key={item.slug} className="agent-row">
-                      <span className="agent-accent">{item.slug}</span>
-                      <span className="agent-dim">{describeNotes(item.notes) || '—'}</span>
-                      <span className="agent-dim">{item.date}</span>
-                    </div>
-                  ))}
-                </div>
-              )
-          )}
-
-          <div className="agent-section-title">more drops</div>
-          {older && (
-            <Link href={`/drops/${older.date}`} className="agent-row no-underline hover:underline">
-              <span className="agent-accent">/drops/{older.date}</span>
-              <span className="agent-dim">older</span>
-              <span className="agent-dim">{dropHeadline(older)}</span>
-            </Link>
-          )}
-          {newer && (
-            <Link href={`/drops/${newer.date}`} className="agent-row no-underline hover:underline">
-              <span className="agent-accent">/drops/{newer.date}</span>
-              <span className="agent-dim">newer</span>
-              <span className="agent-dim">{dropHeadline(newer)}</span>
-            </Link>
-          )}
-          <Link href="/drops" className="agent-row no-underline hover:underline">
-            <span className="agent-accent">/drops</span>
-            <span className="agent-dim">every drop</span>
-            <span className="agent-dim" />
-          </Link>
-        </div>
       </div>
     </>
   );

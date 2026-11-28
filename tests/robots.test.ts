@@ -1,6 +1,6 @@
 import * as fs from 'fs';
 import { describe, expect, it } from 'vitest';
-import robots, { AI_SEARCH_BOTS, LINK_PREVIEW_BOTS, SCRAPER_BOTS, SEO_TOOL_BOTS } from '@/app/robots';
+import robots, { AI_SEARCH_BOTS, AI_TRAINING_BOTS, LINK_PREVIEW_BOTS, SCRAPER_BOTS, SEO_TOOL_BOTS } from '@/app/robots';
 import sitemap from '@/app/sitemap';
 import { COMPARE_QUERY_KEYS, compareHref } from '@/lib/compare-link';
 import { operatorHref } from '@/lib/request-parts';
@@ -89,15 +89,33 @@ describe('robots.txt', () => {
     }
   });
 
-  it('gives AI search crawlers the same rules as everyone, without the crawl delay', () => {
-    const everyone = groups().find((g) => list(g.userAgent).includes('*'))!;
-    for (const bot of AI_SEARCH_BOTS) {
+  it('gives AI search and AI training crawlers the same static rules as everyone, without the crawl delay', () => {
+    const everyone = groups().find((g) => list(g.userAgent).includes('*'))! as Group & { crawlDelay?: number };
+    expect(everyone.crawlDelay).toBe(5);
+
+    for (const bot of [...AI_SEARCH_BOTS, ...AI_TRAINING_BOTS]) {
       const group = groupFor(bot) as Group & { crawlDelay?: number };
       expect(list(group.userAgent), bot).toContain(bot);
       expect(list(group.disallow), bot).toEqual(list(everyone.disallow));
       expect(group.crawlDelay, bot).toBeUndefined();
     }
-    for (const bot of ['GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot']) expect(groupFor(bot), bot).toEqual(everyone);
+
+    for (const bot of AI_TRAINING_BOTS) {
+      expect(allowed(bot, '/categories/code-devtools'), bot).toBe(true);
+      expect(allowed(bot, '/categories/code-devtools/page/2'), bot).toBe(true);
+      expect(allowed(bot, '/switchboard'), bot).toBe(true);
+      expect(allowed(bot, '/llms-full.txt'), bot).toBe(true);
+      expect(allowed(bot, '/browse?q=postgres'), bot).toBe(false);
+      expect(allowed(bot, '/compare?a=claude-code&b=codex-cli'), bot).toBe(false);
+      expect(allowed(bot, '/stack?items=agentmail'), bot).toBe(false);
+      expect(allowed(bot, '/operator?q=read+email'), bot).toBe(false);
+      expect(allowed(bot, '/api/recommend?need=email'), bot).toBe(false);
+      expect(allowed(bot, '/home/answer?need=email'), bot).toBe(false);
+      expect(allowed(bot, '/card.png'), bot).toBe(false);
+      expect(allowed(bot, '/agents/agentmail/card.png'), bot).toBe(false);
+    }
+
+    expect(groupFor('CCBot')).toEqual(everyone);
   });
 
   it('turns SEO-tool crawlers and named scraper bots away from the whole site', () => {
