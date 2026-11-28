@@ -1,0 +1,225 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Agent Switchboard",
+  "description": "Curated directory of 1,260+ AI agents, MCP servers, CLIs, and agentic APIs. Discover tools for a job, get deterministic recommendations with copy-ready setup configs, compare listings side by side, find alternatives, and assemble multi-tool MCP client bundles — organic rankings, no auth required.",
+  "url": "https://agentswitchboard.dev",
+  "version": "1.14.0",
+  "iconUrl": "https://agentswitchboard.dev/agent-switchboard-icon.png",
+  "documentationUrl": "https://agentswitchboard.dev/for-agents",
+  "provider": {
+    "organization": "Agent Switchboard",
+    "url": "https://agentswitchboard.dev"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/markdown",
+    "text/plain"
+  ],
+  "authentication": {
+    "schemes": [
+      "none"
+    ],
+    "credentials": null
+  },
+  "security": [],
+  "additionalInterfaces": [
+    {
+      "url": "https://agentswitchboard.dev/api/mcp",
+      "transport": "MCP"
+    },
+    {
+      "url": "https://agentswitchboard.dev/openapi.json",
+      "transport": "HTTP+JSON"
+    }
+  ],
+  "references": {
+    "mcp": "https://agentswitchboard.dev/api/mcp",
+    "mcpManifest": "https://agentswitchboard.dev/.well-known/mcp.json",
+    "webmcpManifest": "https://agentswitchboard.dev/.well-known/webmcp.json",
+    "openapi": "https://agentswitchboard.dev/openapi.json",
+    "llmsTxt": "https://agentswitchboard.dev/llms.txt",
+    "llmsFullTxt": "https://agentswitchboard.dev/llms-full.txt",
+    "skillMd": "https://agentswitchboard.dev/skill.md"
+  },
+  "skills": [
+    {
+      "id": "discover-agents",
+      "name": "Discover AI Agents & MCP Servers",
+      "description": "Search and filter the curated directory by plain-text query, task slug, category slug, access methods (mcp, api, cli, browser-extension), Official vendor status, Verified status, auth type, or recency via MCP search_agents or GET /api/agents.",
+      "tags": [
+        "discovery",
+        "search",
+        "mcp",
+        "directory",
+        "catalog"
+      ],
+      "examples": [
+        "Find official MCP servers that query a database with no auth",
+        "Search for browser automation tools added in the last 7 days"
+      ],
+      "inputModes": [
+        "text/plain",
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "recommend-tools",
+      "name": "Recommend Tools for a Need",
+      "description": "Deterministic tool recommendation for a plain-language need: returns one organic pick per need, why it fits, the copy-ready next step (MCP config or setup guide), known limitations, and two alternatives via MCP recommend or GET /api/recommend.",
+      "tags": [
+        "recommendation",
+        "operator",
+        "tool-selection",
+        "organic"
+      ],
+      "examples": [
+        "Query Postgres and send email",
+        "An official MCP to browse the web"
+      ],
+      "inputModes": [
+        "text/plain",
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json",
+        "text/plain"
+      ]
+    },
+    {
+      "id": "inspect-agent",
+      "name": "Inspect Agent Listing",
+      "description": "Retrieve full metadata for a published listing by slug, including skills, auth, verification status, pricing, lifecycle, limitations, and copy-ready MCP/CLI/API setup via MCP get_agent, MCP resource switchboard://agent/{slug}, GET /api/agents/{slug}, or /agents/{slug}.md.",
+      "tags": [
+        "metadata",
+        "setup",
+        "mcp-config",
+        "markdown"
+      ],
+      "examples": [
+        "Get full setup instructions and skills for playwright-mcp",
+        "Read switchboard://agent/sentry-mcp as Markdown"
+      ],
+      "inputModes": [
+        "text/plain",
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json",
+        "text/markdown"
+      ]
+    },
+    {
+      "id": "compare-agents",
+      "name": "Compare Agents Side by Side",
+      "description": "Put 2 or 3 listings side by side with distinguishing facts (setsApart) and field-by-field comparison rows via MCP compare_agents or GET /api/compare.",
+      "tags": [
+        "comparison",
+        "evaluation",
+        "side-by-side"
+      ],
+      "examples": [
+        "Compare deepgram and assemblyai",
+        "Compare github-copilot, cursor, and codeium-windsurf"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "find-alternatives",
+      "name": "Find Organic Alternatives",
+      "description": "Find the strongest organic stand-in listings sharing a tool's primary category, access methods, and overlapping skills or tags via MCP alternatives_to or GET /api/agents/{slug}/alternatives.",
+      "tags": [
+        "alternatives",
+        "substitutes",
+        "similar-tools"
+      ],
+      "examples": [
+        "Find alternatives to pinecone",
+        "What MCP tools can stand in for playwright-mcp?"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "connect-bundle",
+      "name": "Assemble MCP Connect Bundle",
+      "description": "Turn up to 10 listing slugs into a single paste-ready mcpServers client configuration JSON, claude mcp add commands, and setup guides for remaining tools via MCP connect_bundle or GET /api/bundle.",
+      "tags": [
+        "mcp-config",
+        "bundle",
+        "stack",
+        "setup"
+      ],
+      "examples": [
+        "Generate one mcpServers config for linear, sentry-mcp, and playwright-mcp"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "browse-taxonomy",
+      "name": "List Tasks & Categories",
+      "description": "Enumerate all curated directory tasks and categories with live organic listing counts via MCP list_tasks, list_categories, MCP resources switchboard://tasks and switchboard://categories, or GET /api/tasks and /api/categories.",
+      "tags": [
+        "tasks",
+        "categories",
+        "taxonomy",
+        "mcp-resources"
+      ],
+      "examples": [
+        "List all directory tasks with official tool counts",
+        "Read switchboard://categories"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "submit-or-request",
+      "name": "Submit Listing or Request Missing Tool",
+      "description": "File a public GitHub issue proposing a new listing for human review (submit_listing) or privately report a missing capability for weekly curation (request_missing_tool / POST /api/missing-tool).",
+      "tags": [
+        "submission",
+        "feedback",
+        "curation"
+      ],
+      "examples": [
+        "Submit a new MCP server for human review",
+        "Report that no listed tool files expense reports in Expensify"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    }
+  ]
+}

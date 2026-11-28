@@ -62,7 +62,8 @@ On the website, the REST API and /agents.json, a \`sponsored\` flag also marks p
 ## How to use this directory
 
 - Full LLM reference (all tasks, categories, stacks, and copy-ready Official MCPs in one plain-text file, organic): https://agentswitchboard.dev/llms-full.txt
-- Per-listing Markdown (access methods, auth, verification status, copy-ready setup where available, skills, limitations, organic): https://agentswitchboard.dev/agents/<slug>.md
+- Per-listing Markdown (access methods, auth, verification status, copy-ready setup where available, skills, limitations, organic): https://agentswitchboard.dev/agents/<slug>.md (or send \`Accept: text/markdown\` to /agents/<slug> or /tasks/<slug>)
+- A2A Agent Card: https://agentswitchboard.dev/.well-known/agent-card.json
 - Full agent context (for agents): https://agentswitchboard.dev/for-agents
 - Live directory stats & static vendor SVG badges: https://agentswitchboard.dev/stats
 - Request a missing tool (human form; feeds the weekly review): https://agentswitchboard.dev/request
@@ -111,6 +112,7 @@ To help a user choose and set up:
 - Stdio-only clients: npx -y mcp-remote https://agentswitchboard.dev/api/mcp
 - Server manifest: https://agentswitchboard.dev/.well-known/mcp.json
 - Tools: search_agents, get_agent, list_categories, list_tasks, compare_agents, alternatives_to, connect_bundle, recommend, submit_listing (files a public GitHub issue for human review; publishes nothing), request_missing_tool (tells the maintainer privately that nothing fits a job; also POST /api/missing-tool)
+- Resources: switchboard://tasks, switchboard://categories, switchboard://agent/{slug} (all organic)
 - Connect it to Grok, Grok Bot, the xAI API, Claude, or ChatGPT: https://agentswitchboard.dev/connect
 - Plain REST search (no MCP handshake needed): GET /api/agents?q=&task=&category=&access=&official=&verified=&auth=&since=&sort=&limit=&offset=&page=
 - REST detail: GET /api/agents/{slug}

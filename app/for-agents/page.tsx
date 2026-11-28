@@ -564,6 +564,12 @@ POST /api/missing-tool  { need, tried?, category?, access? }
                 https://agentswitchboard.dev/.well-known/mcp.json
               </a>
             </li>
+            <li>
+              <span className="font-bold">→ A2A Agent Card:</span>{' '}
+              <a href="/.well-known/agent-card.json" className="font-semibold underline decoration-1 underline-offset-2 hover:decoration-2">
+                https://agentswitchboard.dev/.well-known/agent-card.json
+              </a>
+            </li>
           </ul>
           <p className="pt-1">
             To find agents by capability, search:{' '}

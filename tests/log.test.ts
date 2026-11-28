@@ -350,6 +350,7 @@ describe('proxy', () => {
     '/skill.md',
     '/SKILL.md',
     '/openapi.json',
+    '/.well-known/agent-card.json',
     '/.well-known/mcp.json',
     '/.well-known/webmcp.json',
   ])('runs for machine doc %s', (url) => {
@@ -387,7 +388,7 @@ describe('proxy', () => {
     expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare' })).toBe(false);
     expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare?a=stripe&b=paypal' })).toBe(false);
     expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare/stripe-vs-paypal' })).toBe(true);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/.well-known/agent-card.json' })).toBe(false);
+    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/.well-known/does-not-exist.json' })).toBe(false);
   });
 
   it.each(['/agents/cursor', '/api/agents', '/api/mcp', '/privacy'])(

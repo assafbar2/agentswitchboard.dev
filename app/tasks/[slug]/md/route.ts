@@ -57,6 +57,7 @@ ${answer.updated ? `Updated ${answerDate(answer.updated)} with the weekly drop. 
   return new Response(body, {
     headers: {
       'Content-Type': 'text/markdown; charset=utf-8',
+      Vary: 'Accept, Accept-Encoding',
       Link: `<${page}>; rel="canonical"`,
       'Access-Control-Allow-Origin': '*',
     },

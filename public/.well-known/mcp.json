@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
   "name": "io.github.assafbar2/agentswitchboard",
   "description": "Search a curated directory of AI agents, MCP servers, and agentic tools, suggest new listings, and say privately when nothing fits a job. Use it to find out whether an agent already exists for a job, which access methods it offers (API, MCP, CLI, browser extension), and where its homepage is.",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "websiteUrl": "https://agentswitchboard.dev",
   "repository": {
     "url": "https://github.com/assafbar2/agentswitchboard.dev",
@@ -2143,6 +2143,31 @@
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
       }
+    }
+  ],
+  "resources": [
+    {
+      "name": "tasks",
+      "uri": "switchboard://tasks",
+      "title": "Directory Tasks",
+      "description": "All Agent Switchboard directory tasks (jobs such as \"query-a-database\") with live organic listing counts and Official counts.",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "categories",
+      "uri": "switchboard://categories",
+      "title": "Directory Categories",
+      "description": "All Agent Switchboard directory categories with live published listing counts.",
+      "mimeType": "application/json"
+    }
+  ],
+  "resourceTemplates": [
+    {
+      "name": "agent",
+      "uriTemplate": "switchboard://agent/{slug}",
+      "title": "Agent Listing",
+      "description": "Organic Markdown profile for any published Agent Switchboard listing by slug (facts, copy-ready MCP/CLI/API setup, skills, limitations, and alternatives).",
+      "mimeType": "text/markdown"
     }
   ],
   "authentication": {
