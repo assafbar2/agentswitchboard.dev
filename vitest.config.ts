@@ -8,6 +8,7 @@ export default defineConfig({
     },
   },
   test: {
+    globalSetup: ['./tests/global-setup.ts'],
     include: ['lib/**/*.test.ts', 'app/**/*.test.ts', 'tests/**/*.test.ts'],
     environment: 'node',
     // Catalog-wide checks walk every listing and task; at ~1,200 listings one takes 5-7s locally

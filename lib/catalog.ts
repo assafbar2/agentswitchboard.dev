@@ -1,18 +1,25 @@
 /**
  * Catalog data layer — git-as-CMS.
  *
- * Reads the directory's content from checked-in files:
+ * Source of truth lives in checked-in files:
  *   content/agents/<slug>.json   one file per agent (source of truth)
  *   content/categories.json      category definitions, ordered
  *   content/icons.json           fetched icons (see lib/icons.ts)
  *   content/site.json            site settings
  *
+ * At build time (`scripts/compile-catalog.ts` via `prebuild`), those files are
+ * compiled into a single deterministic artifact (`generated/catalog.compiled.json`)
+ * so serverless functions, `next build`, and Vitest read one file instead of
+ * 1,260+ individual JSON files. Outside production, staleness is checked against
+ * `content/` and any missing/stale artifact gracefully falls back to reading
+ * `content/agents/*.json` directly.
+ *
  * The public API and its semantics are byte-compatible with the previous
  * Contentful layer (lib/contentful.ts, removed in the git-cms migration):
  * same Agent/Category types, same ordering (featured first, then name),
  * same published-status filter. All reads are wrapped in React cache()
- * so a render shares one filesystem pass, and a production process loads
- * the catalog once (see `once`).
+ * so a render shares one pass, and a production process loads the catalog
+ * once (see `once`).
  *
  * Editing content = editing files + committing. Validation is enforced
  * by scripts/validate-content.ts in CI.
@@ -21,9 +28,20 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { cache } from 'react';
+import {
+  checkCompiledCatalogFreshness,
+  COMPILED_CATALOG_VERSION,
+  compiledCatalogPath,
+  hydrateAgent,
+  hydrateCompiledCatalog,
+  isValidCompiledCatalog,
+  sortStringsAscii,
+  type HydratedCatalog,
+  type RawAgentData,
+} from './catalog-compile';
 import { pickHomepageAgents } from './homepage';
-import { iconPath, type IconRecord } from './icons';
-import { groupOfficialAgents, vendorForUrl, type OfficialGroup, type OfficialVendor } from './official';
+import { type IconRecord } from './icons';
+import { groupOfficialAgents, type OfficialGroup, type OfficialVendor } from './official';
 import { organicOrder } from './organic';
 import { isFeaturedLive, today } from './promoted';
 import type { RetiredListing } from './tombstones';
@@ -34,12 +52,9 @@ const CONTENT_DIR = path.join(process.cwd(), 'content');
 // ── Raw file loading ────────────────────────────────────────────────
 
 /**
- * Most agent files open at once, across the whole process. The catalog is
- * ~850 files; opening them all together (plus categories.json once per file,
- * as this loader used to) needed ~1,700 descriptors at peak and failed with
- * EMFILE under the 1,024 a serverless function gets — /index.md returned 500.
- * The limit is shared, so concurrent requests that each load the catalog
- * (React cache() does not dedupe inside route handlers) stay bounded too.
+ * Most agent files open at once, across the whole process. Used on the
+ * direct filesystem fallback path when `generated/catalog.compiled.json` is
+ * absent or stale; keeps file descriptors well below the 1,024 serverless cap.
  */
 export const MAX_CONCURRENT_READS = 32;
 
@@ -63,39 +78,12 @@ async function readFileBounded(file: string): Promise<string> {
   }
 }
 
-const loadAllAgentsRaw = cache(async (): Promise<Agent[]> => {
-  const dir = path.join(CONTENT_DIR, 'agents');
-  const files = (await fs.promises.readdir(dir)).filter((f) => f.endsWith('.json'));
-  // Categories, vendors and icons are shared by every agent: load each once per pass.
-  const [cats, vendors, icons] = await Promise.all([loadCategoriesRaw(), loadOfficialVendors(), loadIcons()]);
-  // categories are stored as slugs; hydrate to Category objects
-  const bySlug = new Map(cats.map((c) => [c.slug, c]));
-  // Promise.all keeps readdir order regardless of which read finishes first.
-  const agents = await Promise.all(
-    files.map(async (f) => {
-      const raw = await readFileBounded(path.join(dir, f));
-      const data = JSON.parse(raw);
-      // validate-content guarantees an official entry resolves to one vendor.
-      const vendor = data.official ? vendorForUrl(data.agentUrl, vendors) : null;
-      return {
-        ...data,
-        categories: (data.categories ?? [])
-          .map((slug: string) => bySlug.get(slug))
-          .filter(Boolean),
-        tags: data.tags ?? [],
-        skills: data.skills ?? [],
-        accessMethods: data.accessMethods ?? [],
-        official: !!vendor,
-        officialVendor: vendor ? { slug: vendor.slug, name: vendor.name } : undefined,
-        // A listing file's own iconUrl only feeds scripts/fetch-icons.ts.
-        iconUrl: icons[data.slug] ? iconPath(data.slug, icons[data.slug]) : undefined,
-      } as Agent;
-    })
-  );
-  return agents;
-});
+function isMissingFileError(error: unknown): boolean {
+  const code = (error as NodeJS.ErrnoException | null)?.code;
+  return code === 'ENOENT' || code === 'ENOTDIR';
+}
 
-const loadIcons = cache(async (): Promise<Record<string, IconRecord>> => {
+const loadIconsRaw = cache(async (): Promise<Record<string, IconRecord>> => {
   const raw = await fs.promises.readFile(path.join(CONTENT_DIR, 'icons.json'), 'utf8');
   return JSON.parse(raw) as Record<string, IconRecord>;
 });
@@ -105,10 +93,71 @@ const loadCategoriesRaw = cache(async (): Promise<Category[]> => {
   return JSON.parse(raw) as Category[];
 });
 
-export const loadOfficialVendors = cache(async (): Promise<OfficialVendor[]> => {
+const loadOfficialVendorsRaw = cache(async (): Promise<OfficialVendor[]> => {
   const raw = await fs.promises.readFile(path.join(CONTENT_DIR, 'official-vendors.json'), 'utf8');
   return JSON.parse(raw) as OfficialVendor[];
 });
+
+async function loadCompiledCatalog(): Promise<HydratedCatalog | null> {
+  let expectedAgentCount: number | null = null;
+  if (process.env.NODE_ENV !== 'production') {
+    const freshness = checkCompiledCatalogFreshness();
+    if (!freshness.fresh) return null;
+    expectedAgentCount = freshness.agentFileCount;
+  }
+
+  let raw: string;
+  try {
+    raw = await fs.promises.readFile(compiledCatalogPath(), 'utf8');
+  } catch (error) {
+    if (isMissingFileError(error)) return null;
+    throw error;
+  }
+
+  const parsed: unknown = JSON.parse(raw);
+  if (!isValidCompiledCatalog(parsed)) return null;
+  if (expectedAgentCount !== null && parsed.agents.length !== expectedAgentCount) return null;
+  return hydrateCompiledCatalog(parsed);
+}
+
+async function loadCatalogFromFs(): Promise<HydratedCatalog> {
+  const dir = path.join(CONTENT_DIR, 'agents');
+  const files = sortStringsAscii((await fs.promises.readdir(dir)).filter((f) => f.endsWith('.json')));
+  // Categories, vendors and icons are shared by every agent: load each once per pass.
+  const [categories, officialVendors, icons] = await Promise.all([
+    loadCategoriesRaw(),
+    loadOfficialVendorsRaw(),
+    loadIconsRaw(),
+  ]);
+  // categories are stored as slugs; hydrate to Category objects
+  const bySlug = new Map(categories.map((c) => [c.slug, c]));
+  // Stop queueing new reads after a failure and wait for in-flight reads to
+  // release their slots before rejecting so no background reads leak.
+  let failed = false;
+  const results = await Promise.allSettled(
+    files.map(async (f): Promise<Agent | null> => {
+      if (failed) return null;
+      try {
+        const raw = await readFileBounded(path.join(dir, f));
+        if (failed) return null;
+        const data = JSON.parse(raw) as RawAgentData;
+        return hydrateAgent(data, bySlug, officialVendors, icons);
+      } catch (error) {
+        failed = true;
+        throw error;
+      }
+    })
+  );
+  const rejected = results.find((r): r is PromiseRejectedResult => r.status === 'rejected');
+  if (rejected) throw rejected.reason;
+  const agents = results.map((r) => (r as PromiseFulfilledResult<Agent>).value);
+  return {
+    version: COMPILED_CATALOG_VERSION,
+    agents,
+    categories,
+    officialVendors,
+  };
+}
 
 /**
  * In production the content files cannot change under the process, so one
@@ -126,6 +175,21 @@ function once<T>(load: () => Promise<T>): () => Promise<T> {
       throw error;
     }));
 }
+
+const loadCatalogBundle = cache(
+  once(async (): Promise<HydratedCatalog> => (await loadCompiledCatalog()) ?? (await loadCatalogFromFs()))
+);
+
+const loadAllAgentsRaw = cache(async (): Promise<Agent[]> => (await loadCatalogBundle()).agents);
+
+export const loadOfficialVendors = cache(async (): Promise<OfficialVendor[]> => {
+  if (process.env.NODE_ENV === 'production') {
+    return (await loadCatalogBundle()).officialVendors;
+  }
+  const compiled = await loadCompiledCatalog();
+  if (compiled) return compiled.officialVendors;
+  return loadOfficialVendorsRaw();
+});
 
 // ── Public API ──────────────────────────────────────────────────────
 
@@ -231,13 +295,11 @@ export async function getAgentBySlug(slug: string): Promise<Agent | null> {
 }
 
 export async function getAllCategories(): Promise<Category[]> {
-  const [categories, agents] = await Promise.all([
-    loadCategoriesRaw(),
-    getEveryAgent(),
-  ]);
+  const { categories, agents: rawAgents } = await loadCatalogBundle();
 
   const counts = new Map<string, number>();
-  for (const agent of agents) {
+  for (const agent of rawAgents) {
+    if (agent.status !== 'published') continue;
     for (const cat of agent.categories) {
       counts.set(cat.slug, (counts.get(cat.slug) ?? 0) + 1);
     }

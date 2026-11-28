@@ -1,11 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // The catalog lives in content/*.json and is read with fs at render time.
-  // Static analysis can't see dynamic readdir calls, so include the content
-  // dir in every route's trace (agents.json, /api/mcp, dynamic fallbacks).
+  // The catalog is pre-compiled into generated/catalog.compiled.json by
+  // scripts/compile-catalog.ts (via `prebuild`) so serverless functions trace
+  // and read one artifact instead of 1,260+ content/agents/*.json files.
+  // Top-level content/*.json files (tasks, stacks, comparisons, changelog,
+  // drops, site, etc.) and CHANGELOG.md are still read directly at runtime.
   outputFileTracingIncludes: {
-    "/**": ["./content/**", "./CHANGELOG.md"],
+    "/**": ["./content/*.json", "./generated/catalog.compiled.json", "./CHANGELOG.md"],
+  },
+  outputFileTracingExcludes: {
+    "/**": ["./content/agents/**"],
   },
   // The moment of the build, inlined into every bundle. lib/freshness.ts
   // counts "new" from the build's day, so prerendered pages and pages
