@@ -53,10 +53,12 @@ Also listed as a verified remote connector on [Glama](https://glama.ai/mcp/conne
 Query Agent Switchboard directly from any terminal or bash-first coding agent with zero runtime dependencies ([`packages/cli`](packages/cli)):
 
 ```bash
-npx agentswitchboard recommend "query Postgres and send email"
-npx agentswitchboard search browser --access mcp --official --json
-npx agentswitchboard get agentmail --markdown
+npx @agentswitchboard/cli recommend "query Postgres and send email"
+npx @agentswitchboard/cli search browser --access mcp --official --json
+npx @agentswitchboard/cli get agentmail --markdown
 ```
+
+Or install globally (`npm install -g @agentswitchboard/cli`) to run `agentswitchboard` directly.
 
 ### Coding-agent skill & SDK cookbook
 

@@ -267,9 +267,10 @@ describe('packages/cli package manifest & bin', () => {
     const pkgPath = path.resolve(process.cwd(), 'packages/cli/package.json');
     const pkg = JSON.parse(readFileSync(pkgPath, 'utf8'));
 
-    expect(pkg.name).toBe('agentswitchboard');
+    expect(pkg.name).toBe('@agentswitchboard/cli');
     expect(pkg.type).toBe('module');
     expect(pkg.license).toBe('MIT');
+    expect(pkg.publishConfig).toEqual({ access: 'public' });
     expect(pkg.engines?.node).toBe('>=18');
     // Must omit leading "./" so npm's normalizePackageBin does not warn/auto-correct on publish.
     expect(pkg.bin?.agentswitchboard).toBe('bin/agentswitchboard.js');
@@ -291,6 +292,7 @@ describe('packages/cli package manifest & bin', () => {
 
     const helpOut = execFileSync(process.execPath, [binPath, '--help'], { encoding: 'utf8' });
     expect(helpOut).toContain('agentswitchboard');
+    expect(helpOut).toContain('@agentswitchboard/cli');
     expect(helpOut).toContain('recommend <need...>');
   });
 });
