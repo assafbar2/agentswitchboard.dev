@@ -6,7 +6,6 @@ import { getEveryAgent } from '@/lib/catalog';
 import { getDropSchedule } from '@/lib/drops';
 import { NEW_DAYS, newListings, newSince } from '@/lib/freshness';
 import { pageMetadata } from '@/lib/metadata';
-import { isSponsoredLive } from '@/lib/promoted';
 import { newCard, newCardImage } from '@/lib/share-cards';
 import { formatDay, formatNumber, pluralize } from '@/lib/utils';
 
@@ -67,8 +66,7 @@ export default async function NewPage() {
     <>
       <JsonLd schema={listSchema} />
 
-      {/* ── Human view ─────────────────────────────────────────────── */}
-      <div className="human-only container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
+      <div className="container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
         <div className="mb-6 border-b-[3px] border-[var(--dir-ink)]! pb-5">
           <h1 className="mb-3 text-4xl font-extrabold leading-[0.95] tracking-[-0.02em] sm:text-5xl">New listings</h1>
           <p className="mb-3 max-w-3xl text-lg text-[var(--dir-muted)]">
@@ -127,52 +125,6 @@ export default async function NewPage() {
             Every weekly drop<span aria-hidden="true"> →</span>
           </Link>
         </p>
-      </div>
-
-      {/* ── Agent view ─────────────────────────────────────────────── */}
-      <div className="agent-only">
-        <div className="container-wide py-10 max-w-4xl">
-          <div className="mb-6">
-            <div className="agent-accent text-base font-bold mb-1">/new</div>
-            <div className="agent-dim text-xs">
-              {fresh.length} {pluralize(fresh.length, 'listing')} added since {since} (the last {NEW_DAYS} days) ·{' '}
-              {official} official · grouped by drop, newest first
-            </div>
-          </div>
-
-          {groups.length === 0 && <div className="agent-dim text-xs">none since {since}</div>}
-
-          {groups.map(({ drop, agents }) => (
-            <div key={groupId(drop?.date)}>
-              <div className="agent-section-title">
-                {drop ? `drop ${drop.date}` : 'since the last drop'} · {agents.length}
-              </div>
-              {agents.map((agent) => (
-                <Link key={agent.slug} href={`/agents/${agent.slug}`} className="agent-row no-underline hover:underline">
-                  <span className="agent-accent">{agent.slug}</span>
-                  <span className="agent-dim">
-                    {agent.providerName}
-                    {agent.official ? ' · official' : ''}
-                    {isSponsoredLive(agent) ? ' · sponsored' : ''}
-                  </span>
-                  <span className="agent-dim">{agent.createdAt?.slice(0, 10)}</span>
-                </Link>
-              ))}
-            </div>
-          ))}
-
-          <div className="agent-section-title">more</div>
-          <Link href="/drops" className="agent-row no-underline hover:underline">
-            <span className="agent-accent">/drops</span>
-            <span className="agent-dim">every drop</span>
-            <span className="agent-dim" />
-          </Link>
-          <Link href="/changelog#directory-changes" className="agent-row no-underline hover:underline">
-            <span className="agent-accent">/changelog</span>
-            <span className="agent-dim">every addition, update and removal</span>
-            <span className="agent-dim" />
-          </Link>
-        </div>
       </div>
     </>
   );

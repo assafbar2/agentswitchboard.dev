@@ -7,6 +7,8 @@ import {
   boardStatus,
   boardSummary,
   cardBoard,
+  decodeBoardData,
+  encodeBoardData,
   jackCenter,
   JACK_PITCH,
   LIGHT_UP_MS,
@@ -214,5 +216,23 @@ describe('the share card board', () => {
       [false, true],
       [true, true],
     ]);
+  });
+});
+
+describe('compact board serialization', () => {
+  it('round-trips every panel and jack attribute losslessly', () => {
+    const withSponsor = boardOf(
+      [...CATALOG, makeAgent('sponsor-one', { sponsored: true, sponsoredUntil: '2999-01-01', accessMethods: ['api', 'browser-extension'] })],
+      CATEGORIES,
+      dropOf('2026-10-31', ['zeta', 'gamma'])
+    );
+    const encoded = encodeBoardData(withSponsor);
+    expect(encoded.lit).toBe(withSponsor.lit);
+    expect(decodeBoardData(encoded)).toEqual(withSponsor.panels);
+  });
+
+  it('round-trips the full real catalog', async () => {
+    const board = boardOf(await getEveryAgent(), await getAllCategories(), getDropSchedule().drops[0] ?? null);
+    expect(decodeBoardData(encodeBoardData(board))).toEqual(board.panels);
   });
 });

@@ -7,7 +7,6 @@ import { pageMetadata } from '@/lib/metadata';
 import { getAllCategories, getEveryAgent, getListingCategories } from '@/lib/catalog';
 import { getReleases, releaseAnchor } from '@/lib/changelog';
 import { NEW_DAYS } from '@/lib/freshness';
-import { inlineMarkdownToText } from '@/lib/inline-markdown';
 import { logCounts } from '@/lib/log-filter';
 import { ChangelogFilters } from '@/components/ChangelogFilters';
 import { InlineMarkdown } from '@/components/InlineMarkdown';
@@ -45,10 +44,8 @@ export default async function ChangelogPage() {
     .map((c) => ({ slug: c.slug, name: c.name }));
 
   return (
-    <>
-      {/* ── Human view ─────────────────────────────────────────────── */}
-      <div className="human-only container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
-        <div className="max-w-2xl mx-auto">
+    <div className="container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
+      <div className="max-w-2xl mx-auto">
           <div className="mb-6 pb-6 border-b-[3px] border-[var(--dir-ink)]!">
             <h1 className="text-4xl sm:text-5xl font-extrabold leading-[0.95] tracking-[-0.02em] mb-3">Changelog</h1>
             <p className="text-lg text-[var(--dir-muted)]">
@@ -147,9 +144,9 @@ export default async function ChangelogPage() {
                     {e.action === 'removed' || !listed.has(e.slug) ? (
                       <span className="log-name">{e.name}</span>
                     ) : (
-                      <Link href={`/agents/${e.slug}`} className="log-name">
+                      <a href={`/agents/${e.slug}`} className="log-name">
                         {e.name}
-                      </Link>
+                      </a>
                     )}
                     <span aria-hidden="true" className="dir-row-leader" />
                     <span className="log-when">
@@ -164,43 +161,5 @@ export default async function ChangelogPage() {
           </section>
         </div>
       </div>
-
-      {/* ── Agent view ─────────────────────────────────────────────── */}
-      <div className="agent-only">
-        <div className="container-wide py-10 max-w-4xl">
-          <div className="mb-6">
-            <div className="agent-accent text-base font-bold mb-1">/changelog</div>
-            <div className="agent-dim text-xs">
-              {`${releases.length} releases · ${entries.length} directory entries · newest first · source: CHANGELOG.md · each release's highlights, with the page to try each: /whats-new`}
-            </div>
-          </div>
-          <div className="agent-section-title">releases</div>
-          {releases.map((release) => (
-            <div key={release.version} className="mb-3">
-              <div className="agent-row">
-                <span className="agent-accent">{release.version}</span>
-                <span className="agent-dim">{release.title}</span>
-                <span className="agent-dim">{release.date}</span>
-              </div>
-              {release.sections.flatMap((section) =>
-                section.items.map((item, i) => (
-                  <div key={`${section.name}-${i}`} className="agent-dim text-xs leading-relaxed pl-4">
-                    {section.name.toLowerCase()}: {inlineMarkdownToText(item)}
-                  </div>
-                ))
-              )}
-            </div>
-          ))}
-          <div className="agent-section-title">directory entries</div>
-          {entries.map((e, i) => (
-            <div key={`${e.slug}-${e.action}-${i}`} className="agent-row">
-              <span className="agent-accent">{e.action}</span>
-              <span className="agent-dim">{e.slug}</span>
-              <span className="agent-dim">{e.date ?? ''} {e.note ?? ''}</span>
-            </div>
-          ))}
-        </div>
-      </div>
-    </>
   );
 }

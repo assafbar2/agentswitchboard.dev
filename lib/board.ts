@@ -102,6 +102,74 @@ export function boardSummary(board: Board): BoardSummary {
   };
 }
 
+const ACCESS_TO_CODE: Record<Agent['accessMethods'][number], string> = {
+  api: 'a',
+  mcp: 'm',
+  cli: 'c',
+  'browser-extension': 'e',
+};
+
+const CODE_TO_ACCESS: Record<string, Agent['accessMethods'][number]> = {
+  a: 'api',
+  m: 'mcp',
+  c: 'cli',
+  e: 'browser-extension',
+};
+
+/** Compact tuple for static /switchboard/board.json: [slug, name, provider, accessCodes, flagsMask]. */
+export type CompactJack = [slug: string, name: string, provider: string, accessCodes: string, flags: number];
+
+export interface CompactBoardData {
+  lit: number;
+  panels: [slug: string, name: string, jacks: CompactJack[]][];
+}
+
+const FLAG_OFFICIAL = 1;
+const FLAG_LIT = 2;
+const FLAG_SPONSORED = 4;
+
+/** Encodes a full Board into compact static JSON so /switchboard HTML stays lightweight. */
+export function encodeBoardData(board: Board): CompactBoardData {
+  return {
+    lit: board.lit,
+    panels: board.panels.map((panel) => [
+      panel.slug,
+      panel.name,
+      panel.jacks.map((jack) => {
+        const accessCodes = jack.access.map((m) => ACCESS_TO_CODE[m]).join('');
+        const flags =
+          (jack.official ? FLAG_OFFICIAL : 0) |
+          (jack.lit ? FLAG_LIT : 0) |
+          (jack.sponsored ? FLAG_SPONSORED : 0);
+        return [jack.slug, jack.name, jack.provider, accessCodes, flags];
+      }),
+    ]),
+  };
+}
+
+export function decodeBoardData(data: CompactBoardData): BoardPanel[] {
+  return data.panels.map(([slug, name, jacks]) => ({
+    slug,
+    name,
+    jacks: jacks.map(([jSlug, jName, provider, accessCodes, flags]) => {
+      const access: Agent['accessMethods'] = [];
+      for (const ch of accessCodes) {
+        const method = CODE_TO_ACCESS[ch];
+        if (method) access.push(method);
+      }
+      return {
+        slug: jSlug,
+        name: jName,
+        provider,
+        access,
+        official: Boolean(flags & FLAG_OFFICIAL),
+        lit: Boolean(flags & FLAG_LIT),
+        ...(flags & FLAG_SPONSORED ? { sponsored: true } : {}),
+      };
+    }),
+  }));
+}
+
 /** "the Oct 31, 2026 drop" */
 export function boardDropName(board: Pick<Board, 'drop'>): string {
   return board.drop ? `the ${formatDay(board.drop)} drop` : 'the newest drop';

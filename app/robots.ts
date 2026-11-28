@@ -33,18 +33,30 @@ export const LINK_PREVIEW_BOTS = [
 /**
  * AI search crawlers and the fetchers assistants send for one person's ask.
  * They put pages in AI answers with a link back, so they get the same rules
- * as everyone without the crawl delay. Training crawlers (GPTBot, ClaudeBot,
- * Google-Extended, CCBot) stay under `*`.
+ * as everyone without the crawl delay.
  */
 export const AI_SEARCH_BOTS = ['OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User'];
 
+/**
+ * AI training crawlers. Static catalog pages are CDN-cached and shrunk under
+ * 150 KB, so they crawl static routes without the generic 5-second delay while
+ * query pages, /api/recommend, /home/answer and share cards stay disallowed.
+ * Other generic crawlers (such as CCBot) remain under `*` with crawlDelay: 5.
+ */
+export const AI_TRAINING_BOTS = ['GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended'];
+
 type Rule = Extract<MetadataRoute.Robots['rules'], unknown[]>[number];
 
-/** `rules` with a group for AI_SEARCH_BOTS after `*`: its rules, without its crawl delay. */
-function withAiSearch(rules: Rule[]): Rule[] {
+/** `rules` with groups for AI_SEARCH_BOTS and AI_TRAINING_BOTS after `*`: its rules, without its crawl delay. */
+function withAiCrawlers(rules: Rule[]): Rule[] {
   const at = rules.findIndex((r) => r.userAgent === '*');
   const { allow, disallow } = rules[at];
-  return [...rules.slice(0, at + 1), { userAgent: AI_SEARCH_BOTS, allow, disallow }, ...rules.slice(at + 1)];
+  return [
+    ...rules.slice(0, at + 1),
+    { userAgent: AI_SEARCH_BOTS, allow, disallow },
+    { userAgent: AI_TRAINING_BOTS, allow, disallow },
+    ...rules.slice(at + 1),
+  ];
 }
 
 /** SEO-tool crawlers: they index the site for their own products and send no visitors. */
@@ -56,7 +68,7 @@ export const SCRAPER_BOTS = ['Lightpanda', 'Bytespider'];
 export default function robots(): MetadataRoute.Robots {
   const base = process.env.NEXT_PUBLIC_APP_URL || 'https://agentswitchboard.dev';
   return {
-    rules: withAiSearch([
+    rules: withAiCrawlers([
       {
         userAgent: '*',
         allow: '/',

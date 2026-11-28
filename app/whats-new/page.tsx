@@ -7,7 +7,6 @@ import { Highlights } from '@/components/Highlights';
 import { getEveryAgent } from '@/lib/catalog';
 import { getReleases, highlightedReleases } from '@/lib/changelog';
 import { getDropSchedule } from '@/lib/drops';
-import { inlineMarkdownToText } from '@/lib/inline-markdown';
 import { pageMetadata } from '@/lib/metadata';
 import { whatsNewCard, whatsNewCardImage } from '@/lib/share-cards';
 import { getStacks } from '@/lib/stacks';
@@ -47,10 +46,8 @@ export default async function WhatsNewPage() {
   const entries = whatsNewEntries(releases, getDropSchedule().drops, getStacks(), await getEveryAgent());
 
   return (
-    <>
-      {/* ── Human view ─────────────────────────────────────────────── */}
-      <div className="human-only container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
-        <div className="max-w-3xl">
+    <div className="container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
+      <div className="max-w-3xl">
           <div className="mb-6 border-b-[3px] border-[var(--dir-ink)]! pb-5">
             <h1 className="mb-3 text-4xl font-extrabold leading-[0.95] tracking-[-0.02em] sm:text-5xl">
               What&apos;s new
@@ -128,55 +125,5 @@ export default async function WhatsNewPage() {
           </p>
         </div>
       </div>
-
-      {/* ── Agent view ─────────────────────────────────────────────── */}
-      <div className="agent-only">
-        <div className="container-wide py-10 max-w-4xl">
-          <div className="mb-6">
-            <div className="agent-accent text-base font-bold mb-1">/whats-new</div>
-            <div className="agent-dim text-xs">
-              what you can do on the site that you couldn&apos;t before, release by release since {oldest.version},
-              and each weekly drop · each line is a feature and the page to try it
-            </div>
-          </div>
-
-          {entries.map((entry) => (
-            <div key={entry.id}>
-              <div className="agent-section-title">
-                {entry.label} · {entry.title} · {entry.date}
-              </div>
-              {entry.highlights.map((h, i) => (
-                <Link key={i} href={h.tryIt} className="agent-row agent-row-stack no-underline hover:underline">
-                  <span className="agent-accent">{h.tryIt}</span>
-                  <span className="agent-dim">{inlineMarkdownToText(h.text)}</span>
-                  <span className="agent-dim" />
-                </Link>
-              ))}
-            </div>
-          ))}
-
-          <div className="agent-section-title">feeds</div>
-          {FEEDS.map(({ path, format }) => (
-            <EndpointLink key={path} href={path} className="agent-row no-underline hover:underline">
-              <span className="agent-accent">{path}</span>
-              <span className="agent-dim">{format}: every release and weekly drop, newest first</span>
-              <span className="agent-dim" />
-            </EndpointLink>
-          ))}
-
-          <div className="agent-section-title">more</div>
-          <Link href="/changelog#releases" className="agent-row no-underline hover:underline">
-            <span className="agent-accent">/changelog</span>
-            <span className="agent-dim">every release in full, then every directory change</span>
-            <span className="agent-dim" />
-          </Link>
-          <Link href="/new" className="agent-row no-underline hover:underline">
-            <span className="agent-accent">/new</span>
-            <span className="agent-dim">the listings added lately</span>
-            <span className="agent-dim" />
-          </Link>
-        </div>
-      </div>
-    </>
   );
 }
