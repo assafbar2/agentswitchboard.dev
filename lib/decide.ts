@@ -93,7 +93,11 @@ export function compareDecision(
     status: 400,
     error: 'too_few_listings',
     message: `Name 2 or 3 listings to compare${agents.length === 1 ? `; only ${agents[0].name} was found` : ''}.${said(texts)}${next}`,
-    extra: { notes: texts, suggestions: suggestions.map(decisionAgent) },
+    extra: {
+      notes: texts,
+      suggestions: suggestions.map(decisionAgent),
+      ...(agents.length === 1 ? { agent: decisionAgent(agents[0]) } : {}),
+    },
   };
 }
 

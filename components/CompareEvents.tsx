@@ -1,21 +1,15 @@
 'use client';
 
 /**
- * Counts a compare page as Vercel Analytics events: `compare_view` once per
- * comparison shown, and `useit_deeplink` for its "Add to Cursor" links. One
- * listener for the page keeps the table server-rendered.
+ * Counts interactive `useit_deeplink` clicks on "Add to Cursor" links inside a
+ * compare table. One listener for the page keeps curated compare tables
+ * server-rendered without firing an auto-mount pageview duplicate.
  */
 
-import { useEffect, type MouseEvent, type ReactNode } from 'react';
+import type { MouseEvent, ReactNode } from 'react';
 import { count } from '@/lib/analytics';
 
-export function CompareEvents({ slugs, curated, children }: { slugs: string[]; curated: boolean; children: ReactNode }) {
-  const key = slugs.join(',');
-
-  useEffect(() => {
-    if (key) count('compare_view', { n: key.split(',').length, curated });
-  }, [key, curated]);
-
+export function CompareEvents({ children }: { children: ReactNode }) {
   function onClick(event: MouseEvent<HTMLDivElement>) {
     const link = (event.target as Element).closest<HTMLAnchorElement>('a[data-useit="deeplink"]');
     const { slug, client } = link?.dataset ?? {};

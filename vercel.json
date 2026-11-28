@@ -7,12 +7,32 @@
   },
   "routes": [
     {
+      "src": "^/.*$",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:Twitterbot|facebookexternalhit|LinkedInBot|Slackbot|Discordbot|TelegramBot|WhatsApp|redditbot|Pinterestbot|Embedly|Iframely|ChatGPT-User|Perplexity-User|Claude-User|MistralAI-User).*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
       "src": "^/(?:.+/)?card\\.png$",
       "has": [
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -36,7 +56,127 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:Twitterbot|facebookexternalhit|LinkedInBot|Slackbot|Discordbot|TelegramBot|WhatsApp|redditbot|Pinterestbot|Embedly|Iframely|ChatGPT-User|Perplexity-User|Claude-User|MistralAI-User).*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "^/compare$",
+      "has": [
+        {
+          "type": "query",
+          "key": "b"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:Twitterbot|facebookexternalhit|LinkedInBot|Slackbot|Discordbot|TelegramBot|WhatsApp|redditbot|Pinterestbot|Embedly|Iframely|ChatGPT-User|Perplexity-User|Claude-User|MistralAI-User).*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "^/compare$",
+      "has": [
+        {
+          "type": "query",
+          "key": "c"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:Twitterbot|facebookexternalhit|LinkedInBot|Slackbot|Discordbot|TelegramBot|WhatsApp|redditbot|Pinterestbot|Embedly|Iframely|ChatGPT-User|Perplexity-User|Claude-User|MistralAI-User).*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "^/compare$",
+      "has": [
+        {
+          "type": "query",
+          "key": "d"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:Twitterbot|facebookexternalhit|LinkedInBot|Slackbot|Discordbot|TelegramBot|WhatsApp|redditbot|Pinterestbot|Embedly|Iframely|ChatGPT-User|Perplexity-User|Claude-User|MistralAI-User).*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "^/compare$",
+      "has": [
+        {
+          "type": "query",
+          "key": "e"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:Twitterbot|facebookexternalhit|LinkedInBot|Slackbot|Discordbot|TelegramBot|WhatsApp|redditbot|Pinterestbot|Embedly|Iframely|ChatGPT-User|Perplexity-User|Claude-User|MistralAI-User).*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "^/compare$",
+      "has": [
+        {
+          "type": "query",
+          "key": "f"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -60,7 +200,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -84,7 +224,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -108,7 +248,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -132,7 +272,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -156,7 +296,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -180,7 +320,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -204,7 +344,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -228,7 +368,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -252,7 +392,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -276,7 +416,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -300,7 +440,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [
@@ -324,7 +464,7 @@
         {
           "type": "header",
           "key": "user-agent",
-          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy).*"
+          "value": ".*(?:[Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|GoogleOther|meta-externalagent|meta-webindexer|Barkrowler|Scrapy|[Ll]ightpanda|HeadlessChrome|PhantomJS|Playwright|Puppeteer|Selenium|WebDriver|chromedp|Cypress).*"
         }
       ],
       "missing": [

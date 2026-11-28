@@ -27,10 +27,10 @@ const SLUG = /^[a-z0-9][a-z0-9-]{0,80}$/;
  *    mix. The pair page builds only the curated ones, so an arbitrary address
  *    never reaches the page cache.
  *
- * 4. /browse, /compare, /stack and /operator render per request from their
- *    query. A request with none of the keys the page reads (bare, or only
- *    tracking tags such as utm_* or fbclid) is served from the page's
- *    prerendered copy at <page>/all, so it comes from the CDN.
+ * 4. /browse, /stack and /operator render per request from their query. A
+ *    request with none of the keys the page reads (bare, or only tracking tags
+ *    such as utm_* or fbclid) is served from the page's prerendered copy at
+ *    <page>/all, so it comes from the CDN. (/compare is pure static.)
  */
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -100,7 +100,6 @@ export const config = {
     '/.well-known/openai-apps-challenge',
     '/compare/:pair',
     '/browse',
-    '/compare',
     '/stack',
     '/operator',
   ],

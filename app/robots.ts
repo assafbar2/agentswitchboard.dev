@@ -50,6 +50,9 @@ function withAiSearch(rules: Rule[]): Rule[] {
 /** SEO-tool crawlers: they index the site for their own products and send no visitors. */
 export const SEO_TOOL_BOTS = ['AhrefsBot', 'SemrushBot', 'MJ12bot', 'DotBot', 'BLEXBot', 'DataForSeoBot', 'Barkrowler', 'serpstatbot'];
 
+/** Headless and aggressive scrapers disallowed site-wide for hygiene; vercel.json enforces the block at the edge. */
+export const SCRAPER_BOTS = ['Lightpanda', 'Bytespider'];
+
 export default function robots(): MetadataRoute.Robots {
   const base = process.env.NEXT_PUBLIC_APP_URL || 'https://agentswitchboard.dev';
   return {
@@ -64,6 +67,7 @@ export default function robots(): MetadataRoute.Robots {
       },
       { userAgent: LINK_PREVIEW_BOTS, allow: '/', disallow: ['/_next/'] },
       { userAgent: SEO_TOOL_BOTS, disallow: '/' },
+      { userAgent: SCRAPER_BOTS, disallow: '/' },
     ]),
     sitemap: `${base}/sitemap.xml`,
   };

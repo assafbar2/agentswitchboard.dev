@@ -14,6 +14,10 @@ const CRAWLERS = {
   GoogleOther: 'Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36 (compatible; GoogleOther)',
   ClaudeBot: 'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)',
 };
+const HEADLESS = {
+  Lightpanda: 'Lightpanda/1.0',
+  HeadlessChrome: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/130.0.0.0 Safari/537.36',
+};
 const FETCHED_FOR_PEOPLE = {
   browser: UA['user-agent'],
   Twitterbot: 'Twitterbot/1.0',
@@ -95,6 +99,14 @@ test.describe('vercel.json turns crawlers away from query pages and share cards'
   test('a crawler still gets the bare pages, a listing and the catalog API', async ({ page }) => {
     for (const path of ['/compare', '/stacks', '/operator', '/agents/linear', '/api/agents?limit=1']) {
       expect.soft(await status(page, path, CRAWLERS.PerplexityBot), path).toBe(200);
+    }
+  });
+
+  test('Lightpanda and HeadlessChrome are denied site-wide', async ({ page }) => {
+    for (const [name, ua] of Object.entries(HEADLESS)) {
+      for (const path of ['/', `/compare?${MIX}`]) {
+        expect.soft(await status(page, path, ua), `${name} ${path}`).toBe(403);
+      }
     }
   });
 });

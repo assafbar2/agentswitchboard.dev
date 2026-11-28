@@ -263,7 +263,7 @@ test.describe('the tray', () => {
     await expect(page).toHaveURL(new RegExp(`/compare\\?a=${picked[0]}&b=${picked[1]}$`));
     await expect(table(page).locator('thead th')).toHaveCount(2);
     await expect(tray).toHaveCount(0);
-    expect(await events(page, 'compare_view')).toEqual([{ n: 2, curated: !notCurated(...picked) }]);
+    expect(await events(page, 'compare_view')).toEqual([]);
 
     await page.goto('/browse');
     await page.getByRole('complementary', { name: 'Compare', exact: true }).getByRole('button', { name: 'Clear' }).click();

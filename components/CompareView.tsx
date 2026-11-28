@@ -280,7 +280,7 @@ export function CompareView({ agents, notes, curated, suggestions, comparisons, 
     <>
       {/* ── Human view ─────────────────────────────────────────────── */}
       <div className="human-only container-wide section font-[family-name:var(--font-display)] text-[var(--dir-ink)]">
-        <CompareEvents slugs={compared ? slugs : []} curated={!!curated}>
+        <CompareEvents>
           <div className="mx-auto max-w-5xl">
             <header className="mb-6 border-b-[3px] border-[var(--dir-ink)]! pb-5">
               {curated && <p className="dir-label mb-2 text-[var(--dir-muted)]">Comparison</p>}
