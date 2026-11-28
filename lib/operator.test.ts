@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getEveryAgent } from './catalog';
-import { OPERATOR_ALTERNATIVES, pickedBecause, putThrough } from './operator';
+import { isExactNamedListing, isExplicitlyNamed, OPERATOR_ALTERNATIVES, pickedBecause, putThrough } from './operator';
 import { OPERATOR_EXAMPLES } from './request-parts';
 import { getTasks, type Task } from './tasks';
 import type { Agent, Category } from './types';
@@ -243,6 +243,57 @@ describe('putThrough', () => {
     const promote = (a: Agent) => a.slug === 'cli-mailer';
     expect(slugs([putThrough('send email with an MCP', tasks, catalog, promote).parts[0].pick])).toEqual(['mcp-mailer']);
     expect(slugs([putThrough('send email', tasks, catalog, promote).parts[0].pick])).toEqual(['cli-mailer']);
+  });
+
+  it('with promote, keeps an explicitly named listing #1 instead of overriding with an unrelated promoted competitor', () => {
+    const catalog = [
+      listing('agentmail', 'Email inbox API built for AI agents.', {
+        name: 'AgentMail',
+        providerName: 'AgentMail',
+        sponsored: true,
+      }),
+      listing('resend-mcp', 'Official Resend MCP server for sending email.', {
+        name: 'Resend MCP',
+        providerName: 'Resend',
+        official: true,
+      }),
+      listing('resend-inboxes', 'Inbound and outbound email inboxes by Resend.', {
+        name: 'Resend Inboxes',
+        providerName: 'Resend',
+        official: true,
+      }),
+    ];
+    const promote = (a: Agent) => a.slug === 'agentmail';
+
+    // Named brand: Resend stays #1 instead of being overridden by Sponsored AgentMail.
+    const namedBrand = putThrough('send email with Resend', tasks, catalog, promote).parts[0];
+    expect(namedBrand.pick?.slug).toBe('resend-inboxes');
+    expect(namedBrand.promoted).toBe(false);
+    expect(slugs(namedBrand.alternatives)).toContain('agentmail');
+
+    // Exact slug match selects that exact listing over a higher-ranked sibling from the same brand.
+    const exactSlug = putThrough('send email with resend-mcp', tasks, catalog, promote).parts[0];
+    expect(exactSlug.pick?.slug).toBe('resend-mcp');
+    expect(exactSlug.promoted).toBe(false);
+
+    // Generic task query still puts Sponsored AgentMail #1.
+    const generic = putThrough('send email', tasks, catalog, promote).parts[0];
+    expect(generic.pick?.slug).toBe('agentmail');
+    expect(generic.promoted).toBe(true);
+
+    // Explicitly naming the Sponsored listing itself returns it #1 organically (promoted: false).
+    const selfNamed = putThrough('send email with AgentMail', tasks, catalog, promote).parts[0];
+    expect(selfNamed.pick?.slug).toBe('agentmail');
+    expect(selfNamed.promoted).toBe(false);
+  });
+
+  it('isExactNamedListing and isExplicitlyNamed never treat generic task/domain words as brand names', () => {
+    const genericAgent = listing('email-mcp', 'Sends email.', { name: 'Email MCP', providerName: 'Email' });
+    const resend = listing('resend-mcp', 'Sends email.', { name: 'Resend MCP', providerName: 'Resend' });
+    expect(isExactNamedListing('send email mcp', genericAgent, mail)).toBe(false);
+    expect(isExplicitlyNamed('send email', genericAgent, mail)).toBe(false);
+    expect(isExplicitlyNamed('send email with Resend', resend, mail)).toBe(true);
+    expect(isExactNamedListing('send email with resend-mcp', resend, mail)).toBe(true);
   });
 });
 

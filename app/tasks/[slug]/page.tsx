@@ -12,7 +12,7 @@ import { getAllCategories, getOrganicAgents } from '@/lib/catalog';
 import { pageMetadata } from '@/lib/metadata';
 import { PROMOTED_NOTE, promotedFirst, promotion, today } from '@/lib/promoted';
 import { taskMatches } from '@/lib/search';
-import { answerDate, taskAnswer } from '@/lib/task-answers';
+import { answerDate, taskAnswer, taskMetaDescription } from '@/lib/task-answers';
 import { taskCard, taskCardImage } from '@/lib/share-cards';
 import { COMPARISON_SIZE, comparedAsOf } from '@/lib/task-comparison';
 import { getStacks, stacksInOrder } from '@/lib/stacks';
@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props, parent: ResolvingMetad
   return pageMetadata(
     {
       title: taskTitle(task),
-      description: `${task.blurb} ${fits.length} tools do it, including ${joinList(fits.slice(0, 3).map((a) => a.name))}.`,
+      description: taskMetaDescription(task, fits, today()),
       path: `/tasks/${task.slug}`,
       image: taskCardImage(task.slug, taskCard(task, fits)),
       markdown: `/tasks/${task.slug}.md`,

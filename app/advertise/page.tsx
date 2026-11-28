@@ -2,6 +2,8 @@ import Link from '@/components/Link';
 import type { Metadata, ResolvingMetadata } from 'next';
 import { pageMetadata } from '@/lib/metadata';
 import { SponsoredBadge } from '@/components/SponsoredBadge';
+import { SponsorInquiryForm } from '@/components/SponsorInquiryForm';
+import { SPONSOR_PACKAGES } from '@/lib/sponsor-packages';
 
 export function generateMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
   return pageMetadata(
@@ -14,49 +16,6 @@ export function generateMetadata(_props: unknown, parent: ResolvingMetadata): Pr
     parent
   );
 }
-
-const SPONSOR_EMAIL = 'barnir@agentmail.to';
-
-/**
- * The packages on offer, in US dollars, paid once per term. Payment is a Stripe
- * Payment Link sent by email after a request is approved, never a button on
- * this page.
- */
-const SPONSOR_PACKAGES: readonly { id: string; name: string; includes: readonly string[]; price: string }[] = [
-  {
-    id: '1-week',
-    name: '1 week',
-    includes: ['The homepage Sponsored slot for 7 days', "That week's drop page", 'The Sponsored label for the term'],
-    price: '$29',
-  },
-  {
-    id: '4-weeks',
-    name: '4 weeks',
-    includes: ['The homepage Sponsored slot for 28 days', 'Four weekly drop pages', 'The Sponsored label for the term'],
-    price: '$99',
-  },
-  {
-    id: '12-weeks',
-    name: '12 weeks',
-    includes: ['The homepage Sponsored slot for 84 days', 'Twelve weekly drop pages', 'The Sponsored label for the term'],
-    price: '$249',
-  },
-];
-
-const REQUEST_HREF = `mailto:${SPONSOR_EMAIL}?subject=${encodeURIComponent(
-  'Sponsored slot request — Agent Switchboard'
-)}&body=${encodeURIComponent(
-  [
-    'Listing (its agentswitchboard.dev page, or your product URL if it is not listed yet):',
-    '',
-    `Package (${SPONSOR_PACKAGES.map((p) => p.name).join(', ')}):`,
-    '',
-    'Week you would like to start:',
-    '',
-    'Your name and company:',
-    '',
-  ].join('\n')
-)}`;
 
 const LINK = 'font-semibold text-[var(--dir-ink)] underline decoration-1 underline-offset-2 hover:decoration-2';
 
@@ -160,19 +119,14 @@ export default function AdvertisePage() {
               How it works
             </h2>
             <ol className="list-decimal space-y-1 pl-6">
-              <li>Request a slot by email with your listing and the package you want.</li>
+              <li>Submit the request form below with your listing and the package you want.</li>
               <li>The maintainer reviews the listing and replies with a start week.</li>
               <li>Once approved, you get a Stripe payment link by email. Nothing is paid on this site.</li>
               <li>The slot goes live after payment and comes off when the term ends.</li>
             </ol>
-            <div className="mt-6">
-              <a
-                href={REQUEST_HREF}
-                className="inline-flex min-h-11 items-center justify-center gap-2 bg-[var(--dir-yellow)] px-6 text-[17px] font-extrabold text-[var(--dir-on-yellow)] no-underline hover:underline"
-              >
-                Request a slot <span aria-hidden="true">→</span>
-              </a>
-              <p className="mt-2 text-[15px] text-[var(--dir-muted)]">Opens an email to {SPONSOR_EMAIL}.</p>
+            <div id="request-slot" className="mt-6 border-[3px] border-[var(--dir-ink)]! p-5 sm:p-6 scroll-mt-20">
+              <h3 className="dir-bar mb-4">Request a slot</h3>
+              <SponsorInquiryForm />
             </div>
           </section>
         </div>
