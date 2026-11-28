@@ -8,7 +8,7 @@
     "node": ">=18"
   },
   "bin": {
-    "agentswitchboard": "./bin/agentswitchboard.js"
+    "agentswitchboard": "bin/agentswitchboard.js"
   },
   "main": "./src/cli.js",
   "exports": {
