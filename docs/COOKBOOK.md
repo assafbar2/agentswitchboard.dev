@@ -3,7 +3,7 @@
 Copy-paste setup snippets and minimal SDK integrations for [Agent Switchboard](https://agentswitchboard.dev).
 
 - **Remote MCP server:** `https://agentswitchboard.dev/api/mcp` (Streamable HTTP, no auth, 10 tools, 100% organic ranking)
-- **REST API:** `https://agentswitchboard.dev/api/agents` (no auth, open CORS, 120 req/min per IP)
+- **REST API:** `https://agentswitchboard.dev/api/agents` (no auth, open CORS, 110 req/min per IP)
 - **OpenAPI:** `https://agentswitchboard.dev/openapi.json`
 - **Full plain-text index:** `https://agentswitchboard.dev/llms-full.txt`
 
