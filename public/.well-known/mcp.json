@@ -346,6 +346,29 @@
             ],
             "description": "YYYY-MM-DD the Verified listing was last checked (its link and access path), from its last update; null when it is not Verified"
           },
+          "lastCheckedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "ISO 8601 UTC timestamp of the latest automated endpoint health probe (homepage, MCP endpoint, API base URL, quickstart); null when not yet probed. Separate from editorial updatedAt."
+          },
+          "healthStatus": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "ok",
+                  "degraded",
+                  "dead"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Latest automated endpoint probe result: ok (all probed endpoints live or auth-protected), degraded (partial failure, timeout, rate limit, or bot-block), or dead (unreachable or 404); null when not yet probed."
+          },
           "pricing": {
             "anyOf": [
               {
@@ -734,6 +757,8 @@
           "supportsPushNotifications",
           "updatedAt",
           "lastChecked",
+          "lastCheckedAt",
+          "healthStatus",
           "pricing",
           "pricingUrl",
           "openSource",

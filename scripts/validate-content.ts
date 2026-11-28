@@ -17,6 +17,7 @@ import { z } from 'zod';
 import { COMPARISON_INTRO_MAX, COMPARISON_INTRO_MIN, comparisonProblems, pairUnsafeSlugs } from '../lib/compare';
 import { COMPARE_MAX } from '../lib/compare-link';
 import { DROP_INTRO_MAX, groupDrops, type Drop } from '../lib/drops';
+import { HealthFileSchema } from '../lib/health';
 import { registryProblems, vendorsForUrl, type OfficialVendor } from '../lib/official';
 import {
   STACK_MAX_ITEMS,
@@ -429,6 +430,27 @@ function checkIcons(listings: Set<string>): { slugs: Set<string>; errors: number
   return { slugs: new Set(Object.keys(manifest)), errors };
 }
 
+/** Validate content/health.json schema when present (written by scripts/check-links.ts). */
+function checkHealth(): { count: number; errors: number } {
+  const p = path.join(CONTENT, 'health.json');
+  if (!fs.existsSync(p)) return { count: 0, errors: 0 };
+  let raw: unknown;
+  try {
+    raw = JSON.parse(fs.readFileSync(p, 'utf8'));
+  } catch (e) {
+    console.log(`❌ content/health.json: invalid JSON — ${(e as Error).message}`);
+    return { count: 0, errors: 1 };
+  }
+  const result = HealthFileSchema.safeParse(raw);
+  if (!result.success) {
+    for (const issue of result.error.issues) {
+      console.log(`❌ content/health.json: ${issue.path.join('.')}: ${issue.message}`);
+    }
+    return { count: 0, errors: result.error.issues.length };
+  }
+  return { count: Object.keys(result.data).length, errors: 0 };
+}
+
 /** Parse and check content/official-vendors.json; returns the vendors and a violation count. */
 function loadOfficialVendors(): { vendors: OfficialVendor[]; errors: number } {
   const p = path.join(CONTENT, 'official-vendors.json');
@@ -608,6 +630,8 @@ function main() {
 
   const icons = checkIcons(slugs);
   errors += icons.errors;
+  const health = checkHealth();
+  errors += health.errors;
   const drops = checkChangelogAndDrops(updatedAt);
   errors += drops.errors;
   const stacks = checkStacks(published, drops.drops);
@@ -626,7 +650,7 @@ function main() {
 
   if (errors === 0) {
     console.log(
-      `✅ content valid: ${files.length} agents (${flagged} official, ${official.vendors.length} vendors), ${validCategorySlugs.size} categories, ${icons.slugs.size} icons, ${drops.drops.length} drops, ${stacks.stacks} stacks, ${tasks.tasks} tasks, ${comparisons.comparisons} comparisons, 0 violations`
+      `✅ content valid: ${files.length} agents (${flagged} official, ${official.vendors.length} vendors), ${validCategorySlugs.size} categories, ${icons.slugs.size} icons, ${health.count} health records, ${drops.drops.length} drops, ${stacks.stacks} stacks, ${tasks.tasks} tasks, ${comparisons.comparisons} comparisons, 0 violations`
     );
   } else {
     console.log(`\n❌ ${errors} violation(s) across content/ — fix before merging.`);

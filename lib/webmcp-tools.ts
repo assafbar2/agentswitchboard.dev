@@ -44,7 +44,11 @@ import { withoutPlacement } from '@/lib/organic';
 import { MAX_ALTERNATIVES } from '@/lib/related';
 import { AUTH_TYPES, SORT_ORDERS, invalidSinceMessage } from '@/lib/search';
 import { REQUESTED_MAX } from '@/lib/shared-stack';
-import { DEPLOYMENT_MODELS, LIFECYCLE_STATES, PRICING_MODELS } from '@/lib/types';
+import {
+  HEALTH_STATUS_DESCRIPTION,
+  LAST_CHECKED_AT_DESCRIPTION,
+} from '@/lib/health-format';
+import { DEPLOYMENT_MODELS, HEALTH_STATUSES, LIFECYCLE_STATES, PRICING_MODELS } from '@/lib/types';
 
 export type ToolResult = {
   content: { type: 'text'; text: string }[];
@@ -282,6 +286,12 @@ export const WEBMCP_TOOLS: WebMcpTool[] = [
         supportsPushNotifications: { type: 'boolean' },
         createdAt: { type: ['string', 'null'] },
         updatedAt: { type: ['string', 'null'] },
+        lastCheckedAt: { type: ['string', 'null'], description: LAST_CHECKED_AT_DESCRIPTION },
+        healthStatus: {
+          type: ['string', 'null'],
+          enum: [...HEALTH_STATUSES, null],
+          description: HEALTH_STATUS_DESCRIPTION,
+        },
         pricing: { type: ['string', 'null'], enum: [...PRICING_MODELS, null] },
         pricingUrl: { type: ['string', 'null'] },
         openSource: { type: ['boolean', 'null'] },

@@ -784,6 +784,16 @@
               "tier": { "type": ["string", "null"] },
               "createdAt": { "type": ["string", "null"], "format": "date-time" },
               "updatedAt": { "type": ["string", "null"], "format": "date-time" },
+              "lastCheckedAt": {
+                "type": ["string", "null"],
+                "format": "date-time",
+                "description": "ISO 8601 UTC timestamp of the latest automated endpoint health probe (homepage, MCP endpoint, API base URL, quickstart); null when not yet probed. Separate from editorial updatedAt."
+              },
+              "healthStatus": {
+                "type": ["string", "null"],
+                "enum": ["ok", "degraded", "dead", null],
+                "description": "Latest automated endpoint probe result: ok (all probed endpoints live or auth-protected), degraded (partial failure, timeout, rate limit, or bot-block), or dead (unreachable or 404); null when not yet probed."
+              },
               "pricing": {
                 "type": ["string", "null"],
                 "enum": ["free", "freemium", "paid", "usage-based", "enterprise", "open-source", null],
