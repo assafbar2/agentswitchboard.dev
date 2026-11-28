@@ -95,7 +95,7 @@ export function commandConfig(command: string): { command: string; args: string[
   return { command: bin, args };
 }
 
-function cursorInstallUrl(slug: string, config: McpServerConfig): string {
+export function cursorInstallUrl(slug: string, config: McpServerConfig): string {
   return `cursor://anysphere.cursor-deeplink/mcp/install?name=${encodeURIComponent(slug)}&config=${encodeURIComponent(btoa(JSON.stringify(config)))}`;
 }
 

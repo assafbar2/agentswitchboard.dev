@@ -1,8 +1,8 @@
 import * as fs from 'fs';
 import { describe, expect, it } from 'vitest';
-import robots, { AI_SEARCH_BOTS, LINK_PREVIEW_BOTS, SEO_TOOL_BOTS } from '@/app/robots';
+import robots, { AI_SEARCH_BOTS, LINK_PREVIEW_BOTS, SCRAPER_BOTS, SEO_TOOL_BOTS } from '@/app/robots';
 import sitemap from '@/app/sitemap';
-import { compareHref } from '@/lib/compare-link';
+import { COMPARE_QUERY_KEYS, compareHref } from '@/lib/compare-link';
 import { operatorHref } from '@/lib/request-parts';
 import { stackHref } from '@/lib/stack-link';
 import vercel from '@/vercel.json';
@@ -100,8 +100,14 @@ describe('robots.txt', () => {
     for (const bot of ['GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot']) expect(groupFor(bot), bot).toEqual(everyone);
   });
 
-  it('turns SEO-tool crawlers away from the whole site', () => {
+  it('turns SEO-tool crawlers and named scraper bots away from the whole site', () => {
     for (const bot of SEO_TOOL_BOTS) expect(allowed(bot, '/agents/agentmail'), bot).toBe(false);
+    expect(SCRAPER_BOTS).toEqual(expect.arrayContaining(['Lightpanda', 'Bytespider']));
+    for (const bot of SCRAPER_BOTS) {
+      expect(allowed(bot, '/'), bot).toBe(false);
+      expect(allowed(bot, '/agents/agentmail'), bot).toBe(false);
+      expect(allowed(bot, '/compare'), bot).toBe(false);
+    }
   });
 });
 
@@ -115,41 +121,85 @@ describe('vercel.json deny rules', () => {
     'meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)',
     'Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; Bytespider; spider-feedback@bytedance.com)',
   ];
+  const HEADLESS = [
+    'Lightpanda/1.0',
+    'lightpanda/1.0',
+    'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/130.0.0.0 Safari/537.36',
+    'Mozilla/5.0 (Unknown; Linux x86_64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1',
+    'Mozilla/5.0 Playwright/1.50.0',
+    'Mozilla/5.0 Puppeteer',
+    'Selenium/4.25.0',
+    'WebDriver/1.0',
+    'chromedp/0.11',
+    'Cypress/13.15.0',
+  ];
   const PEOPLE = [
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36',
     'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1',
+    'Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0',
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36 asb-e2e (live smoke tests)',
     // An assistant fetching a link a person gave it, one request per ask.
     'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot',
+    'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)',
     'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)',
+    'Mozilla/5.0 (compatible; MistralAI-User/1.0; +https://mistral.ai/mistralai-user)',
     'facebookexternalhit/1.1 Facebot Twitterbot/1.0',
     'Slackbot-LinkExpanding 1.0 (+https://api.slack.com/robots)',
     'curl/8.5.0',
+    'node',
+    'undici',
   ];
   const rules = vercel.routes.filter((r) => r.mitigate?.action === 'deny');
+  const siteWideHeadless = rules.filter((r) => r.src === '^/.*$');
+  const queryAndCardRules = rules.filter((r) => r.src !== '^/.*$');
+
   const userAgent = (conds: { type: string; key: string; value?: string }[]) =>
     new RegExp(`^${conds.find((c) => c.type === 'header' && c.key === 'user-agent')!.value}$`);
   const denied = (route: (typeof rules)[number], ua: string) => userAgent(route.has).test(ua) && !userAgent(route.missing).test(ua);
 
+  it('block Lightpanda and named headless engines site-wide without blocking browsers, search crawlers, assistants, or MCP clients', () => {
+    expect(siteWideHeadless).toHaveLength(1);
+    const rule = siteWideHeadless[0];
+    const pathRe = new RegExp(rule.src);
+    for (const path of ['/', '/compare', '/agents/stripe', '/api/mcp', '/llms.txt']) {
+      expect(pathRe.test(path), path).toBe(true);
+    }
+    for (const ua of HEADLESS) expect(denied(rule, ua), `headless ${ua}`).toBe(true);
+    for (const ua of PEOPLE) expect(denied(rule, ua), `person ${ua}`).toBe(false);
+    for (const ua of CRAWLERS) expect(denied(rule, ua), `crawler ${ua}`).toBe(false);
+    for (const bot of LINK_PREVIEW_BOTS) expect(denied(rule, `Mozilla/5.0 (compatible; ${bot}/1.0)`), `preview ${bot}`).toBe(false);
+  });
+
   it('cover each query page and every share card that robots.txt closes', () => {
-    expect([...new Set(rules.map((r) => r.src))]).toEqual(['^/(?:.+/)?card\\.png$', '^/compare$', '^/stack$', '^/operator$', '^/browse$']);
-    const cards = new RegExp(rules[0].src);
+    expect([...new Set(queryAndCardRules.map((r) => r.src))]).toEqual([
+      '^/(?:.+/)?card\\.png$',
+      '^/compare$',
+      '^/stack$',
+      '^/operator$',
+      '^/browse$',
+    ]);
+    const cards = new RegExp(queryAndCardRules[0].src);
     for (const url of CARD_URLS) expect(cards.test(url), url).toBe(true);
     for (const url of ['/', '/agents/agentmail', '/agents/agentmail/alternatives', '/icons/agentmail.png', '/agents/scorecard.png']) {
       expect(cards.test(url), url).toBe(false);
     }
   });
 
-  it('cover every query key /browse reads, one rule each (a rule matches one key)', () => {
-    const keys = rules
+  it('cover every query key /compare and /browse read, one rule each', () => {
+    const compareKeys = queryAndCardRules
+      .filter((r) => r.src === '^/compare$')
+      .map((r) => r.has.find((c) => c.type === 'query')?.key);
+    expect(compareKeys.sort()).toEqual([...COMPARE_QUERY_KEYS].sort());
+
+    const browseKeys = queryAndCardRules
       .filter((r) => r.src === '^/browse$')
       .map((r) => r.has.find((c) => c.type === 'query')?.key);
-    expect(keys.sort()).toEqual([...QUERY_PAGE_KEYS['/browse']].sort());
+    expect(browseKeys.sort()).toEqual([...QUERY_PAGE_KEYS['/browse']].sort());
   });
 
-  it('turn away crawlers, not people, assistants fetching for them, or link previews', () => {
-    for (const route of rules) {
-      for (const ua of CRAWLERS) expect(denied(route, ua), `${route.src} ${ua}`).toBe(true);
+  it('turn away crawlers and headless scrapers on query pages and share cards, not people, assistants, or link previews', () => {
+    for (const route of queryAndCardRules) {
+      for (const ua of [...CRAWLERS, ...HEADLESS]) expect(denied(route, ua), `${route.src} ${ua}`).toBe(true);
       for (const ua of PEOPLE) expect(denied(route, ua), `${route.src} ${ua}`).toBe(false);
       for (const bot of LINK_PREVIEW_BOTS) expect(denied(route, `Mozilla/5.0 (compatible; ${bot}/1.0)`), `${route.src} ${bot}`).toBe(false);
     }

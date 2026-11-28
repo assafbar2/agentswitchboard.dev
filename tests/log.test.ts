@@ -368,8 +368,6 @@ describe('proxy', () => {
 
   it.each([
     ['/browse?utm_source=x&fbclid=y', '/browse/all'],
-    ['/compare', '/compare/all'],
-    ['/compare?ref=newsletter', '/compare/all'],
     ['/stack', '/stack/all'],
     ['/operator?gclid=z', '/operator/all'],
   ])('serves %s from its prerendered copy', (url, target) => {
@@ -378,14 +376,17 @@ describe('proxy', () => {
     expect(new URL(getRewrittenUrl(res)!).pathname).toBe(target);
   });
 
-  it.each(['/compare?a=claude-code&b=cursor', '/compare?b=cursor', '/stack?items=agentmail', '/stack?title=x', '/operator?q=send+email'])(
+  it.each(['/stack?items=agentmail', '/stack?title=x', '/operator?q=send+email'])(
     'renders %s per request',
     (url) => {
       expect(isRewrite(proxy(proxyRequest(url, { headers: { 'user-agent': UA.chrome } })))).toBe(false);
     }
   );
 
-  it('does not run for /.well-known paths that do not exist', () => {
+  it('does not run for /compare (now pure static) or /.well-known paths that do not exist', () => {
+    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare' })).toBe(false);
+    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare?a=stripe&b=paypal' })).toBe(false);
+    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare/stripe-vs-paypal' })).toBe(true);
     expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/.well-known/agent-card.json' })).toBe(false);
   });
 

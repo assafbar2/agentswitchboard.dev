@@ -4,6 +4,26 @@ Every release of [Agent Switchboard](https://agentswitchboard.dev), newest first
 
 Versions follow MAJOR.MINOR.PATCH: a minor version adds features, a patch fixes or adjusts. Versions before 2.2.0 were assigned afterwards, reconstructed from the git history. "Directory" lines summarize catalog changes since the previous release; the full log of every listing added, updated or removed is on [/changelog](https://agentswitchboard.dev/changelog), and batch by batch on [/drops](https://agentswitchboard.dev/drops). From 2.2.0 on, each minor release opens with its highlights, what you can do now with a link to try it, which [/whats-new](https://agentswitchboard.dev/whats-new) also shows.
 
+## [2.20.0] - 2026-11-28 - Static /compare shell, headless scraper edge blocking, and cleaner analytics
+
+### Highlights
+- Side-by-side `/compare?a=…&b=…` links now load from a pure static shell backed by the CDN-cached `/api/compare` endpoint, cutting per-request SSR latency while keeping every curated `/compare/<a>-vs-<b>` page statically rendered. [Try it](https://agentswitchboard.dev/compare)
+- Headless scrapers (`Lightpanda`, `HeadlessChrome`, `Playwright`, `Puppeteer`, `Selenium`, `PhantomJS`, `WebDriver`, `chromedp`, `Cypress`) are now blocked at the edge across the site while normal browsers, search engines, social link previews, and AI assistants stay unaffected. [Try it](https://agentswitchboard.dev/for-agents)
+- Web Analytics now drops automated/WebDriver beacons and no longer double-counts compare page loads as custom `compare_view` events, keeping interactive share and install metrics clean. [Try it](https://agentswitchboard.dev/compare/deepgram-vs-assemblyai)
+
+### Added
+- Site-wide edge `mitigate: { action: "deny" }` rule in `vercel.json` for `Lightpanda` and named headless browser engines (preserving the social-preview and AI user-fetcher allowlist), expanded headless UA matching on all query-page and `card.png` deny rules, and `/compare` query-key coverage across `a`–`f`.
+- `SCRAPER_BOTS` (`Lightpanda`, `Bytespider`) site-wide disallow rule in `app/robots.ts` for crawler hygiene.
+- Static `/compare` client layer (`lib/compare-client.ts`, `components/CompareClient.tsx`) with loading, single-listing, empty, rate-limited, and error states, "Add a third" suggestions, `Add to Cursor` deeplinks, share copy, and Agent view parity.
+- Optional `agent` field on `CompareRefusal` (`400 too_few_listings`) in `lib/decide.ts` and `public/openapi.json` when one named listing matches.
+
+### Changed
+- Converted `app/compare/page.tsx` to `force-static` (`○ /compare`) and removed the obsolete `app/compare/all` rewrite target from `proxy.ts` and `lib/query-pages.ts`; curated `/compare/[pair]` pages remain static SSG.
+- Guarded `SiteAnalytics` `beforeSend` (`lib/analytics.ts`, `components/SiteAnalytics.tsx`) with `filterAnalyticsEvent` / `isAutomatedBrowser` to drop events when `navigator.webdriver === true` or the user agent matches a named headless engine.
+
+### Fixed
+- Removed the automatic mount-time `compare_view` custom analytics event in `components/CompareEvents.tsx` that double-counted every compare pageview (interactive `compare_add`, `compare_share`, and `useit_deeplink` events remain).
+
 ## [2.19.1] - 2026-11-28 - Docs, agent-guide parity, and catalog hygiene
 
 ### Highlights
