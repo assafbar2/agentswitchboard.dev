@@ -3,7 +3,10 @@
   "version": "2.20.0",
   "private": true,
   "scripts": {
+    "compile:catalog": "tsx scripts/compile-catalog.ts",
+    "predev": "npm run compile:catalog",
     "dev": "next dev",
+    "prebuild": "npm run compile:catalog",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

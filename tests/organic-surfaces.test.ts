@@ -18,23 +18,35 @@ const placement = vi.hoisted(() => ({ on: false }));
 vi.mock('fs', async (importOriginal) => {
   const actual = await importOriginal<typeof import('fs')>();
   const AGENT_FILE = /[\\/]content[\\/]agents[\\/]([^\\/]+)\.json$/;
+  const COMPILED_FILE = /[\\/]generated[\\/]catalog\.compiled\.json$/;
   let parity = 0;
   const flagged = new Map<string, boolean>();
+  const isFlagged = (slug: string) => {
+    if (!flagged.has(slug)) flagged.set(slug, parity++ % 2 === 0);
+    return flagged.get(slug)!;
+  };
+  const withPlacement = <T extends Record<string, unknown>>(entry: T): T => ({
+    ...entry,
+    featured: true,
+    featuredUntil: '2999-01-01',
+    sponsored: true,
+    sponsoredUntil: '2999-01-01',
+    sponsorLabel: 'Sponsored',
+    tier: 'premium',
+  });
   const readFile = (async (file: unknown, ...rest: unknown[]) => {
     const raw = await (actual.promises.readFile as (...a: unknown[]) => Promise<string>)(file, ...rest);
-    const match = typeof file === 'string' ? AGENT_FILE.exec(file) : null;
-    if (!placement.on || !match) return raw;
-    if (!flagged.has(match[1])) flagged.set(match[1], parity++ % 2 === 0);
-    if (!flagged.get(match[1])) return raw;
-    return JSON.stringify({
-      ...JSON.parse(raw),
-      featured: true,
-      featuredUntil: '2999-01-01',
-      sponsored: true,
-      sponsoredUntil: '2999-01-01',
-      sponsorLabel: 'Sponsored',
-      tier: 'premium',
-    });
+    if (!placement.on || typeof file !== 'string') return raw;
+    if (COMPILED_FILE.test(file)) {
+      const compiled = JSON.parse(raw) as { agents: Array<Record<string, unknown> & { slug: string }> };
+      return JSON.stringify({
+        ...compiled,
+        agents: compiled.agents.map((a) => (isFlagged(a.slug) ? withPlacement(a) : a)),
+      });
+    }
+    const match = AGENT_FILE.exec(file);
+    if (!match || !isFlagged(match[1])) return raw;
+    return JSON.stringify(withPlacement(JSON.parse(raw)));
   }) as typeof actual.promises.readFile;
   const promises = { ...actual.promises, readFile };
   return { ...actual, promises, default: { ...actual, promises } };
