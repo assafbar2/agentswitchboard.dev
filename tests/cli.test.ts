@@ -271,7 +271,8 @@ describe('packages/cli package manifest & bin', () => {
     expect(pkg.type).toBe('module');
     expect(pkg.license).toBe('MIT');
     expect(pkg.engines?.node).toBe('>=18');
-    expect(pkg.bin?.agentswitchboard).toBe('./bin/agentswitchboard.js');
+    // Must omit leading "./" so npm's normalizePackageBin does not warn/auto-correct on publish.
+    expect(pkg.bin?.agentswitchboard).toBe('bin/agentswitchboard.js');
     expect(pkg.dependencies).toBeUndefined();
     expect(pkg.files).toEqual(expect.arrayContaining(['bin/', 'src/', 'LICENSE', 'README.md']));
     expect(pkg.repository?.directory).toBe('packages/cli');
