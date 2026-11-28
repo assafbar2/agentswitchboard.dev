@@ -60,6 +60,7 @@ import {
 } from '@/lib/public-api';
 import { clientIp, fixedWindowLimiter, isAssistantPlatformIp } from '@/lib/rate-limit';
 import { MAX_ALTERNATIVES } from '@/lib/related';
+import { registerMcpResources } from '@/lib/mcp-resources';
 import { MCP_TOOL_NAMES } from '@/lib/mcp-tools';
 import {
   MISSING_TOOL_DESCRIPTION,
@@ -120,7 +121,8 @@ const INSTRUCTIONS =
   'and connect_bundle turns up to 10 listings into one MCP client config to paste, with how to connect the rest. ' +
   'Each result\'s url is its listing page on the site. submit_listing only files a public suggestion for human review; ' +
   'call it only when the user asks to list a product and has confirmed the details. ' +
-  'When nothing in the directory does the job, request_missing_tool tells the maintainer privately what was missing.';
+  'When nothing in the directory does the job, request_missing_tool tells the maintainer privately what was missing. ' +
+  'MCP resources are also available at switchboard://tasks, switchboard://categories, and switchboard://agent/{slug}.';
 
 const SITE = 'https://agentswitchboard.dev';
 
@@ -695,9 +697,12 @@ const handler = createMcpHandler(
         };
       }
     );
+
+    registerMcpResources(server);
   },
   {
-    serverInfo: { name: 'agentswitchboard', version: '1.13.0' },
+    serverInfo: { name: 'agentswitchboard', version: '1.14.0' },
+    capabilities: { resources: {} },
     instructions: INSTRUCTIONS,
   },
   {

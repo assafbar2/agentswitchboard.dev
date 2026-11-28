@@ -51,6 +51,7 @@ const nextConfig: NextConfig = {
         source: "/",
         headers: [{ key: "Vary", value: "Accept, Accept-Encoding" }],
       },
+      { source: "/.well-known/agent-card.json", headers: cors },
       { source: "/openapi.json", headers: cors },
       {
         source: "/skill.md",

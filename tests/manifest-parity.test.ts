@@ -1,7 +1,8 @@
 /**
  * CI lock-in for static machine manifests against live runtime code:
  *   1. public/.well-known/webmcp.json <-> lib/webmcp-tools.ts (WEBMCP_TOOLS)
- *   2. public/.well-known/mcp.json & server.json <-> live /api/mcp registry
+ *   2. public/.well-known/mcp.json, public/.well-known/agent-card.json &
+ *      server.json <-> live /api/mcp registry (version, tools, resources)
  *   3. public/openapi.json schemas <-> live REST route outputs, including
  *      organic-only DecisionAgent & TaskAgent (no featured/sponsored) and 110/min 429s.
  */
@@ -177,10 +178,11 @@ describe('WebMCP manifest parity (public/.well-known/webmcp.json <-> WEBMCP_TOOL
   });
 });
 
-describe('MCP manifest parity (public/.well-known/mcp.json & server.json <-> live /api/mcp)', () => {
-  it('matches live initialize version and tools/list declarations (including outputSchema & annotations)', async () => {
+describe('MCP manifest parity (public/.well-known/mcp.json, agent-card.json & server.json <-> live /api/mcp)', () => {
+  it('matches live initialize version, capabilities, tools/list, and resources declarations', async () => {
     const manifest = readJson('public/.well-known/mcp.json');
     const serverJson = readJson('server.json');
+    const agentCard = readJson('public/.well-known/agent-card.json');
 
     const init = await mcpRpc('initialize', {
       protocolVersion: '2025-03-26',
@@ -189,6 +191,8 @@ describe('MCP manifest parity (public/.well-known/mcp.json & server.json <-> liv
     });
     expect(manifest.version).toBe(init.result.serverInfo.version);
     expect(serverJson.version).toBe(init.result.serverInfo.version);
+    expect(agentCard.version).toBe(init.result.serverInfo.version);
+    expect(init.result.capabilities.resources).toBeTruthy();
 
     const listed = await mcpRpc('tools/list');
     const liveTools = (listed.result.tools as JsonObject[]).map((t) => ({
@@ -200,6 +204,12 @@ describe('MCP manifest parity (public/.well-known/mcp.json & server.json <-> liv
       outputSchema: t.outputSchema,
     }));
     expect(manifest.tools).toEqual(liveTools);
+
+    const listedResources = await mcpRpc('resources/list');
+    expect(manifest.resources).toEqual(listedResources.result.resources);
+
+    const listedTemplates = await mcpRpc('resources/templates/list');
+    expect(manifest.resourceTemplates).toEqual(listedTemplates.result.resourceTemplates);
   });
 
   it('exposes lastChecked, updatedAt, truth fields, and limitations in MCP get_agent output and schema', async () => {
