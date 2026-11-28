@@ -15,6 +15,7 @@ import { AgentCard } from '@/components/AgentCard';
 import { AgentIcon } from '@/components/AgentIcon';
 import { JsonLd } from '@/components/JsonLd';
 import { CompareWith } from '@/components/CompareWith';
+import { EmbedBadge } from '@/components/EmbedBadge';
 import { MyStackToggle } from '@/components/MyStackToggle';
 import { hasUseItNow, UseItNow } from '@/components/UseItNow';
 import { comparisonsWith, curatedComparisons } from '@/lib/compare';
@@ -570,6 +571,9 @@ export default async function AgentPage({
               Report an error or suggest an update
             </a>
           </div>
+
+          {/* Static SVG embed badge for maintainers */}
+          <EmbedBadge agent={agent} />
 
           {/* Related Agents */}
           {related.length > 0 && (
