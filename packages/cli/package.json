@@ -1,0 +1,43 @@
+{
+  "name": "agentswitchboard",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI for Agent Switchboard — find AI agents, MCP servers, CLIs, and APIs from your terminal or coding agent.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "agentswitchboard": "./bin/agentswitchboard.js"
+  },
+  "main": "./src/cli.js",
+  "exports": {
+    ".": "./src/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/assafbar2/agentswitchboard.dev.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://agentswitchboard.dev",
+  "bugs": {
+    "url": "https://github.com/assafbar2/agentswitchboard.dev/issues"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "directory",
+    "agentswitchboard",
+    "agentic-tools",
+    "developer-tools"
+  ]
+}
