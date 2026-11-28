@@ -4,6 +4,24 @@ Every release of [Agent Switchboard](https://agentswitchboard.dev), newest first
 
 Versions follow MAJOR.MINOR.PATCH: a minor version adds features, a patch fixes or adjusts. Versions before 2.2.0 were assigned afterwards, reconstructed from the git history. "Directory" lines summarize catalog changes since the previous release; the full log of every listing added, updated or removed is on [/changelog](https://agentswitchboard.dev/changelog), and batch by batch on [/drops](https://agentswitchboard.dev/drops). From 2.2.0 on, each minor release opens with its highlights, what you can do now with a link to try it, which [/whats-new](https://agentswitchboard.dev/whats-new) also shows.
 
+## [2.19.1] - 2026-11-28 - Docs, agent-guide parity, and catalog hygiene
+
+### Highlights
+- Agent guides (`/llms.txt`, `/index.md`, `/for-agents`, and `/about`) now link `/llms-full.txt`, `/agents/<slug>.md`, `/stats`, and `/request` consistently, with accurate descriptions of verification status and copy-ready setup availability. [Try it](https://agentswitchboard.dev/for-agents)
+- REST, cookbook, skill, and distribution docs are brought up to date: working `task=query-a-database` cookbook query, full optional truth-field reference on `GET /api/agents/{slug}`, and `v1.13.0` MCP parity. [Try it](https://agentswitchboard.dev/about)
+- The public directory audit log now records the Rye listing update (Jolly Labs acquisition and V2 docs/API), and category sort orders are strictly unique (`1`–`23`). [Try it](https://agentswitchboard.dev/changelog)
+
+### Changed
+- Updated `README.md` with current catalog scale (`1,260+` tools, 56 tasks, 23 categories), `/llms-full.txt`, `/agents/<slug>.md`, `/request`, retired listing tombstones, optional structured truth fields, and `tasks.json`, `stacks.json`, and `official-vendors.json` in the `content/` layout.
+- Documented the optional structured truth fields (`pricing`, `pricingUrl`, `openSource`, `license`, `deployment`, `lifecycle`, `lifecycleNote`, `limitations`) under `GET /api/agents/{slug}` in `docs/API.md` and `public/skill.md`, and added `/llms-full.txt`, `/agents/<slug>.md`, `/tasks/<slug>.md`, and `/stats` under `## Also for agents` in `docs/API.md`.
+- Tightened `/agents/<slug>.md` wording across `app/llms.txt/route.ts`, `app/index.md/route.ts`, and `app/for-agents/page.tsx` ("access methods, auth, verification status, copy-ready setup where available"), added `/stats` and `/request` links to `/llms.txt` and `/index.md`, and linked `/llms-full.txt` and `/agents/<slug>.md` on `/about`.
+- Bumped stale `v1.12.0` MCP server references in `DISTRIBUTION.md` to `v1.13.0` to match `server.json`, `.well-known/mcp.json`, and `/api/mcp`.
+
+### Fixed
+- Replaced broken `category=databases` curl example in `docs/COOKBOOK.md` with a verified live `task=query-a-database` query.
+- Added the `2026-11-28` `"action": "updated"` entry for `rye` in `content/changelog.json`.
+- Removed duplicate `sortOrder` values (`12` and `13`) in `content/categories.json` while preserving display order (`1`–`23`), and locked uniqueness in `tests/catalog.test.ts`.
+
 ## [2.19.0] - 2026-11-28 - Rate-limit alignment, placement expiry, and manifest parity
 
 ### Highlights

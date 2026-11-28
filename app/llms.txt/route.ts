@@ -62,8 +62,10 @@ On the website, the REST API and /agents.json, a \`sponsored\` flag also marks p
 ## How to use this directory
 
 - Full LLM reference (all tasks, categories, stacks, and copy-ready Official MCPs in one plain-text file, organic): https://agentswitchboard.dev/llms-full.txt
-- Per-listing Markdown (verified access, copy-ready endpoints/install commands, auth, skills, limitations, organic): https://agentswitchboard.dev/agents/<slug>.md
+- Per-listing Markdown (access methods, auth, verification status, copy-ready setup where available, skills, limitations, organic): https://agentswitchboard.dev/agents/<slug>.md
 - Full agent context (for agents): https://agentswitchboard.dev/for-agents
+- Live directory stats & static vendor SVG badges: https://agentswitchboard.dev/stats
+- Request a missing tool (human form; feeds the weekly review): https://agentswitchboard.dev/request
 - Machine-readable catalog (JSON index, pages of 50): https://agentswitchboard.dev/agents.json
 - Browse by category: https://agentswitchboard.dev/categories
 - Search and filter: https://agentswitchboard.dev/browse${dropLine}

@@ -548,7 +548,8 @@ POST /api/missing-tool  { need, tried?, category?, access? }
             <li>
               <span className="font-bold">→ Per-listing Markdown:</span>{' '}
               <code className="font-bold">https://agentswitchboard.dev/agents/&lt;slug&gt;.md</code>, organic Markdown
-              twin of every listing with verified access, copy-ready configs, auth, skills and limitations
+              twin of every listing with access methods, auth, verification status, copy-ready setup where available,
+              skills and limitations
             </li>
             <li>
               <span className="font-bold">→ Live directory metrics &amp; static badges:</span>{' '}

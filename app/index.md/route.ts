@@ -82,8 +82,10 @@ On the website, the REST API and /agents.json, a \`sponsored\` flag also marks p
 - [/.well-known/mcp.json](${BASE_URL}/.well-known/mcp.json) — MCP server manifest.
 - [/agents.json](${BASE_URL}/agents.json) — index of the whole catalog, no auth: it links JSON pages of up to 50 listings (\`/catalog/1.json\` and on, each with \`next\`). Use them for bulk or offline work; search for everything else.
 - [/llms.txt](${BASE_URL}/llms.txt) — compact plain-language site guide; [/llms-full.txt](${BASE_URL}/llms-full.txt) — full organic LLM reference (all tasks, categories, stacks, and copy-ready Official MCPs).
-- \`/agents/{slug}.md\` — Markdown twin of any listing page (access methods, copy-ready config, auth, skills, limitations, organic).
-- [/for-agents](${BASE_URL}/for-agents) — how to use all of the above.${dropLine}${newLine}${releaseLine}${stackLine}${taskLine}${compareLine}${boardLine}${operatorLine}
+- \`/agents/{slug}.md\` — Markdown twin of any listing page (access methods, auth, verification status, copy-ready setup where available, skills, limitations, organic).
+- [/for-agents](${BASE_URL}/for-agents) — how to use all of the above.
+- [/stats](${BASE_URL}/stats) — live build-time directory metrics, coverage breakdowns, and embeddable vendor SVG badges.
+- [/request](${BASE_URL}/request) — tell the maintainer when nothing in the directory does a job (feeds the weekly review; same queue as \`POST /api/missing-tool\`).${dropLine}${newLine}${releaseLine}${stackLine}${taskLine}${compareLine}${boardLine}${operatorLine}
 
 ## When to use this site
 
@@ -95,7 +97,7 @@ ${categories.map((c) => `- ${c.name} (\`${c.slug}\`)`).join('\n')}
 
 ## Pages
 
-- [Browse](${BASE_URL}/browse) · [Categories](${BASE_URL}/categories) · [Tasks](${BASE_URL}/tasks) · [Weekly drops](${BASE_URL}/drops) · [New listings](${BASE_URL}/new) · [Stacks](${BASE_URL}/stacks) · [Compare](${BASE_URL}/compare) · [What's new](${BASE_URL}/whats-new) · [Submit an agent](${BASE_URL}/submit)
+- [Browse](${BASE_URL}/browse) · [Categories](${BASE_URL}/categories) · [Tasks](${BASE_URL}/tasks) · [Weekly drops](${BASE_URL}/drops) · [New listings](${BASE_URL}/new) · [Stacks](${BASE_URL}/stacks) · [Compare](${BASE_URL}/compare) · [Stats](${BASE_URL}/stats) · [What's new](${BASE_URL}/whats-new) · [Submit an agent](${BASE_URL}/submit) · [Request a tool](${BASE_URL}/request)
 - [About](${BASE_URL}/about) · [Contact](${BASE_URL}/contact) · [Privacy](${BASE_URL}/privacy) · [Terms of Use](${BASE_URL}/terms) · [Disclaimer](${BASE_URL}/disclaimer)
 
 Contact: barnir@agentmail.to

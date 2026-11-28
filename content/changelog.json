@@ -1,6 +1,13 @@
 [
   {
     "action": "updated",
+    "slug": "rye",
+    "name": "Rye",
+    "note": "Added Jolly Labs acquisition notice, V2 docs and API base URL, pricing, deployment and documented API limitations",
+    "date": "2026-11-28"
+  },
+  {
+    "action": "updated",
     "slug": "kling-ai",
     "name": "Kling AI",
     "note": "Added official Global MCP endpoint and npm CLI install",

@@ -1,8 +1,8 @@
 # Agent Switchboard
 
-**The curated directory for the agentic web** — AI agents, MCP servers, and
-agentic tools with real API, MCP, CLI, or browser-extension access. Live at
-**[agentswitchboard.dev](https://agentswitchboard.dev)**.
+**The curated directory for the agentic web** — 1,260+ AI agents, MCP servers,
+and agentic tools across 56 tasks and 23 categories, with real API, MCP, CLI,
+or browser-extension access. Live at **[agentswitchboard.dev](https://agentswitchboard.dev)**.
 
 A listing marked **Verified** is one we checked works: its URLs load and its
 declared access (API, MCP, CLI or extension) responds. Re-checked monthly; the
@@ -80,10 +80,23 @@ server don't count toward it.
 OpenAPI: [`/openapi.json`](https://agentswitchboard.dev/openapi.json).
 Connector skill: [`/skill.md`](https://agentswitchboard.dev/skill.md).
 
-Also machine-readable: [`/agents.json`](https://agentswitchboard.dev/agents.json)
-(an index of the full catalog in pages of 50, each listing with its `authType`, CORS-open), a Markdown
-twin of every task page at `/tasks/<slug>.md` (its dated answer and best fits), in-browser tools via WebMCP
-(`document.modelContext`), and an agent-optimized view on every page (the "For Agents" toggle).
+Also machine-readable: [`/llms.txt`](https://agentswitchboard.dev/llms.txt)
+(compact site guide), [`/llms-full.txt`](https://agentswitchboard.dev/llms-full.txt)
+(full organic LLM reference with tasks, categories, stacks and copy-ready Official MCPs),
+[`/agents/<slug>.md`](https://agentswitchboard.dev/agents/firecrawl.md)
+(organic Markdown twin of every listing with access methods, auth, verification status,
+copy-ready setup where available, skills and limitations),
+[`/agents.json`](https://agentswitchboard.dev/agents.json)
+(an index of the full catalog in pages of 50, each listing with its `authType`, CORS-open),
+a Markdown twin of every task page at `/tasks/<slug>.md` (its dated answer and best fits),
+in-browser tools via WebMCP (`document.modelContext`), and an agent-optimized view on every
+page (the "For Agents" toggle).
+
+Listings also support optional structured truth fields (`pricing`, `pricingUrl`,
+`openSource`, `license`, `deployment`, `lifecycle`, `lifecycleNote`, and `limitations`),
+exposed across listing pages, `GET /api/agents/<slug>`, MCP `get_agent`, and
+`/agents/<slug>.md`. Retired slugs render static archived tombstone pages with
+their removal reason and organic active alternatives instead of a blank 404.
 
 **Full API reference: [docs/API.md](docs/API.md)** — REST search/detail/categories, compare, alternatives, the connect bundle, recommend and missing-tool requests, rate limits, MCP, WebMCP, and the catalog dump.
 
@@ -103,6 +116,9 @@ The entire catalog lives in this repo:
 content/
   agents/<slug>.json    one file per agent — the source of truth
   categories.json       category definitions
+  tasks.json            task definitions (jobs -> matching listings)
+  stacks.json           curated multi-tool stacks
+  official-vendors.json registered first-party vendor registry
   changelog.json        public audit log (rendered at /changelog)
 ```
 
@@ -112,7 +128,8 @@ There is no database and no CMS. Editing content = editing files. Merging to
 cannot merge. A weekly job link-checks every listing's agent and provider URLs.
 
 **Want to add or fix a listing? See [CONTRIBUTING.md](CONTRIBUTING.md).**
-Non-developers: [agentswitchboard.dev/submit](https://agentswitchboard.dev/submit).
+Non-developers: [agentswitchboard.dev/submit](https://agentswitchboard.dev/submit) ·
+Can't find a tool for a job? Request it at [agentswitchboard.dev/request](https://agentswitchboard.dev/request).
 
 ## Development
 

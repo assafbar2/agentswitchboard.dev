@@ -79,11 +79,14 @@ describe('/llms-full.txt', () => {
     expect(placed.body).not.toMatch(/\((Featured|Sponsored)\)/);
   });
 
-  it('is linked from /llms.txt along with /agents/<slug>.md', async () => {
+  it('is linked from /llms.txt along with /agents/<slug>.md, /stats, and /request', async () => {
     const res = await llmsTxtRoute.GET();
     const body = await res.text();
     expect(body).toContain('https://agentswitchboard.dev/llms-full.txt');
     expect(body).toContain('https://agentswitchboard.dev/agents/<slug>.md');
+    expect(body).toContain('https://agentswitchboard.dev/stats');
+    expect(body).toContain('https://agentswitchboard.dev/request');
+    expect(body).not.toContain('verified access, copy-ready');
   });
 });
 

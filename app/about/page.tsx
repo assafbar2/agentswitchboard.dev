@@ -147,11 +147,16 @@ export default async function AboutPage() {
               <a href="/openapi.json" className="font-semibold text-[var(--dir-ink)] underline decoration-1 underline-offset-2 hover:decoration-2">
                 /openapi.json
               </a>
-              , and a plain-language site guide at{' '}
+              , plain-language guides at{' '}
               <a href="/llms.txt" className="font-semibold text-[var(--dir-ink)] underline decoration-1 underline-offset-2 hover:decoration-2">
                 /llms.txt
+              </a>{' '}
+              and{' '}
+              <a href="/llms-full.txt" className="font-semibold text-[var(--dir-ink)] underline decoration-1 underline-offset-2 hover:decoration-2">
+                /llms-full.txt
               </a>
-              . The{' '}
+              , and a Markdown twin of every listing at{' '}
+              <code className="mono text-sm">/agents/&lt;slug&gt;.md</code>. The{' '}
               <Link href="/for-agents" className="font-semibold text-[var(--dir-ink)] underline decoration-1 underline-offset-2 hover:decoration-2">
                 for-agents page
               </Link>{' '}

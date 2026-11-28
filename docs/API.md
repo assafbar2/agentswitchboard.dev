@@ -153,6 +153,17 @@ How to start using it, as the listing page's **Use it now** panel shows it:
   `cli` has the `install` command; `api` has `baseUrl` and `auth` in plain
   words. Every part has a `docsUrl`: the quickstart page, or the homepage.
 
+Optional structured truth fields (each `null` when not recorded, plus `limitations` as a string array):
+
+- `pricing`: `"free"` | `"freemium"` | `"paid"` | `"usage-based"` | `"enterprise"` | `"open-source"` | `null`.
+- `pricingUrl`: official pricing page URL, or `null`.
+- `openSource`: `boolean` | `null` (whether the product's core source code is open source).
+- `license`: short license identifier (e.g. `"MIT"`, `"Apache-2.0"`), or `null`.
+- `deployment`: array of `"hosted"`, `"self-hosted"`, `"local"`, or `null`.
+- `lifecycle`: `"active"` | `"beta"` | `"acquired"` | `"deprecated"` | `null`.
+- `lifecycleNote`: short factual note explaining an `acquired`, `deprecated`, or `beta` state, or `null`.
+- `limitations`: documented product caveats merged with mechanical access constraints (sign-in needed, local-only server, no MCP config yet, no MCP server, not Verified); `[]` when none.
+
 ```bash
 curl "https://agentswitchboard.dev/api/agents/agentmail"
 ```
@@ -665,6 +676,10 @@ server instead.
 
 - [`/for-agents`](https://agentswitchboard.dev/for-agents) — human-and-machine-readable context document (what this site is, how to use it).
 - [`/llms.txt`](https://agentswitchboard.dev/llms.txt) — the [llms.txt](https://llmstxt.org/) summary.
+- [`/llms-full.txt`](https://agentswitchboard.dev/llms-full.txt) — full organic LLM reference (all tasks, categories, stacks, and copy-ready Official MCPs in one plain-text file).
+- `/agents/<slug>.md` — organic Markdown twin of any published listing (access methods, auth, verification status, copy-ready setup where available, skills, limitations).
+- `/tasks/<slug>.md` — Markdown twin of any task page (dated answer and best fits).
+- [`/stats`](https://agentswitchboard.dev/stats) — static build-time directory metrics, coverage breakdowns, and embeddable vendor SVG badges.
 
 ---
 
