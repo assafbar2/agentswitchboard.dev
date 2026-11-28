@@ -25,6 +25,19 @@
   },
   "quickstartUrl": "https://developers.deepgram.com/reference/deepgram-api-overview",
   "apiBaseUrl": "https://api.deepgram.com",
+  "pricing": "usage-based",
+  "pricingUrl": "https://deepgram.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Starts with a $200 free credit; Pay-as-you-go caps streaming STT at 150 concurrent connections (225 on Growth)",
+    "Voice Agent bills per minute of WebSocket connection time, with Growth concurrency capped at 60 in North America and 45 in EU/AU/IN",
+    "Self-hosted containers require an Enterprise plan and NVIDIA GPUs; HIPAA BAA also requires Enterprise"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

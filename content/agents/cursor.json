@@ -23,6 +23,19 @@
     "command": "curl https://cursor.com/install -fsS | bash"
   },
   "quickstartUrl": "https://cursor.com/docs/cli/installation",
+  "pricing": "freemium",
+  "pricingUrl": "https://cursor.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Plus ($8/month) includes Grok models only; third-party models require Premium ($30/month)+ and are billed separately at API list price",
+    "Cloud agents, automations, Origin code hosting, and Bugbot AI code reviews require Premium ($30/month) or higher",
+    "Included AI usage refreshes weekly from a shared pool across Cursor and Grok"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

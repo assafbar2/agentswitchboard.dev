@@ -46,6 +46,19 @@
   "mcpEndpoint": "https://mcp.brightdata.com/mcp",
   "mcpCommand": "npx @brightdata/mcp",
   "quickstartUrl": "https://docs.brightdata.com/products/mcp-server/remote/quickstart",
+  "pricing": "freemium",
+  "pricingUrl": "https://brightdata.com/pricing",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free tier caps at 5,000 requests/month; higher volumes and specialized scrapers require paid Bright Data usage",
+    "Hosted MCP endpoint authenticates via an API token query parameter or local API_TOKEN environment variable"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

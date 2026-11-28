@@ -47,6 +47,20 @@
   "authType": "apiKey",
   "supportsStreaming": true,
   "supportsPushNotifications": false,
+  "pricing": "usage-based",
+  "pricingUrl": "https://e2b.dev/pricing",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "CPU-only sandboxes (1-8 vCPUs, 1-8 GiB RAM); E2B does not offer GPU sandboxes",
+    "Hobby includes one-time $100 credits, 10 concurrent sandboxes, and a 1-hour session cap (some accounts require $5 card verification)",
+    "Pro ($150/month + usage) raises limits to 100 concurrent sandboxes and 24-hour sessions; BYOC requires Enterprise ($3,000/month min)"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

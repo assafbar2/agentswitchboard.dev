@@ -19,6 +19,21 @@
   "authType": "apiKey",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "pricingUrl": "https://www.firecrawl.dev/pricing",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "hosted",
+    "self-hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free cloud tier caps at 1,000 credits/month, 2 concurrent browsers, 10 scrapes/min, and 2 crawls/min with no pay-as-you-go",
+    "JSON extraction and prompt-injection checks add +4 credits per page; pages returning 403 or 404 still cost 1 credit",
+    "Zero Data Retention, static egress IPs, SSO/SCIM, and API key IP restrictions require an Enterprise plan"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

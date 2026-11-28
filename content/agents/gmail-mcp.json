@@ -38,6 +38,18 @@
   "authType": "oauth2",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "pricingUrl": "https://workspace.google.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Requires a Google Cloud project with Gmail API and Gmail MCP API enabled and an OAuth 2.0 client marked for AI agents",
+    "Primary /mcp/v1 endpoint uses MCP form elicitation for sensitive actions; clients without it must use limited /mcp/v1self",
+    "Google Workspace admins can restrict or govern external AI agent access and OAuth scopes"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

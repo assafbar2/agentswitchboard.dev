@@ -20,6 +20,18 @@
   "supportsPushNotifications": false,
   "quickstartUrl": "https://docs.apollo.io/reference/apollo-api",
   "apiBaseUrl": "https://api.apollo.io/api/v1",
+  "pricing": "freemium",
+  "pricingUrl": "https://www.apollo.io/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Unused credits expire at the end of each billing cycle and do not roll over (including purchased add-on credits)",
+    "Free plan connects Gmail accounts only for email campaigns; all team seats must be on the same plan tier",
+    "Standard plans prohibit reselling or powering external customer products with Apollo data; advanced API access requires Custom plans"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

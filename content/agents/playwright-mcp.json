@@ -50,6 +50,17 @@
   "supportsPushNotifications": false,
   "mcpCommand": "npx @playwright/mcp@latest",
   "quickstartUrl": "https://github.com/microsoft/playwright-mcp#getting-started",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Requires Node.js 20 or newer and a local browser runtime",
+    "Microsoft notes MCP loads large tool schemas and accessibility trees into context; Playwright CLI is more token-efficient for coding agents"
+  ],
   "status": "published",
   "featured": true,
   "verified": true,

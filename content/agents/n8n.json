@@ -23,6 +23,20 @@
     "command": "npm install -g @n8n/cli"
   },
   "quickstartUrl": "https://docs.n8n.io/connect/n8n-api",
+  "pricing": "freemium",
+  "pricingUrl": "https://n8n.io/pricing/",
+  "openSource": false,
+  "license": "Sustainable Use License",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Licensed under n8n's fair-code Sustainable Use License (not OSI open source); self-hosted Enterprise features require a license key",
+    "n8n Cloud has no permanent free tier (14-day trial excludes the public API); Starter caps at 5 concurrent runs and 5-min duration",
+    "Running bash scripts, custom nodes, and LangSmith/OpenTelemetry tracing require self-hosting; hosted Cloud data resides in the EU"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

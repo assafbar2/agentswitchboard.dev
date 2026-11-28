@@ -38,6 +38,19 @@
   "authType": "none",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Requires Docker or Python 3.12+ plus direct PostgreSQL database credentials",
+    "SSE and Streamable HTTP transports have no built-in authentication",
+    "PostgreSQL only; does not support MySQL or other database engines"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

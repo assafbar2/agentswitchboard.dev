@@ -47,6 +47,18 @@
   "authType": "apiKey",
   "supportsStreaming": true,
   "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "pricingUrl": "https://www.browserbase.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free plan caps at 3 concurrent browsers, 1 browser hour/month, 15-minute sessions, and 7-day data retention",
+    "CAPTCHA solving, proxies, Large/X-Large browsers, and Basic Stealth require Developer ($20/month) or higher",
+    "Cloud-only hosting (no self-serve on-prem); Advanced Stealth, HIPAA BAA, and SSO require Enterprise Scale"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

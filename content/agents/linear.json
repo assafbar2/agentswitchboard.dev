@@ -21,6 +21,18 @@
   "mcpEndpoint": "https://mcp.linear.app/mcp",
   "quickstartUrl": "https://linear.app/developers/graphql",
   "apiBaseUrl": "https://api.linear.app/graphql",
+  "pricing": "freemium",
+  "pricingUrl": "https://linear.app/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free plan caps workspaces at 2 teams, 250 issues, and 10 MB file uploads",
+    "Standard MCP OAuth tokens start with a 25-day refresh window; connecting multiple workspaces requires separate auth contexts",
+    "Legacy /sse MCP endpoint is deprecated in favor of Streamable HTTP (/mcp); SAML SSO, SCIM, and audit logs require Enterprise"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

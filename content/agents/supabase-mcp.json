@@ -49,6 +49,20 @@
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.supabase.com/mcp",
   "quickstartUrl": "https://supabase.com/docs/guides/ai-tools/mcp",
+  "pricing": "freemium",
+  "pricingUrl": "https://supabase.com/pricing",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Free plan limits organizations to 2 active projects (500 MB database each) and pauses projects after 1 week of inactivity",
+    "Database branching, daily backups, and unpaused projects require Pro ($25/month) or higher",
+    "Account tools are disabled in project-scoped mode, and write/migration tools are disabled in read-only mode"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

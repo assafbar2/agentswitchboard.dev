@@ -51,6 +51,17 @@
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.vercel.com",
   "quickstartUrl": "https://vercel.com/docs/agent-resources/vercel-mcp",
+  "pricing": "freemium",
+  "pricingUrl": "https://vercel.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Only supports MCP clients that use a Client ID Metadata Document (CIMD) or have been reviewed and approved by Vercel",
+    "Remote endpoint only (https://mcp.vercel.com); inherits the authenticated Vercel user's account and team permissions"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,

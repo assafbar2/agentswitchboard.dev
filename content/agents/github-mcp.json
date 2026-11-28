@@ -50,6 +50,20 @@
   "mcpEndpoint": "https://api.githubcopilot.com/mcp/",
   "mcpCommand": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
   "quickstartUrl": "https://github.com/github/github-mcp-server",
+  "pricing": "freemium",
+  "pricingUrl": "https://github.com/pricing",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Hosted remote server supports GitHub Enterprise Cloud only; GitHub Enterprise Server (GHES) requires running locally",
+    "Remote OAuth requires each MCP host to have a registered GitHub App or OAuth App; otherwise use a GitHub PAT",
+    "Subject to GitHub API rate limits and org/enterprise Copilot MCP and SSO enforcement policies"
+  ],
   "status": "published",
   "featured": false,
   "verified": true,
