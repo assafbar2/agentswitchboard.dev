@@ -132,8 +132,8 @@ for await (const message of query({
 # One grounded pick for a job (with next-step config and 2 alternatives)
 curl -s "https://agentswitchboard.dev/api/recommend?need=send+and+read+email+for+an+agent"
 
-# Search official MCP servers in a category
-curl -s "https://agentswitchboard.dev/api/agents?access=mcp&official=true&category=databases&limit=5"
+# Search official MCP servers for a task
+curl -s "https://agentswitchboard.dev/api/agents?access=mcp&official=true&task=query-a-database&limit=5"
 
 # List all 56 task slugs with live counts
 curl -s "https://agentswitchboard.dev/api/tasks"

@@ -101,7 +101,7 @@
     "slug": "agent-identity",
     "description": "Identity, authentication and credentials for AI agents acting on someone's behalf. These tools vault users' OAuth tokens, secure MCP servers, issue scoped credentials and verify who an agent is and who it works for. The trust layer for agents that sign in, call APIs and transact.",
     "icon": "Fingerprint",
-    "sortOrder": 12
+    "sortOrder": 13
   },
   {
     "id": "44nVoPNVZXunRtMumItZfO",
@@ -109,7 +109,7 @@
     "slug": "commerce-payments",
     "description": "AI agents and APIs for agentic commerce and payments: product search, catalogs and checkout, plus agent wallets, virtual cards, stablecoin and x402 payments with spend controls. These tools let agents find, buy and pay programmatically, within the limits a person sets. Built for AI-native storefronts and the next generation of financial flows.",
     "icon": "ShoppingCart",
-    "sortOrder": 13
+    "sortOrder": 14
   },
   {
     "id": "4Xpu20PQOWWIvwmT4IoASI",
@@ -117,7 +117,7 @@
     "slug": "prediction-markets",
     "description": "APIs and agents for building on prediction market platforms.",
     "icon": "TrendingUp",
-    "sortOrder": 13
+    "sortOrder": 15
   },
   {
     "id": "ydaYTlRXXas53G3kbr65i",
@@ -125,7 +125,7 @@
     "slug": "memory-state",
     "description": "Persistent memory and state management layers for AI agents. These tools store, retrieve, and reason over long-term user context, conversation history, and knowledge across sessions. Without memory, every interaction starts from scratch — these agents give your AI continuity and personalization.",
     "icon": "Brain",
-    "sortOrder": 14
+    "sortOrder": 16
   },
   {
     "id": "6g6TPbURSB52Z2scsiUGxN",
@@ -133,7 +133,7 @@
     "slug": "browser-computer",
     "description": "AI agents that control browsers, desktops and phones, execute code in sandboxed environments, and interact with websites, desktop apps and Android or iOS apps. These tools extend AI beyond text into real interfaces — navigating UIs, filling forms, tapping through apps and running code securely. The infrastructure layer for autonomous computer and phone use.",
     "icon": "Monitor",
-    "sortOrder": 15
+    "sortOrder": 17
   },
   {
     "id": "1rQCIuLKfXhq2efEUDtQ8C",
@@ -141,7 +141,7 @@
     "slug": "vector-databases",
     "description": "Vector databases purpose-built for AI applications — store, index, and search high-dimensional embeddings at scale. These are the retrieval backbone of RAG pipelines, semantic search, and long-term agent memory. Available as managed cloud services or open-source self-hosted deployments.",
     "icon": "Database",
-    "sortOrder": 16
+    "sortOrder": 18
   },
   {
     "id": "2pV8SRrEcdoS7Rjodj490d",
@@ -149,7 +149,7 @@
     "slug": "voice-messaging",
     "description": "AI agents for voice calls, WhatsApp, SMS, and messaging channel automation. These tools handle real-time speech-to-text, turn-taking, TTS, and multi-channel routing — enabling phone agents that sound human and messaging bots that feel native. Critical for customer-facing voice and chat automation.",
     "icon": "Phone",
-    "sortOrder": 17
+    "sortOrder": 19
   },
   {
     "id": "7t5V37xtBu02l60r6cKK4d",
@@ -157,7 +157,7 @@
     "slug": "communication",
     "description": "MCP servers and agents that connect AI to messaging platforms — Slack, Teams, Discord, email, and SMS. These tools let agents search conversations, post updates, create documents, and coordinate with teams programmatically.",
     "icon": "MessageSquare",
-    "sortOrder": 18
+    "sortOrder": 20
   },
   {
     "id": "5ODCjKvQK5N7Fkkt8zfbE0",
@@ -165,7 +165,7 @@
     "slug": "orchestration",
     "description": "Frameworks and engines for coordinating multi-agent workflows — task routing, durable execution, human-in-the-loop handoffs, and parallel agent management.",
     "icon": "Network",
-    "sortOrder": 19
+    "sortOrder": 21
   },
   {
     "id": "autonomous-agents",
@@ -173,7 +173,7 @@
     "slug": "autonomous-agents",
     "description": "Always-on AI teammates and coworkers that take a goal and run multi-step work end to end — across your files, apps, and inboxes — returning only when a human call is needed. This is the fast-moving frontier of general-purpose agents like Grok Bot and Claude Cowork. For anyone who wants to delegate real knowledge work, not just get answers.",
     "icon": "Bot",
-    "sortOrder": 20
+    "sortOrder": 22
   },
   {
     "id": "productivity",
@@ -181,6 +181,6 @@
     "slug": "productivity",
     "description": "Official MCP servers and APIs for project management, work tracking, and team workspaces. These tools let agents create and update tasks, move work across boards, read project context, and report status without anyone copying data between apps.",
     "icon": "SquareKanban",
-    "sortOrder": 21
+    "sortOrder": 23
   }
 ]

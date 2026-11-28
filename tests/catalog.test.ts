@@ -128,6 +128,7 @@ describe('catalog loading', () => {
     }
     const order = categories.map((c) => c.sortOrder);
     expect(order).toEqual([...order].sort((a, b) => a - b));
+    expect(new Set(order).size).toBe(order.length);
   });
 
   it('surfaces a failed read instead of hanging', async () => {
