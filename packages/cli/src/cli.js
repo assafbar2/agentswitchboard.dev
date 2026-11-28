@@ -24,10 +24,11 @@ import {
 } from './format.js';
 import { VERSION } from './version.js';
 
-const MAIN_HELP = `agentswitchboard v${VERSION} — CLI for Agent Switchboard (https://agentswitchboard.dev)
+const MAIN_HELP = `agentswitchboard v${VERSION} (@agentswitchboard/cli) — CLI for Agent Switchboard (https://agentswitchboard.dev)
 
 Usage:
   agentswitchboard <command> [arguments] [options]
+  npx @agentswitchboard/cli <command> [arguments] [options]
 
 Commands:
   recommend <need...>                  One pick, why, next step, and alternatives for a need

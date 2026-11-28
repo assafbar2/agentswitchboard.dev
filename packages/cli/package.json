@@ -1,9 +1,12 @@
 {
-  "name": "agentswitchboard",
+  "name": "@agentswitchboard/cli",
   "version": "0.1.0",
   "description": "Zero-dependency CLI for Agent Switchboard — find AI agents, MCP servers, CLIs, and APIs from your terminal or coding agent.",
   "type": "module",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=18"
   },

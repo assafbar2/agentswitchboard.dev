@@ -1,4 +1,4 @@
-# `agentswitchboard`
+# `@agentswitchboard/cli`
 
 Zero-dependency Node.js CLI for [Agent Switchboard](https://agentswitchboard.dev) — find AI agents, MCP servers, CLIs, and APIs from your terminal or bash-first coding agent.
 
@@ -11,13 +11,14 @@ Zero-dependency Node.js CLI for [Agent Switchboard](https://agentswitchboard.dev
 Run directly with `npx`:
 
 ```bash
-npx agentswitchboard recommend "query Postgres and send email"
+npx @agentswitchboard/cli recommend "query Postgres and send email"
 ```
 
-Or install globally:
+Or install globally (provides the `agentswitchboard` command):
 
 ```bash
-npm install -g agentswitchboard
+npm install -g @agentswitchboard/cli
+agentswitchboard recommend "query Postgres and send email"
 ```
 
 ## Commands
@@ -27,8 +28,8 @@ npm install -g agentswitchboard
 Get one organic pick, why it fits, the next step to connect it, limitations, and two alternatives (`GET /api/recommend`):
 
 ```bash
-npx agentswitchboard recommend "query Postgres"
-npx agentswitchboard recommend "read my Gmail and query Postgres" --json
+npx @agentswitchboard/cli recommend "query Postgres"
+npx @agentswitchboard/cli recommend "read my Gmail and query Postgres" --json
 ```
 
 ### `search [query...]`
@@ -36,9 +37,9 @@ npx agentswitchboard recommend "read my Gmail and query Postgres" --json
 Search the catalog with filters (`GET /api/agents`):
 
 ```bash
-npx agentswitchboard search browser --access mcp --official --limit 5
-npx agentswitchboard search --task query-a-database --verified
-npx agentswitchboard search --category code-devtools --auth none --sort newest
+npx @agentswitchboard/cli search browser --access mcp --official --limit 5
+npx @agentswitchboard/cli search --task query-a-database --verified
+npx @agentswitchboard/cli search --category code-devtools --auth none --sort newest
 ```
 
 Flags:
@@ -58,9 +59,9 @@ Flags:
 Inspect one listing's full details (`GET /api/agents/<slug>`), or fetch its static Markdown twin (`/agents/<slug>.md`):
 
 ```bash
-npx agentswitchboard get playwright-mcp
-npx agentswitchboard get playwright-mcp --markdown
-npx agentswitchboard get playwright-mcp --json
+npx @agentswitchboard/cli get playwright-mcp
+npx @agentswitchboard/cli get playwright-mcp --markdown
+npx @agentswitchboard/cli get playwright-mcp --json
 ```
 
 ### `compare <slug1> <slug2> [slug3]`
@@ -68,8 +69,8 @@ npx agentswitchboard get playwright-mcp --json
 Compare 2 or 3 listings side by side (`GET /api/compare`):
 
 ```bash
-npx agentswitchboard compare deepgram assemblyai
-npx agentswitchboard compare linear sentry-mcp playwright-mcp --json
+npx @agentswitchboard/cli compare deepgram assemblyai
+npx @agentswitchboard/cli compare linear sentry-mcp playwright-mcp --json
 ```
 
 ### `alternatives <slug>`
@@ -77,8 +78,8 @@ npx agentswitchboard compare linear sentry-mcp playwright-mcp --json
 Find up to 8 listings that could stand in for a listing (`GET /api/agents/<slug>/alternatives`):
 
 ```bash
-npx agentswitchboard alternatives deepgram
-npx agentswitchboard alternatives deepgram --limit 3 --json
+npx @agentswitchboard/cli alternatives deepgram
+npx @agentswitchboard/cli alternatives deepgram --limit 3 --json
 ```
 
 ### `tasks [slug]`
@@ -86,8 +87,8 @@ npx agentswitchboard alternatives deepgram --limit 3 --json
 List every directory task (`GET /api/tasks`) or inspect one task's organic fits (`GET /api/tasks/<slug>`):
 
 ```bash
-npx agentswitchboard tasks
-npx agentswitchboard tasks query-a-database
+npx @agentswitchboard/cli tasks
+npx @agentswitchboard/cli tasks query-a-database
 ```
 
 ### `categories`
@@ -95,7 +96,7 @@ npx agentswitchboard tasks query-a-database
 List every directory category with live listing counts (`GET /api/categories`):
 
 ```bash
-npx agentswitchboard categories
+npx @agentswitchboard/cli categories
 ```
 
 ## Global options & environment
