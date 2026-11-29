@@ -1,0 +1,67 @@
+{
+  "id": "mobilebox",
+  "name": "Mobilebox",
+  "slug": "mobilebox",
+  "description": "Gives AI agents cloud Android phones and iPhone and iPad simulators to drive: read the screen as numbered elements, tap, type, install apps, via hosted MCP and REST API.",
+  "providerName": "fifteenA, Inc.",
+  "providerUrl": "https://mobilebox.dev",
+  "agentUrl": "https://mobilebox.dev/android-mcp-server",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "android",
+    "ios",
+    "phone-use",
+    "cloud-phones",
+    "mobile-testing",
+    "ios-simulator",
+    "android-emulator",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "control-android-phone",
+      "name": "Control a Cloud Phone",
+      "description": "Read the screen as numbered elements or a screenshot, then tap, type, swipe and open apps, up to 20 actions per call."
+    },
+    {
+      "id": "run-ios-simulators",
+      "name": "Run iPhone Simulators",
+      "description": "Create iPhone and iPad simulators with platform ios and drive them through the same tools, installing a zipped simulator .app build."
+    },
+    {
+      "id": "install-and-test-apps",
+      "name": "Install and Test Apps",
+      "description": "Install an APK or split bundle, read app logs, push and pull files, and run Maestro YAML flows with pass or fail per step."
+    },
+    {
+      "id": "park-and-keep-state",
+      "name": "Park and Keep State",
+      "description": "Park a phone to keep its installed apps, app data and logins with billing stopped, then start it again or clone it."
+    },
+    {
+      "id": "watch-and-share-runs",
+      "name": "Watch and Share Runs",
+      "description": "Open a live view of every tap, record the screen and publish a proof of the run with screenshots and steps for a pull request."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mobilebox.dev/mcp",
+  "quickstartUrl": "https://mobilebox.dev/setup.md",
+  "apiBaseUrl": "https://mobilebox.dev/v1",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-11-29T12:30:00.000Z",
+  "updatedAt": "2026-11-29T12:30:00.000Z"
+}
