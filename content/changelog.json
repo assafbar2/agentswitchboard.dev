@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "penfield",
+    "name": "Penfield",
+    "date": "2026-12-03"
+  },
+  {
     "action": "updated",
     "slug": "rye",
     "name": "Rye",

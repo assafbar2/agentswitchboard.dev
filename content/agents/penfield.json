@@ -1,0 +1,59 @@
+{
+  "id": "penfield",
+  "name": "Penfield",
+  "slug": "penfield",
+  "description": "Find saved project decisions and open their source records when switching AI assistants or starting a new session.",
+  "providerName": "Penfield",
+  "providerUrl": "https://penfield.app",
+  "agentUrl": "https://docs.penfield.app/mcp/mcp-integration/#connecting",
+  "categories": [
+    "memory-state"
+  ],
+  "tags": [
+    "project-memory",
+    "knowledge-graph",
+    "semantic-search",
+    "project-handoff",
+    "browser-oauth",
+    "persistent-context"
+  ],
+  "skills": [
+    {
+      "id": "semantic-recall",
+      "name": "Semantic Recall",
+      "description": "Searches stored memories by meaning and returns the most relevant decisions, facts, and context for the current task."
+    },
+    {
+      "id": "knowledge-graph",
+      "name": "Knowledge Graph",
+      "description": "Connects related memories into a traversable graph so agents can follow relationships between projects, people, and decisions."
+    },
+    {
+      "id": "session-context",
+      "name": "Session Context",
+      "description": "Saves and restores working context across sessions so a new conversation can resume where the last one stopped."
+    },
+    {
+      "id": "artifact-storage",
+      "name": "Artifact Storage",
+      "description": "Stores and retrieves files and structured artifacts alongside the memories that reference them."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.penfield.app/",
+  "apiBaseUrl": "https://api.penfield.app/api/v2",
+  "quickstartUrl": "https://docs.penfield.app/mcp/mcp-integration/#connecting",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-03T00:00:00Z",
+  "updatedAt": "2026-12-03T00:00:00Z"
+}
