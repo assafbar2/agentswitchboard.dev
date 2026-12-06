@@ -1,0 +1,41 @@
+{
+  "id": "bash-tool",
+  "name": "bash-tool",
+  "slug": "bash-tool",
+  "description": "Gives Vercel AI SDK agents a bash tool, with an optional sandbox.",
+  "providerName": "Vercel",
+  "providerUrl": "https://vercel.com",
+  "agentUrl": "https://github.com/vercel-labs/bash-tool",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "bash",
+    "sandbox",
+    "vercel",
+    "ai-sdk",
+    "open-source",
+    "tool-calling"
+  ],
+  "skills": [
+    {
+      "id": "run-bash",
+      "name": "Run a shell command",
+      "description": "Runs a bash command as a tool call from a Vercel AI SDK agent, optionally inside a sandbox."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.818Z",
+  "updatedAt": "2026-12-06T06:47:45.818Z"
+}

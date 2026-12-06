@@ -1,0 +1,41 @@
+{
+  "id": "deepagents",
+  "name": "Deep Agents",
+  "slug": "deepagents",
+  "description": "Runs long-horizon agent workflows from LangChain's JavaScript harness.",
+  "providerName": "LangChain",
+  "providerUrl": "https://www.langchain.com",
+  "agentUrl": "https://docs.langchain.com/oss/javascript/deepagents/overview",
+  "categories": [
+    "orchestration"
+  ],
+  "tags": [
+    "langchain",
+    "javascript",
+    "harness",
+    "planning",
+    "open-source",
+    "typescript"
+  ],
+  "skills": [
+    {
+      "id": "plan-and-act",
+      "name": "Plan and act",
+      "description": "Breaks a long task into steps, calls tools, and keeps working until the JavaScript agent harness finishes the job."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.816Z",
+  "updatedAt": "2026-12-06T06:47:45.816Z"
+}

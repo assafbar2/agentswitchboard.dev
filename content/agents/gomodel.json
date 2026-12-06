@@ -1,0 +1,40 @@
+{
+  "id": "gomodel",
+  "name": "GoModel",
+  "slug": "gomodel",
+  "description": "Runs local models from a CLI that coding agents can call.",
+  "providerName": "Enterpilot",
+  "providerUrl": "https://gomodel.enterpilot.io",
+  "agentUrl": "https://github.com/enterpilot/gomodel",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "local-models",
+    "cli",
+    "inference",
+    "open-source",
+    "gguf",
+    "runtime"
+  ],
+  "skills": [
+    {
+      "id": "run-local-model",
+      "name": "Run a local model",
+      "description": "Starts a local model from the GoModel CLI and returns completions an agent can use without a hosted API."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.803Z",
+  "updatedAt": "2026-12-06T06:47:45.803Z"
+}

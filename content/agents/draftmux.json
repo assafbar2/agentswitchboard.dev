@@ -1,0 +1,40 @@
+{
+  "id": "draftmux",
+  "name": "Draftmux",
+  "slug": "draftmux",
+  "description": "Polishes text a coding agent wrote, from a CLI the agent can call.",
+  "providerName": "Draftmux",
+  "providerUrl": "https://draftmux.raine.dev",
+  "agentUrl": "https://github.com/raine/draftmux",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "writing",
+    "cli",
+    "editing",
+    "open-source",
+    "prose",
+    "coding-agent"
+  ],
+  "skills": [
+    {
+      "id": "polish-prose",
+      "name": "Polish agent prose",
+      "description": "Rewrites text a coding agent drafted so the wording is tighter before it is shown to a person."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.805Z",
+  "updatedAt": "2026-12-06T06:47:45.805Z"
+}

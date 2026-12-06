@@ -1,0 +1,43 @@
+{
+  "id": "microsoft-agent-365",
+  "name": "Microsoft Agent 365 SDK",
+  "slug": "microsoft-agent-365",
+  "description": "Builds Microsoft 365 agents with a first-party SDK and CLI for mail, files, and Teams.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/",
+  "categories": [
+    "code-devtools",
+    "orchestration"
+  ],
+  "tags": [
+    "microsoft-365",
+    "teams",
+    "outlook",
+    "sdk",
+    "cli",
+    "enterprise"
+  ],
+  "skills": [
+    {
+      "id": "build-m365-agent",
+      "name": "Build an M365 agent",
+      "description": "Creates a Microsoft 365 agent project and wires mail, files, and Teams actions through the first-party SDK."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.752Z",
+  "updatedAt": "2026-12-06T06:47:45.752Z"
+}

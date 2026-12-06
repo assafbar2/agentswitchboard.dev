@@ -1,0 +1,41 @@
+{
+  "id": "rust-anything",
+  "name": "rust-anything",
+  "slug": "rust-anything",
+  "description": "Records how an app behaves and checks an agent's Rust port against that record.",
+  "providerName": "rust-anything",
+  "providerUrl": "https://rustanything.ai",
+  "agentUrl": "https://github.com/erkamyaman/rust-anything",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "rust",
+    "porting",
+    "behavior-tests",
+    "cli",
+    "mcp-server",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "check-rust-port",
+      "name": "Check a Rust port",
+      "description": "Records behavior of an existing app and checks a Rust rewrite against that record from the CLI or MCP."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.785Z",
+  "updatedAt": "2026-12-06T06:47:45.785Z"
+}

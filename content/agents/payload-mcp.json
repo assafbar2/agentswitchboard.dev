@@ -1,0 +1,40 @@
+{
+  "id": "payload-mcp",
+  "name": "Payload MCP",
+  "slug": "payload-mcp",
+  "description": "Lets agents read and write a Payload CMS project through its official MCP plugin.",
+  "providerName": "Payload",
+  "providerUrl": "https://payloadcms.com",
+  "agentUrl": "https://payloadcms.com/docs/plugins/mcp",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "payload",
+    "cms",
+    "nextjs",
+    "mcp-server",
+    "open-source",
+    "content"
+  ],
+  "skills": [
+    {
+      "id": "edit-payload",
+      "name": "Edit Payload content",
+      "description": "Reads and writes collections in a Payload CMS project so an agent can manage content through MCP."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.767Z",
+  "updatedAt": "2026-12-06T06:47:45.767Z"
+}

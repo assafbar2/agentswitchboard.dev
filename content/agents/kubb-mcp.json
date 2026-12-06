@@ -1,0 +1,40 @@
+{
+  "id": "kubb-mcp",
+  "name": "Kubb MCP",
+  "slug": "kubb-mcp",
+  "description": "Generates TypeScript clients from an API spec through Kubb's MCP server.",
+  "providerName": "Kubb",
+  "providerUrl": "https://kubb.dev",
+  "agentUrl": "https://kubb.dev",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "typescript",
+    "openapi",
+    "code-generation",
+    "mcp-server",
+    "open-source",
+    "sdk"
+  ],
+  "skills": [
+    {
+      "id": "generate-client",
+      "name": "Generate a client",
+      "description": "Generates TypeScript clients and types from an OpenAPI spec so an agent can keep SDK code in sync."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.774Z",
+  "updatedAt": "2026-12-06T06:47:45.774Z"
+}

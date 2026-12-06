@@ -1,0 +1,41 @@
+{
+  "id": "ui-sdk",
+  "name": "UI SDK",
+  "slug": "ui-sdk",
+  "description": "Gives agents UI behaviors they can use to build components and drive them.",
+  "providerName": "Vercel",
+  "providerUrl": "https://vercel.com",
+  "agentUrl": "https://github.com/vercel-labs/ui",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "react",
+    "components",
+    "webmcp",
+    "vercel",
+    "open-source",
+    "browser"
+  ],
+  "skills": [
+    {
+      "id": "drive-ui",
+      "name": "Drive a component",
+      "description": "Builds interface components from shared UI behaviors and exposes them so a browser agent can read and drive the result."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.787Z",
+  "updatedAt": "2026-12-06T06:47:45.787Z"
+}

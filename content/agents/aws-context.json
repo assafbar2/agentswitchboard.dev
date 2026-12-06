@@ -1,0 +1,42 @@
+{
+  "id": "aws-context",
+  "name": "AWS Context",
+  "slug": "aws-context",
+  "description": "Gives agents AWS data context through first-party MCP tools.",
+  "providerName": "Amazon Web Services",
+  "providerUrl": "https://aws.amazon.com",
+  "agentUrl": "https://aws.amazon.com/data/context/",
+  "categories": [
+    "data-analytics",
+    "infrastructure"
+  ],
+  "tags": [
+    "aws",
+    "data",
+    "mcp-server",
+    "context",
+    "enterprise",
+    "cloud"
+  ],
+  "skills": [
+    {
+      "id": "read-aws-context",
+      "name": "Read AWS context",
+      "description": "Reads AWS data context through the service's MCP tools so an agent can answer questions about that data."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.807Z",
+  "updatedAt": "2026-12-06T06:47:45.807Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mcpo",
+  "name": "mcpo",
+  "slug": "mcpo",
+  "description": "Exposes an MCP server as an OpenAPI endpoint that HTTP clients can call.",
+  "providerName": "Open WebUI",
+  "providerUrl": "https://github.com/open-webui",
+  "agentUrl": "https://github.com/open-webui/mcpo",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "openapi",
+    "mcp-bridge",
+    "proxy",
+    "http",
+    "open-source",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "expose-openapi",
+      "name": "Expose MCP as OpenAPI",
+      "description": "Turns an MCP server into an OpenAPI HTTP endpoint so REST clients can call its tools."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.799Z",
+  "updatedAt": "2026-12-06T06:47:45.799Z"
+}

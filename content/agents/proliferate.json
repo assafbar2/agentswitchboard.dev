@@ -20,7 +20,7 @@
   "authType": "apiKey",
   "supportsStreaming": true,
   "supportsPushNotifications": false,
-  "status": "published",
+  "status": "archived",
   "featured": false,
   "verified": true,
   "tier": "free",
@@ -30,5 +30,5 @@
     "api"
   ],
   "createdAt": "2026-08-24T19:48:52.206Z",
-  "updatedAt": "2026-08-24T19:48:52.206Z"
+  "updatedAt": "2026-12-06T06:48:06.456Z"
 }

@@ -1,0 +1,41 @@
+{
+  "id": "vultr-serverless-inference",
+  "name": "Vultr Serverless Inference",
+  "slug": "vultr-serverless-inference",
+  "description": "Serves open models through Vultr's serverless inference API for agent apps.",
+  "providerName": "Vultr",
+  "providerUrl": "https://www.vultr.com",
+  "agentUrl": "https://docs.vultr.com/products/compute/serverless-inference",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "inference",
+    "open-models",
+    "serverless",
+    "rest-api",
+    "vultr",
+    "llm"
+  ],
+  "skills": [
+    {
+      "id": "call-inference",
+      "name": "Call a hosted model",
+      "description": "Sends chat and completion requests to Vultr-hosted open models through the serverless inference REST API."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.791Z",
+  "updatedAt": "2026-12-06T06:47:45.791Z"
+}

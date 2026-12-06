@@ -1,0 +1,41 @@
+{
+  "id": "sap-fiori-mcp",
+  "name": "SAP Fiori MCP",
+  "slug": "sap-fiori-mcp",
+  "description": "Generates and edits SAP Fiori applications through a first-party MCP server.",
+  "providerName": "SAP",
+  "providerUrl": "https://www.sap.com",
+  "agentUrl": "https://github.com/SAP/open-ux-tools/tree/main/packages/fiori-mcp-server",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "sap",
+    "fiori",
+    "ui5",
+    "mcp-server",
+    "enterprise",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "generate-fiori-app",
+      "name": "Generate a Fiori app",
+      "description": "Generates and edits SAP Fiori applications from an agent through the Fiori MCP server in open-ux-tools."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.758Z",
+  "updatedAt": "2026-12-06T06:47:45.758Z"
+}

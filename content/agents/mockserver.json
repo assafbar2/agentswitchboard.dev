@@ -1,0 +1,42 @@
+{
+  "id": "mockserver",
+  "name": "MockServer",
+  "slug": "mockserver",
+  "description": "Mocks HTTP services for tests and lets agents drive those mocks over MCP.",
+  "providerName": "MockServer",
+  "providerUrl": "https://www.mock-server.com",
+  "agentUrl": "https://www.mock-server.com",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "http-mock",
+    "testing",
+    "mcp-server",
+    "openapi",
+    "open-source",
+    "localhost"
+  ],
+  "skills": [
+    {
+      "id": "mock-http",
+      "name": "Mock an HTTP API",
+      "description": "Sets expectation and response rules on a local MockServer so an agent can test clients without the real service."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.779Z",
+  "updatedAt": "2026-12-06T06:47:45.779Z"
+}

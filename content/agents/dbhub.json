@@ -1,0 +1,41 @@
+{
+  "id": "dbhub",
+  "name": "DBHub",
+  "slug": "dbhub",
+  "description": "Queries Postgres, MySQL, SQL Server, and other databases from agents over MCP.",
+  "providerName": "Bytebase",
+  "providerUrl": "https://www.bytebase.com",
+  "agentUrl": "https://dbhub.ai",
+  "categories": [
+    "code-devtools",
+    "data-analytics"
+  ],
+  "tags": [
+    "postgres",
+    "mysql",
+    "sql-server",
+    "sqlite",
+    "mcp-server",
+    "database"
+  ],
+  "skills": [
+    {
+      "id": "query-sql",
+      "name": "Query SQL",
+      "description": "Runs read queries against connected SQL databases and returns rows to the agent over MCP."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.764Z",
+  "updatedAt": "2026-12-06T06:47:45.764Z"
+}

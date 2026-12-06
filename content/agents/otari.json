@@ -1,0 +1,40 @@
+{
+  "id": "otari",
+  "name": "Otari",
+  "slug": "otari",
+  "description": "Connects coding agents to Mozilla AI workflows through a hosted MCP server.",
+  "providerName": "Mozilla AI",
+  "providerUrl": "https://otari.ai",
+  "agentUrl": "https://github.com/mozilla-ai/otari",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "mozilla",
+    "mcp-server",
+    "coding-agent",
+    "oauth",
+    "open-source",
+    "workflows"
+  ],
+  "skills": [
+    {
+      "id": "run-otari",
+      "name": "Run an Otari workflow",
+      "description": "Calls Otari's hosted MCP tools so a coding agent can run a Mozilla AI workflow and read the result."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.801Z",
+  "updatedAt": "2026-12-06T06:47:45.801Z"
+}

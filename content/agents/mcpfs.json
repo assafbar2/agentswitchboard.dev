@@ -1,0 +1,42 @@
+{
+  "id": "mcpfs",
+  "name": "mcpfs",
+  "slug": "mcpfs",
+  "description": "Mounts MCP servers as a read-only filesystem so local tools can call them.",
+  "providerName": "OpenAI",
+  "providerUrl": "https://openai.com",
+  "agentUrl": "https://github.com/openai/mcpfs",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "filesystem",
+    "fuse",
+    "mcp-client",
+    "openai",
+    "rust",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "mount-mcp",
+      "name": "Mount an MCP server",
+      "description": "Mounts one or more MCP servers as a read-only filesystem so ordinary Unix tools can read resources and run tools."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.769Z",
+  "updatedAt": "2026-12-06T06:47:45.769Z"
+}

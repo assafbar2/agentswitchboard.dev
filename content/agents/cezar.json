@@ -1,0 +1,42 @@
+{
+  "id": "cezar",
+  "name": "Cezar",
+  "slug": "cezar",
+  "description": "Runs and tracks coding-agent tasks from a CLI and an HTTP API.",
+  "providerName": "Open Mercato",
+  "providerUrl": "https://cezar.run",
+  "agentUrl": "https://github.com/open-mercato/cezar",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "coding-agent",
+    "task-runner",
+    "cli",
+    "http-api",
+    "open-source",
+    "workflow"
+  ],
+  "skills": [
+    {
+      "id": "run-agent-task",
+      "name": "Run an agent task",
+      "description": "Starts a coding-agent task from the CLI or HTTP API and tracks it until the run finishes."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.776Z",
+  "updatedAt": "2026-12-06T06:47:45.776Z"
+}

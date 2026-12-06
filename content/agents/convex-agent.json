@@ -1,0 +1,40 @@
+{
+  "id": "convex-agent",
+  "name": "Convex Agent",
+  "slug": "convex-agent",
+  "description": "Runs agent workflows inside a Convex app with the first-party agent component.",
+  "providerName": "Convex",
+  "providerUrl": "https://www.convex.dev",
+  "agentUrl": "https://docs.convex.dev/agents",
+  "categories": [
+    "orchestration"
+  ],
+  "tags": [
+    "convex",
+    "workflows",
+    "typescript",
+    "agent-component",
+    "open-source",
+    "backend"
+  ],
+  "skills": [
+    {
+      "id": "run-convex-agent",
+      "name": "Run a Convex agent",
+      "description": "Starts an agent workflow inside a Convex backend and stores its messages and tool results with the app data."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.809Z",
+  "updatedAt": "2026-12-06T06:47:45.809Z"
+}

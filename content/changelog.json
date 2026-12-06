@@ -1,5 +1,198 @@
 [
   {
+    "action": "removed",
+    "slug": "proliferate",
+    "name": "Proliferate",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "cartesia",
+    "name": "Cartesia",
+    "note": "accessMethods updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "bash-tool",
+    "name": "bash-tool",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "deepagents",
+    "name": "Deep Agents",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "spree",
+    "name": "Spree",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "reverse-api-engineer",
+    "name": "Reverse API Engineer",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "mcp-nest",
+    "name": "MCP Nest",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "convex-agent",
+    "name": "Convex Agent",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "aws-context",
+    "name": "AWS Context",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "draftmux",
+    "name": "Draftmux",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "gomodel",
+    "name": "GoModel",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "otari",
+    "name": "Otari",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "mcpo",
+    "name": "mcpo",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "tanstack-ai",
+    "name": "TanStack AI",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "logfire",
+    "name": "Pydantic Logfire",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "swarms",
+    "name": "Swarms",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "vultr-serverless-inference",
+    "name": "Vultr Serverless Inference",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "ngrok-mcp-server",
+    "name": "ngrok MCP Server",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "ui-sdk",
+    "name": "UI SDK",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "rust-anything",
+    "name": "rust-anything",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "evmole",
+    "name": "EVMole",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "rosie",
+    "name": "Rosie",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "mockserver",
+    "name": "MockServer",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "cezar",
+    "name": "Cezar",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "kubb-mcp",
+    "name": "Kubb MCP",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "gitlab-mcp",
+    "name": "GitLab MCP",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "mcpfs",
+    "name": "mcpfs",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "payload-mcp",
+    "name": "Payload MCP",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "dbhub",
+    "name": "DBHub",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "windows-mcp",
+    "name": "Windows-MCP",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "sap-fiori-mcp",
+    "name": "SAP Fiori MCP",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-agent-365",
+    "name": "Microsoft Agent 365 SDK",
+    "date": "2026-12-06"
+  },
+  {
     "action": "updated",
     "slug": "rye",
     "name": "Rye",

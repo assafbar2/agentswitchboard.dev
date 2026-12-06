@@ -1,0 +1,42 @@
+{
+  "id": "evmole",
+  "name": "EVMole",
+  "slug": "evmole",
+  "description": "Analyzes Ethereum bytecode from a CLI and a local MCP server.",
+  "providerName": "EVMole",
+  "providerUrl": "https://evmole.xyz",
+  "agentUrl": "https://github.com/cdump/evmole",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "ethereum",
+    "bytecode",
+    "evm",
+    "decompiler",
+    "mcp-server",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "analyze-bytecode",
+      "name": "Analyze bytecode",
+      "description": "Extracts function selectors and metadata from EVM bytecode so an agent can inspect a contract without source."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.782Z",
+  "updatedAt": "2026-12-06T06:47:45.782Z"
+}
