@@ -135,7 +135,7 @@ describe('limitations merge in lib/decide.ts', () => {
 });
 
 describe('Rye worked example across content, REST, MCP, Markdown, and listing page', () => {
-  it('stores verified Jolly Labs / Rye V2 structured fields without touching featured/sponsored/verified', () => {
+  it('stores Jolly Labs / Rye V2 structured fields, stays unfeatured, and is verified', () => {
     const raw = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content/agents/rye.json'), 'utf8'));
     expect(raw.lifecycle).toBe('acquired');
     expect(raw.lifecycleNote).toMatch(/Jolly Labs/i);
@@ -146,7 +146,7 @@ describe('Rye worked example across content, REST, MCP, Markdown, and listing pa
     expect(raw.deployment).toEqual(['hosted']);
     expect(raw.limitations.length).toBeGreaterThanOrEqual(3);
     expect(raw.limitations.length).toBeLessThanOrEqual(LIMITATION_MAX_ITEMS);
-    expect(raw.verified).toBe(false);
+    expect(raw.verified).toBe(true);
     expect(raw.featured).toBe(false);
     expect(raw.sponsored).toBeUndefined();
   });

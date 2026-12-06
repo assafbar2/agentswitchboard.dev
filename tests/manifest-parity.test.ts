@@ -228,7 +228,7 @@ describe('MCP manifest parity (public/.well-known/mcp.json, agent-card.json & se
     expect(rye.lifecycle).toBe('acquired');
     expect(rye.pricing).toBe('usage-based');
     expect(Array.isArray(rye.limitations) && (rye.limitations as string[]).length).toBeGreaterThan(0);
-    expect(rye.lastChecked).toBeNull();
+    expect(rye.lastChecked).toBe('2026-11-28');
   });
 });
 
