@@ -1,6 +1,172 @@
 [
   {
     "action": "removed",
+    "slug": "ui-tars-desktop",
+    "name": "UI-TARS Desktop",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "removed",
+    "slug": "agent-tars",
+    "name": "Agent TARS",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "claude-flow",
+    "name": "Claude Flow",
+    "note": "mcpCommand updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "chainstack-mcp",
+    "name": "Chainstack MCP Server",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "celigo-mcp",
+    "name": "Celigo MCP Server",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "ball-ranks",
+    "name": "Ball Ranks Fantasy Sports",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "attio-mcp",
+    "name": "Attio MCP",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "arvow",
+    "name": "Arvow",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "apify-mcp",
+    "name": "Apify MCP Server",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "agentcouch",
+    "name": "AgentCouch",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "agent-utilities",
+    "name": "Agent Utilities",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "agentswitchboard",
+    "name": "Agent Switchboard",
+    "note": "mcpCommand updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "agentswitchboard",
+    "name": "Agent Switchboard",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "agentrq",
+    "name": "AgentRQ",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "xai-api",
+    "name": "xAI API",
+    "note": "agentUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "grok-build",
+    "name": "Grok Build",
+    "note": "agentUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "openmuse",
+    "name": "OpenFuse",
+    "note": "name updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "openmuse",
+    "name": "OpenMuse",
+    "note": "agentUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "openexecutive",
+    "name": "OpenExecutive",
+    "note": "agentUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "hindsight",
+    "name": "Hindsight",
+    "note": "providerName updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "hindsight",
+    "name": "Hindsight",
+    "note": "providerUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "hindsight",
+    "name": "Hindsight",
+    "note": "agentUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "firefox-devtools-mcp",
+    "name": "Firefox DevTools MCP",
+    "note": "agentUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "updated",
+    "slug": "copilot-sdk",
+    "name": "Microsoft Copilot SDK",
+    "note": "agentUrl updated",
+    "date": "2026-12-06"
+  },
+  {
+    "action": "removed",
     "slug": "proliferate",
     "name": "Proliferate",
     "date": "2026-12-06"

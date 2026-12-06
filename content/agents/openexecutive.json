@@ -5,7 +5,7 @@
   "description": "Runs a virtual executive team as a single coherent persona backed by eight specialist agents, built on FastAPI and Next.js with retrieval over your own documents.",
   "providerName": "Sente Labs",
   "providerUrl": "https://sentelabs.ai",
-  "agentUrl": "https://github.com/SenteLabsAI/OpenExecutive",
+  "agentUrl": "https://github.com/ForeactLabs/OpenExecutive",
   "categories": [
     "autonomous-agents",
     "orchestration"
@@ -47,5 +47,5 @@
     "api"
   ],
   "createdAt": "2026-09-02T07:21:11.727Z",
-  "updatedAt": "2026-09-02T07:21:11.727Z"
+  "updatedAt": "2026-12-06T07:06:41.576Z"
 }

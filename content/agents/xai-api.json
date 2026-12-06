@@ -5,7 +5,7 @@
   "description": "Serves xAI's Grok models through an OpenAI-compatible Responses API with function calling, web search, voice, and image generation, for developers building on Grok.",
   "providerName": "xAI",
   "providerUrl": "https://x.ai",
-  "agentUrl": "https://docs.x.ai/overview",
+  "agentUrl": "https://docs.grok.com/overview",
   "categories": [
     "language",
     "infrastructure"
@@ -61,5 +61,5 @@
     "api"
   ],
   "createdAt": "2026-10-10T21:22:01.471Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-06T07:06:43.108Z"
 }

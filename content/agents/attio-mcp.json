@@ -47,5 +47,6 @@
     "api"
   ],
   "createdAt": "2026-09-02T07:21:11.744Z",
-  "updatedAt": "2026-09-02T07:21:11.744Z"
+  "updatedAt": "2026-12-06T07:06:46.104Z",
+  "mcpEndpoint": "https://mcp.attio.com/mcp"
 }

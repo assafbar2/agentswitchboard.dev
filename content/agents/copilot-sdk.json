@@ -5,7 +5,7 @@
   "description": "Embeds the agent runtime behind Copilot CLI in your own apps, with TypeScript, Python, Go, .NET, Java, and Rust SDKs that handle planning, tool calls, and file edits.",
   "providerName": "GitHub",
   "providerUrl": "https://github.com",
-  "agentUrl": "https://github.com/github/copilot-sdk",
+  "agentUrl": "https://github.com/microsoft/copilot-sdk",
   "categories": [
     "orchestration",
     "code-devtools"
@@ -61,5 +61,5 @@
     "api"
   ],
   "createdAt": "2026-10-31T07:10:38.121Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-06T07:06:39.596Z"
 }
