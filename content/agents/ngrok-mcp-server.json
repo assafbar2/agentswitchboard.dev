@@ -1,0 +1,40 @@
+{
+  "id": "ngrok-mcp-server",
+  "name": "ngrok MCP Server",
+  "slug": "ngrok-mcp-server",
+  "description": "Inspects and manages ngrok endpoints, traffic, and the account over MCP.",
+  "providerName": "ngrok",
+  "providerUrl": "https://ngrok.com",
+  "agentUrl": "https://ngrok.com/docs/mcp-server",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "ngrok",
+    "tunnels",
+    "traffic",
+    "mcp-server",
+    "oauth",
+    "endpoints"
+  ],
+  "skills": [
+    {
+      "id": "manage-endpoints",
+      "name": "Manage endpoints",
+      "description": "Lists ngrok endpoints and traffic and applies account changes so an agent can operate tunnels over MCP."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.789Z",
+  "updatedAt": "2026-12-06T06:47:45.789Z"
+}

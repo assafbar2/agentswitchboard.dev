@@ -1,0 +1,42 @@
+{
+  "id": "swarms",
+  "name": "Swarms",
+  "slug": "swarms",
+  "description": "Runs multi-agent workflows and publishes agents from the Swarms framework.",
+  "providerName": "Swarms",
+  "providerUrl": "https://swarms.world",
+  "agentUrl": "https://github.com/kyegomez/swarms",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "multi-agent",
+    "python",
+    "marketplace",
+    "mcp-server",
+    "open-source",
+    "workflows"
+  ],
+  "skills": [
+    {
+      "id": "run-swarm",
+      "name": "Run a swarm",
+      "description": "Starts a multi-agent workflow from the Swarms framework and returns the combined result to the caller."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.794Z",
+  "updatedAt": "2026-12-06T06:47:45.794Z"
+}

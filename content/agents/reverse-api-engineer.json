@@ -1,0 +1,40 @@
+{
+  "id": "reverse-api-engineer",
+  "name": "Reverse API Engineer",
+  "slug": "reverse-api-engineer",
+  "description": "Turns a website's endpoints into a typed API client an agent can call.",
+  "providerName": "Reverse API Engineer",
+  "providerUrl": "https://reverseapi.dev",
+  "agentUrl": "https://github.com/kalil0321/reverse-api-engineer",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "api-client",
+    "typescript",
+    "reverse-engineering",
+    "cli",
+    "open-source",
+    "http"
+  ],
+  "skills": [
+    {
+      "id": "generate-api-client",
+      "name": "Generate an API client",
+      "description": "Captures a site's own HTTP endpoints and generates a typed client an agent can call instead of scraping the page."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.813Z",
+  "updatedAt": "2026-12-06T06:47:45.813Z"
+}

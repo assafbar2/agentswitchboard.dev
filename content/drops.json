@@ -1,4 +1,7 @@
 {
+  "2026-12-06": {
+    "intro": "Microsoft's Agent 365 SDK, SAP's Fiori MCP, OpenAI's mcpfs, Vercel's UI SDK and bash-tool, AWS Context, Vultr Serverless Inference, and LangChain Deep Agents lead 30 additions, eight of them Official, with Windows-MCP, DBHub, and Payload MCP."
+  },
   "2026-11-28": {
     "intro": "Anthropic's Claude Ship, Shopify's store-setup MCP and Coinbase's x402 Bazaar lead 52 additions, 11 of them Official, alongside Better Auth's OAuth provider for MCP servers."
   },

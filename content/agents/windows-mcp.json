@@ -1,0 +1,40 @@
+{
+  "id": "windows-mcp",
+  "name": "Windows-MCP",
+  "slug": "windows-mcp",
+  "description": "Lets agents read the screen and operate a Windows desktop over MCP.",
+  "providerName": "CursorTouch",
+  "providerUrl": "https://github.com/CursorTouch",
+  "agentUrl": "https://github.com/CursorTouch/Windows-MCP",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "windows",
+    "desktop",
+    "computer-use",
+    "mcp-server",
+    "open-source",
+    "screen"
+  ],
+  "skills": [
+    {
+      "id": "operate-windows",
+      "name": "Operate Windows",
+      "description": "Reads the Windows screen and performs clicks, typing, and window actions so an agent can use the desktop."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-06T06:47:45.762Z",
+  "updatedAt": "2026-12-06T06:47:45.762Z"
+}

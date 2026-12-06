@@ -1,0 +1,40 @@
+{
+  "id": "tanstack-ai",
+  "name": "TanStack AI",
+  "slug": "tanstack-ai",
+  "description": "Streams chat, tool calls, and agent loops from TypeScript with TanStack AI.",
+  "providerName": "TanStack",
+  "providerUrl": "https://tanstack.com",
+  "agentUrl": "https://tanstack.com/ai",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "typescript",
+    "streaming",
+    "tool-calling",
+    "chat",
+    "open-source",
+    "sdk"
+  ],
+  "skills": [
+    {
+      "id": "stream-chat",
+      "name": "Stream a chat",
+      "description": "Streams model responses and tool calls in a TypeScript app using the TanStack AI client."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.797Z",
+  "updatedAt": "2026-12-06T06:47:45.797Z"
+}

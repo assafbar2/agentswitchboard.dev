@@ -1,5 +1,33 @@
 [
   {
+    "slug": "desktop-and-database-mcp",
+    "title": "Drive a desktop and query a database",
+    "promise": "Give an agent a Windows desktop, a SQL connection, and a CMS, then mount any MCP server as files.",
+    "week": "2026-12-06",
+    "items": [
+      {
+        "slug": "windows-mcp",
+        "why": "Operates the Windows desktop so an agent can click, type, and read the screen."
+      },
+      {
+        "slug": "dbhub",
+        "why": "Queries SQL databases over MCP and returns the rows to the agent."
+      },
+      {
+        "slug": "payload-mcp",
+        "why": "Reads and writes a Payload CMS project through its official plugin."
+      },
+      {
+        "slug": "mcpfs",
+        "why": "Mounts another MCP server as files the agent can open with ordinary tools."
+      },
+      {
+        "slug": "codex-cli",
+        "why": "Runs the local coding agent that calls those servers and edits the project."
+      }
+    ]
+  },
+  {
     "slug": "build-and-ship-an-mcp-server",
     "title": "Build, host and test your own MCP server",
     "promise": "Write the server in TypeScript, host it over HTTP in your app, add inline UIs, test against mocks, and reach clients that only speak stdio.",

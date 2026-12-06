@@ -1,0 +1,41 @@
+{
+  "id": "logfire",
+  "name": "Pydantic Logfire",
+  "slug": "logfire",
+  "description": "Traces Python apps and agents and answers questions about those traces over MCP.",
+  "providerName": "Pydantic",
+  "providerUrl": "https://pydantic.dev",
+  "agentUrl": "https://pydantic.dev/logfire",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "observability",
+    "tracing",
+    "python",
+    "opentelemetry",
+    "mcp-server",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "query-traces",
+      "name": "Query traces",
+      "description": "Searches application and agent traces in Logfire and returns the matching spans over MCP."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.795Z",
+  "updatedAt": "2026-12-06T06:47:45.795Z"
+}

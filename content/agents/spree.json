@@ -1,0 +1,41 @@
+{
+  "id": "spree",
+  "name": "Spree",
+  "slug": "spree",
+  "description": "Runs an open-source store and lets agents manage it through Spree's MCP.",
+  "providerName": "Spree",
+  "providerUrl": "https://spreecommerce.org",
+  "agentUrl": "https://github.com/spree/spree",
+  "categories": [
+    "commerce-payments"
+  ],
+  "tags": [
+    "ecommerce",
+    "catalog",
+    "orders",
+    "mcp-server",
+    "open-source",
+    "admin-api"
+  ],
+  "skills": [
+    {
+      "id": "manage-store",
+      "name": "Manage a store",
+      "description": "Reads products and orders and updates catalog data in a Spree store through its admin API and MCP server."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.814Z",
+  "updatedAt": "2026-12-06T06:47:45.814Z"
+}

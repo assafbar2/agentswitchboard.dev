@@ -1,0 +1,40 @@
+{
+  "id": "mcp-nest",
+  "name": "MCP Nest",
+  "slug": "mcp-nest",
+  "description": "Builds MCP servers inside NestJS applications with a TypeScript library.",
+  "providerName": "Rekog",
+  "providerUrl": "https://github.com/rekog-labs",
+  "agentUrl": "https://github.com/rekog-labs/MCP-Nest",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "nestjs",
+    "typescript",
+    "mcp-server",
+    "open-source",
+    "library",
+    "http"
+  ],
+  "skills": [
+    {
+      "id": "host-nest-mcp",
+      "name": "Host an MCP server",
+      "description": "Creates MCP tools inside a NestJS app and serves them over HTTP so agents can call each tool."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-06T06:47:45.811Z",
+  "updatedAt": "2026-12-06T06:47:45.811Z"
+}

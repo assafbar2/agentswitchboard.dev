@@ -1,0 +1,40 @@
+{
+  "id": "rosie",
+  "name": "Rosie",
+  "slug": "rosie",
+  "description": "Installs coding-agent skills from a package registry with one CLI.",
+  "providerName": "Rosie",
+  "providerUrl": "https://rosieskills.dev",
+  "agentUrl": "https://github.com/rosieskills/rosie",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "skills",
+    "package-manager",
+    "cli",
+    "coding-agent",
+    "open-source",
+    "registry"
+  ],
+  "skills": [
+    {
+      "id": "install-skills",
+      "name": "Install agent skills",
+      "description": "Installs skill packages from the Rosie registry into a coding agent so the same skills work across projects."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-06T06:47:45.781Z",
+  "updatedAt": "2026-12-06T06:47:45.781Z"
+}

@@ -4,6 +4,16 @@ Every release of [Agent Switchboard](https://agentswitchboard.dev), newest first
 
 Versions follow MAJOR.MINOR.PATCH: a minor version adds features, a patch fixes or adjusts. Versions before 2.2.0 were assigned afterwards, reconstructed from the git history. "Directory" lines summarize catalog changes since the previous release; the full log of every listing added, updated or removed is on [/changelog](https://agentswitchboard.dev/changelog), and batch by batch on [/drops](https://agentswitchboard.dev/drops). From 2.2.0 on, each minor release opens with its highlights, what you can do now with a link to try it, which [/whats-new](https://agentswitchboard.dev/whats-new) also shows.
 
+## [2.22.0] - 2026-12-06 - Weekly drop: 30 tools, Cartesia MCP, and a desktop stack
+
+### Highlights
+- Browse 30 new listings, eight of them Official, including Microsoft Agent 365, SAP Fiori MCP, OpenAI mcpfs, AWS Context, and Vultr Serverless Inference. [Try it](https://agentswitchboard.dev/drops/2026-12-06)
+- Give an agent a Windows desktop, a SQL connection, and a CMS with this week's stack, then mount another MCP server as files. [Try it](https://agentswitchboard.dev/stacks/desktop-and-database-mcp)
+- Call Cartesia's speech tools over MCP as well as its API. [Try it](https://agentswitchboard.dev/agents/cartesia)
+
+### Directory
+- Added 30 listings and archived Proliferate, whose repository still returns 404. Cartesia's listing now includes MCP.
+
 ## [2.21.0] - 2026-11-28 - MCP Resources, A2A Agent Card, endpoint health probes, lighter pages, and CLI
 
 ### Highlights
