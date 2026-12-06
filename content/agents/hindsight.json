@@ -3,9 +3,9 @@
   "name": "Hindsight",
   "slug": "hindsight",
   "description": "Gives agents a self-hosted long-term memory server that retains facts, recalls them with parallel semantic, keyword, graph, and time search, and reflects over them, via SDKs, REST, and MCP.",
-  "providerName": "Vectorize",
-  "providerUrl": "https://hindsight.vectorize.io/",
-  "agentUrl": "https://github.com/vectorize-io/hindsight",
+  "providerName": "Hindsight",
+  "providerUrl": "https://hindsight.ai/oss/",
+  "agentUrl": "https://github.com/hindsightai/hindsight",
   "categories": [
     "memory-state"
   ],
@@ -60,7 +60,7 @@
     "cli"
   ],
   "createdAt": "2026-10-04T17:55:56.135Z",
-  "updatedAt": "2026-11-28T15:53:57.114Z",
+  "updatedAt": "2026-12-06T07:06:41.169Z",
   "install": {
     "type": "pip",
     "command": "pip install hindsight-api"

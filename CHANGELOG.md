@@ -4,6 +4,19 @@ Every release of [Agent Switchboard](https://agentswitchboard.dev), newest first
 
 Versions follow MAJOR.MINOR.PATCH: a minor version adds features, a patch fixes or adjusts. Versions before 2.2.0 were assigned afterwards, reconstructed from the git history. "Directory" lines summarize catalog changes since the previous release; the full log of every listing added, updated or removed is on [/changelog](https://agentswitchboard.dev/changelog), and batch by batch on [/drops](https://agentswitchboard.dev/drops). From 2.2.0 on, each minor release opens with its highlights, what you can do now with a link to try it, which [/whats-new](https://agentswitchboard.dev/whats-new) also shows.
 
+## [2.22.1] - 2026-12-06 - Listing URLs, MCP addresses, and the verified sweep
+
+### Highlights
+- Connect an agent to Apify, Attio, Chainstack, and Agent Switchboard with the MCP addresses now on those listings. [Try it](https://agentswitchboard.dev/agents/apify-mcp)
+- Open Copilot SDK, Hindsight, and OpenFuse at their current pages. The OpenMuse listing is now named OpenFuse. [Try it](https://agentswitchboard.dev/agents/openmuse)
+- Agent TARS and UI-TARS Desktop leave the directory. Their shared repository is archived. [Try it](https://agentswitchboard.dev/agents/agent-tars)
+
+### Directory
+- Archived Agent TARS and UI-TARS Desktop.
+- Pointed Copilot SDK, Firefox DevTools MCP, Hindsight, OpenExecutive, Grok Build, and the xAI API at their current URLs. Hindsight's provider is now Hindsight. OpenMuse keeps its slug and is named OpenFuse.
+- Filled confirmed MCP endpoints or commands on AgentRQ, Agent Switchboard, Agent Utilities, AgentCouch, Apify, Arvow, Attio, Ball Ranks, Celigo, Chainstack, and Claude Flow.
+- Marked Rye verified and removed the verified mark from 13 listings whose pages or repositories no longer meet the bar.
+
 ## [2.22.0] - 2026-12-06 - Weekly drop: 30 tools, Cartesia MCP, and a desktop stack
 
 ### Highlights

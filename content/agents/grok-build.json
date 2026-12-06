@@ -5,7 +5,7 @@
   "description": "Runs xAI's terminal coding agent with plan-first execution, up to 8 parallel sub-agents in Git worktrees, and native MCP support. grok-build-0.1 scores 70.8% on SWE-Bench Verified.",
   "providerName": "xAI",
   "providerUrl": "https://x.ai",
-  "agentUrl": "https://docs.x.ai/build/overview",
+  "agentUrl": "https://docs.grok.com/build/overview",
   "categories": [
     "code-devtools"
   ],
@@ -56,5 +56,5 @@
     "api"
   ],
   "createdAt": "2026-07-17T20:40:49.549Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-06T07:06:42.742Z"
 }

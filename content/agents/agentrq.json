@@ -48,5 +48,6 @@
     "cli"
   ],
   "createdAt": "2026-06-15T03:07:04.380Z",
-  "updatedAt": "2026-06-15T03:07:04.380Z"
+  "updatedAt": "2026-12-06T07:06:43.480Z",
+  "mcpEndpoint": "https://mcp.agentrq.com/mcp"
 }

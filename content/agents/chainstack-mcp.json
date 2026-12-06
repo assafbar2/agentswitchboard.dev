@@ -57,5 +57,6 @@
     "mcp"
   ],
   "createdAt": "2026-10-10T21:22:01.536Z",
-  "updatedAt": "2026-10-10T21:22:01.536Z"
+  "updatedAt": "2026-12-06T07:06:47.204Z",
+  "mcpEndpoint": "https://mcp.chainstack.com/mcp"
 }

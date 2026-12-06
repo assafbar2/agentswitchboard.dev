@@ -46,7 +46,7 @@
   "quickstartUrl": "https://zcode.z.ai/en/docs/install",
   "status": "archived",
   "featured": false,
-  "verified": true,
+  "verified": false,
   "official": true,
   "tier": "free",
   "discoveredBy": "manual",

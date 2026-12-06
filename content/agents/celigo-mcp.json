@@ -48,5 +48,6 @@
     "mcp"
   ],
   "createdAt": "2026-10-10T21:22:01.528Z",
-  "updatedAt": "2026-10-10T21:22:01.528Z"
+  "updatedAt": "2026-12-06T07:06:46.839Z",
+  "mcpEndpoint": "https://api.integrator.io/celigo-mcp"
 }

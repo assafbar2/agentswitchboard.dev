@@ -43,7 +43,7 @@
   "apiBaseUrl": "https://api.mistral.ai",
   "status": "published",
   "featured": false,
-  "verified": true,
+  "verified": false,
   "official": true,
   "tier": "free",
   "discoveredBy": "manual",

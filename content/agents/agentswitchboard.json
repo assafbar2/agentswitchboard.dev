@@ -6,12 +6,34 @@
   "providerName": "Agent Switchboard",
   "providerUrl": "https://agentswitchboard.dev",
   "agentUrl": "https://agentswitchboard.dev/for-agents",
-  "categories": ["research", "infrastructure"],
-  "tags": ["agent-directory", "tool-discovery", "curated-catalog", "machine-readable", "open-source", "agent-search"],
+  "categories": [
+    "research",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-directory",
+    "tool-discovery",
+    "curated-catalog",
+    "machine-readable",
+    "open-source",
+    "agent-search"
+  ],
   "skills": [
-    { "id": "search-agents", "name": "Search Agents", "description": "Searches the full catalog by free text, category, and access method, returning relevance-ranked agents." },
-    { "id": "get-agent", "name": "Get Agent Details", "description": "Returns full detail for one agent: skills, auth model, streaming and push support, tags, and provider links." },
-    { "id": "list-categories", "name": "List Categories", "description": "Lists all directory categories with live agent counts for building discovery and browsing flows." }
+    {
+      "id": "search-agents",
+      "name": "Search Agents",
+      "description": "Searches the full catalog by free text, category, and access method, returning relevance-ranked agents."
+    },
+    {
+      "id": "get-agent",
+      "name": "Get Agent Details",
+      "description": "Returns full detail for one agent: skills, auth model, streaming and push support, tags, and provider links."
+    },
+    {
+      "id": "list-categories",
+      "name": "List Categories",
+      "description": "Lists all directory categories with live agent counts for building discovery and browsing flows."
+    }
   ],
   "authType": "none",
   "supportsStreaming": false,
@@ -22,7 +44,12 @@
   "sponsored": true,
   "tier": "free",
   "discoveredBy": "manual",
-  "accessMethods": ["mcp", "api"],
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
   "createdAt": "2026-07-23T00:00:00.000Z",
-  "updatedAt": "2026-11-02T22:00:00.000Z"
+  "updatedAt": "2026-12-06T07:06:44.229Z",
+  "mcpEndpoint": "https://agentswitchboard.dev/api/mcp",
+  "mcpCommand": "npx -y mcp-remote https://agentswitchboard.dev/api/mcp"
 }

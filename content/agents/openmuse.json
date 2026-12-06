@@ -1,11 +1,11 @@
 {
   "id": "openmuse",
-  "name": "OpenMuse",
+  "name": "OpenFuse",
   "slug": "openmuse",
   "description": "Runs a self-hosted personal assistant with its own browser, Linux terminal and files, for developers who want an open, inspectable agent app to build on.",
   "providerName": "CopilotKit",
   "providerUrl": "https://copilotkit.ai",
-  "agentUrl": "https://github.com/CopilotKit/openmuse",
+  "agentUrl": "https://github.com/CopilotKit/openfuse",
   "categories": [
     "autonomous-agents",
     "productivity"
@@ -58,5 +58,5 @@
     "api"
   ],
   "createdAt": "2026-10-17T09:03:45.937Z",
-  "updatedAt": "2026-10-17T09:03:45.937Z"
+  "updatedAt": "2026-12-06T07:06:42.359Z"
 }
