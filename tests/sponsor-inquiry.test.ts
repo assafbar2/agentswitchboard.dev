@@ -250,6 +250,29 @@ describe('POST /api/sponsor-inquiry', () => {
     expect(await limited.json()).toMatchObject({ error: 'rate_limited' });
   });
 
+  it('rejects cross-origin requests with 403 and placeholder probe domains (example.com) with 400', async () => {
+    const fetchMock = vi.fn(async () => new Response('{}', { status: 200 }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const cross = await sponsorRoute.POST(
+      new Request('https://agentswitchboard.dev/api/sponsor-inquiry', {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          origin: 'https://evil.example',
+          'sec-fetch-site': 'cross-site',
+        },
+        body: JSON.stringify({ listing: 'Acme', email: WORK_EMAIL, tier: '1-week' }),
+      })
+    );
+    expect(cross.status).toBe(403);
+
+    const probe = await post({ listing: 'probe', email: 'probe@example.com', tier: '1-week' }, '198.51.100.31');
+    expect(probe.status).toBe(400);
+    expect(await probe.json()).toMatchObject({ error: 'invalid_request' });
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
   it('sanitizes CRLF characters out of the email subject line', async () => {
     const fetchMock = vi.fn<typeof fetch>(async () => new Response('{}', { status: 200 }));
     const outcome = await submitSponsorInquiry(

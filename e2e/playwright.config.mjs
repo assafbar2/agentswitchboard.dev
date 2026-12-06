@@ -38,7 +38,10 @@ export default defineConfig({
     // Tagged so these requests can be filtered out of the request logs.
     userAgent:
       'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36 asb-e2e (live smoke tests)',
-    extraHTTPHeaders: { 'x-asb-e2e': '1' },
+    extraHTTPHeaders: {
+      'x-asb-e2e': '1',
+      ...(process.env.ASB_E2E_TOKEN ? { 'x-asb-e2e-token': process.env.ASB_E2E_TOKEN } : {}),
+    },
     trace: 'off',
     screenshot: 'only-on-failure',
   },

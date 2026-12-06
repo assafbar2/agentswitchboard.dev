@@ -89,7 +89,7 @@ const focusRing =
   'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[var(--dir-yellow)]';
 
 const barClass =
-  'inline-flex min-h-[44px] shrink-0 items-center gap-2.5 bg-[var(--dir-yellow)] px-4 text-base font-extrabold tracking-[0.02em] text-[var(--dir-on-yellow)] whitespace-nowrap no-underline hover:underline sm:px-5 sm:text-lg ' +
+  'inline-flex min-h-[40px] shrink-0 items-center gap-1.5 border border-[var(--dir-yellow)] bg-[var(--dir-yellow)] px-3 py-1 text-[14px] font-extrabold tracking-[0.02em] text-[var(--dir-on-yellow)] whitespace-nowrap no-underline hover:underline sm:px-3.5 sm:text-[15px] ' +
   focusRing;
 
 // The rail sits on paper, so the tab's focus ring goes inside its black fill.

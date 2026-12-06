@@ -10,6 +10,8 @@ import { organicOrder } from './organic';
 import { alternativeWhy, getAlternatives, MAX_ALTERNATIVES, MIN_ALTERNATIVES } from './related';
 import { operatorHref } from './request-parts';
 import { MY_STACK_MAX, stackHref } from './stack-link';
+import { promotion, today } from './promoted';
+import { RECOMMEND_EXAMPLE } from './request-parts';
 import { getTasks } from './tasks';
 import type { Agent } from './types';
 
@@ -392,6 +394,16 @@ describe('recommendDecision', () => {
     );
     expect(sunoFallback.recommendations[0].pick.slug).toBe('suno-mcp');
     expect(sunoFallback.recommendations[0].pickedBecause).not.toMatch(/^Sponsored:/);
+  });
+
+  it('answers the homepage worked example ("read my Gmail and query Postgres") with Gmail MCP and a real Postgres tool, never OpenCodeReview', async () => {
+    const catalog = await organic();
+    const day = today();
+    const res = body(recommendDecision(RECOMMEND_EXAMPLE, getTasks(), catalog, (a) => promotion(a, day)));
+    expect(res.recommendations).toHaveLength(2);
+    expect(res.recommendations[0].pick.slug).toBe('gmail-mcp');
+    expect(res.recommendations[1].pick.slug).toBe('postgres-mcp-pro');
+    expect(res.recommendations[1].pick.slug).not.toBe('open-code-review');
   });
 });
 

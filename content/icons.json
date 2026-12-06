@@ -95,10 +95,6 @@
     "v": "1d11d93e",
     "source": "https://cloud.google.com/apple-touch-icon.png"
   },
-  "agent-tars": {
-    "v": "cf57d518",
-    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/shjpmmv_ljuhklafi/ljhwZthlaukjlkulzlp/images/Pn04bTfD5oKbB3x1NFLcQ3Bxn1b-20261029135132-20261029150506.png"
-  },
   "agent-utilities": {
     "v": "9c3314c8",
     "source": "https://agent-utilities.agent-utilities.workers.dev/assets/favicon.svg"
@@ -3453,6 +3449,10 @@
     "v": "ba057574",
     "source": "https://support.pendo.io/hc/theming_assets/01JYHRK7GH5Y7MTXHANSPHETHW"
   },
+  "penfield": {
+    "v": "bf7598fc",
+    "source": "https://docs.penfield.app/assets/logo.svg"
+  },
   "pentagi": {
     "v": "b821acbb",
     "source": "https://pentagi.com/favicon/web-app-manifest-512x512.png"
@@ -4630,10 +4630,6 @@
   "ui-sdk": {
     "v": "ae7c0ace",
     "source": "https://py8fhxnkzwtsqdo9.public.blob.vercel-storage.com/front/favicon/vercel/android-chrome-512x512.png"
-  },
-  "ui-tars-desktop": {
-    "v": "4968d9ba",
-    "source": "https://github.com/bytedance.png?size=256"
   },
   "understand-anything": {
     "v": "92fdc360",

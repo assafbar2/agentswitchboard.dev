@@ -14,6 +14,7 @@
 import { getOrganicAgents } from '@/lib/catalog';
 import { recommendDecision } from '@/lib/decide';
 import { logUnmatchedRecommend } from '@/lib/leads';
+import { crossOriginForbidden, isCrossOriginRequest } from '@/lib/origin-guard';
 import { promotion, today } from '@/lib/promoted';
 import { restRateLimit } from '@/lib/rest-rate-limit';
 import { getTasks } from '@/lib/tasks';
@@ -27,6 +28,7 @@ const HEADERS = {
 };
 
 export async function GET(req: Request): Promise<Response> {
+  if (isCrossOriginRequest(req)) return crossOriginForbidden();
   const limited = restRateLimit('/home/answer', req);
   if (limited) return limited;
   const need = new URL(req.url).searchParams.get('need') ?? '';

@@ -1,13 +1,15 @@
 'use server';
 
 /**
- * Submission form handler: validates the form, then files it through
- * lib/submission.ts as a public GitHub issue (label: "submission"). The form
- * requires an email so the maintainer can follow up; it is sent privately and
- * never goes on the issue.
+ * Submission form handler: validates the form, guards against spam/bot floods
+ * and duplicate submissions, then files through lib/submission.ts as a public
+ * GitHub issue (label: "submission"). The form requires an email so the
+ * maintainer can follow up; it is sent privately and never goes on the issue.
  */
 
+import { headers } from 'next/headers';
 import { fileSubmission } from '@/lib/submission';
+import { guardWebSubmission } from '@/lib/submit-guard';
 
 export interface SubmitState {
   status: 'idle' | 'ok' | 'error';
@@ -23,14 +25,15 @@ export async function submitAgent(
   _prev: SubmitState,
   formData: FormData
 ): Promise<SubmitState> {
-  // Honeypot: real users never fill this hidden field
-  if (formData.get('website')) {
-    return { status: 'ok', message: OK_MESSAGE };
-  }
-
+  const website = String(formData.get('website') ?? '');
+  const loadedAt = String(formData.get('loadedAt') ?? '');
   const ask = String(formData.get('ask') ?? '').trim();
   const useIt = String(formData.get('useit') ?? '').trim();
   const email = String(formData.get('email') ?? '').trim();
+
+  if (website.trim()) {
+    return { status: 'ok', message: OK_MESSAGE };
+  }
 
   if (ask.length < 20) {
     return { status: 'error', message: 'Tell us a bit more — include the agent name and a link (min 20 characters).' };
@@ -43,6 +46,21 @@ export async function submitAgent(
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return { status: 'error', message: 'Please provide a valid email so we can follow up.' };
+  }
+
+  let incomingHeaders: Headers;
+  try {
+    incomingHeaders = await headers();
+  } catch {
+    incomingHeaders = new Headers();
+  }
+
+  const guard = await guardWebSubmission({ ask, useIt, website, loadedAt }, incomingHeaders);
+  if (!guard.ok) {
+    if (guard.kind === 'silent_drop') {
+      return { status: 'ok', message: OK_MESSAGE };
+    }
+    return { status: 'error', message: guard.message };
   }
 
   const body = useIt ? `${ask}\n\nHow to start using it (from its docs):\n${useIt}` : ask;

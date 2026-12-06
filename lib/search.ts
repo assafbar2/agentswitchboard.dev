@@ -666,18 +666,27 @@ function contentWords(text: string): string[] {
  * descriptions, where "search" and "api" far apart mean nothing; filler
  * between them is skipped, so "text-to-speech" matches "text to speech".
  */
+const KEYWORD_FALSE_POSITIVES: ReadonlyMap<string, readonly RegExp[]> = new Map([
+  ['sql', [/\bsql\s+injection\b/gi]],
+]);
+
 export function keywordMatcher(keyword: string): {
   anywhere: (text: string, inName?: boolean) => boolean;
   phrase: (text: string) => boolean;
 } {
   const words = contentWords(keyword).map((w) => (SYNONYMS.get(w) ?? [w]).map(makeVariant));
-  const anywhere = (text: string, inName?: boolean) =>
-    words.length > 0 && words.every((variants) => variants.some((v) => v.test(text, inName)));
+  const exclusions = KEYWORD_FALSE_POSITIVES.get(keyword.trim().toLowerCase());
+  const sanitize = (text: string) =>
+    exclusions ? exclusions.reduce((acc, pattern) => acc.replace(pattern, ' '), text) : text;
+  const anywhere = (text: string, inName?: boolean) => {
+    const cleaned = sanitize(text);
+    return words.length > 0 && words.every((variants) => variants.some((v) => v.test(cleaned, inName)));
+  };
   if (words.length <= 1) return { anywhere, phrase: (text) => anywhere(text) };
   return {
     anywhere,
     phrase: (text) => {
-      const tokens = contentWords(text);
+      const tokens = contentWords(sanitize(text));
       for (let i = 0; i + words.length <= tokens.length; i++) {
         if (words.every((variants, j) => variants.some((v) => v.test(tokens[i + j])))) return true;
       }

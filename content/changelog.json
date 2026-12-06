@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "penfield",
+    "name": "Penfield",
+    "date": "2026-12-06"
+  },
+  {
     "action": "removed",
     "slug": "ui-tars-desktop",
     "name": "UI-TARS Desktop",

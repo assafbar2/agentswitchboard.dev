@@ -38,6 +38,25 @@ const limiters = {
   instance: fixedWindowLimiter({ limit: SPONSOR_INQUIRY_LIMITS.perInstancePerDay, windowMs: DAY }),
 };
 
+const PLACEHOLDER_EMAIL_DOMAINS = new Set([
+  'example.com',
+  'example.org',
+  'example.net',
+  'test.com',
+  'localhost',
+]);
+
+export function isPlaceholderEmail(email: string): boolean {
+  const at = email.lastIndexOf('@');
+  if (at < 0) return false;
+  const domain = email.slice(at + 1).trim().toLowerCase();
+  return (
+    PLACEHOLDER_EMAIL_DOMAINS.has(domain) ||
+    domain.endsWith('.invalid') ||
+    domain.endsWith('.localhost')
+  );
+}
+
 export const sponsorInquirySchema = z
   .object({
     listing: z
@@ -49,7 +68,8 @@ export const sponsorInquirySchema = z
       .string()
       .trim()
       .max(254, 'Email address is too long')
-      .regex(/^[^\s@]+@[^\s@]+\.[^\s@]+$/, 'Enter a valid work email address'),
+      .regex(/^[^\s@]+@[^\s@]+\.[^\s@]+$/, 'Enter a valid work email address')
+      .refine((value) => !isPlaceholderEmail(value), 'Enter a real work email address'),
     tier: z.enum(SPONSOR_PACKAGE_IDS),
     target: z.string().trim().max(120, 'Keep target task or category under 120 characters').optional(),
     note: z.string().trim().max(1000, 'Keep your note under 1000 characters').optional(),

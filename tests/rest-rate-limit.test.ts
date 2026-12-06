@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { GET as categories } from '@/app/api/categories/route';
 import { GET as recommend } from '@/app/api/recommend/route';
 import { GET as homeAnswer } from '@/app/home/answer/route';
-import { REST_REQUESTS_PER_MINUTE, TEST_REQUESTS_PER_MINUTE, restRateLimit } from '@/lib/rest-rate-limit';
+import { REST_REQUESTS_PER_MINUTE, TEST_REQUESTS_PER_MINUTE, isAuthorizedTestRateLimit, restRateLimit } from '@/lib/rest-rate-limit';
 
 vi.spyOn(console, 'log').mockImplementation(() => {});
 
@@ -63,5 +63,45 @@ describe('restRateLimit', () => {
     expect(homeLimited.status).toBe(429);
     expect(Number(homeLimited.headers.get('retry-after'))).toBeGreaterThan(0);
     expect(await homeLimited.json()).toMatchObject({ error: 'rate_limited' });
+  });
+
+  it('blocks spoofed x-asb-e2e and asb-audit headers on public/Vercel hosts unless ASB_E2E_TOKEN matches', () => {
+    const publicReq = new Request('https://agentswitchboard.dev/api/agents', {
+      headers: { 'x-asb-e2e': '1', 'user-agent': 'asb-audit' },
+    });
+    expect(isAuthorizedTestRateLimit(publicReq)).toBe(false);
+
+    vi.stubEnv('VERCEL', '1');
+    try {
+      expect(isAuthorizedTestRateLimit(request('203.0.113.60', { 'x-asb-e2e': '1' }))).toBe(false);
+
+      vi.stubEnv('ASB_E2E_TOKEN', 'super-secret-e2e-token');
+      expect(isAuthorizedTestRateLimit(publicReq)).toBe(false);
+      expect(
+        isAuthorizedTestRateLimit(
+          new Request('https://agentswitchboard.dev/api/agents', {
+            headers: { 'x-asb-e2e-token': 'wrong-token' },
+          })
+        )
+      ).toBe(false);
+      expect(
+        isAuthorizedTestRateLimit(
+          new Request('https://agentswitchboard.dev/api/agents', {
+            headers: { 'x-asb-e2e-token': 'super-secret-e2e-token' },
+          })
+        )
+      ).toBe(true);
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
+
+  it('rejects cross-origin browser requests to /home/answer with 403', async () => {
+    const crossOrigin = await homeAnswer(
+      new Request('https://agentswitchboard.dev/home/answer?need=query+Postgres', {
+        headers: { origin: 'https://evil.example', 'sec-fetch-site': 'cross-site' },
+      })
+    );
+    expect(crossOrigin.status).toBe(403);
   });
 });

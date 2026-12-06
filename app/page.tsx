@@ -11,6 +11,7 @@ import {
 import { getReleases } from '@/lib/changelog';
 import { dropAdditions, dropHighlights, getDropSchedule } from '@/lib/drops';
 import { isNew, NEW_DAYS, newSince } from '@/lib/freshness';
+import { loadHealthMap } from '@/lib/health';
 import { sponsoredAgents } from '@/lib/homepage';
 import { inlineMarkdownToText } from '@/lib/inline-markdown';
 import { buildHomepageDatasetSchema } from '@/lib/jsonld';
@@ -29,7 +30,7 @@ import { TASK_CHIPS, TaskChips } from '@/components/TaskChips';
 import { RecommendBox } from '@/components/RecommendBox';
 import { AgentBar } from '@/components/AgentBar';
 import { EndpointLink } from '@/components/EndpointLink';
-import { CopyBlock } from '@/components/CopyBlock';
+import { CopyButton } from '@/components/CopyButton';
 import { AGENT_PROMPT } from '@/lib/agent-prompt';
 import { Highlights } from '@/components/Highlights';
 import { FeaturedAgentCard } from '@/components/FeaturedAgentCard';
@@ -58,7 +59,7 @@ export async function generateMetadata(_props: unknown, parent: ResolvingMetadat
 }
 
 export default async function HomePage() {
-  const [homepageAgents, categories, agentCount, providerCount, settings, officialGroups, catalog] =
+  const [homepageAgents, categories, agentCount, providerCount, settings, officialGroups, catalog, healthMap] =
     await Promise.all([
       getHomepageAgents(),
       getAllCategories(),
@@ -67,6 +68,7 @@ export default async function HomePage() {
       getSiteSettings(),
       getOfficialGroups(),
       getEveryAgent(),
+      loadHealthMap(),
     ]);
   const latestDrop = getDropSchedule().drops[0];
   const latestAdded = latestDrop ? dropAdditions(latestDrop, catalog).listed : [];
@@ -85,9 +87,22 @@ export default async function HomePage() {
     label: task.label,
     count: taskMatches(catalog, task).length,
   }));
+  const officialCount = catalog.filter((a) => a.official).length;
+  const mcpCount = catalog.filter((a) => (a.accessMethods ?? []).includes('mcp')).length;
+  const liveOkCount = catalog.filter((a) => healthMap[a.slug]?.healthStatus === 'ok').length;
+  const organicCatalog = organicOrder(catalog);
+  const iconsByTask = Object.fromEntries(
+    tasks.slice(0, TASK_CHIPS).map((task) => [
+      task.slug,
+      taskMatches(organicCatalog, task)
+        .filter((agent): agent is typeof agent & { iconUrl: string } => Boolean(agent.iconUrl))
+        .slice(0, 3)
+        .map((agent) => ({ slug: agent.slug, name: agent.name, iconUrl: agent.iconUrl })),
+    ])
+  );
   // A real answer, as the box's /home/answer gives it: promoted tools first, labeled.
   const day = today();
-  const exampleDecision = recommendDecision(RECOMMEND_EXAMPLE, tasks, organicOrder(catalog), (a) => promotion(a, day));
+  const exampleDecision = recommendDecision(RECOMMEND_EXAMPLE, tasks, organicCatalog, (a) => promotion(a, day));
   const example = exampleDecision.ok ? exampleDecision.body : null;
 
   const homeSchema = [
@@ -148,39 +163,97 @@ export default async function HomePage() {
 
         {/* ── Hero: the job in your own words, answered in place ─────── */}
         <section className="border-b border-[var(--dir-ink)]!">
-          <div className="container-wide flex flex-col gap-6 pt-8 pb-8 sm:pt-10">
-            <div className="min-w-0">
-              <p className="dir-label mb-2.5 text-[15px] font-bold uppercase tracking-[0.12em]">
+          <div className="container-wide grid gap-5 pt-6 pb-8 sm:pt-8 lg:grid-cols-[minmax(0,1fr)_minmax(21rem,27rem)] lg:gap-x-8 lg:gap-y-5">
+            <div className="order-1 min-w-0">
+              <p className="dir-label mb-2 text-[15px] font-bold uppercase tracking-[0.12em]">
                 {settings?.tagline || 'The directory for the agentic web'}
               </p>
 
-              <h1 className="mb-3.5 text-[36px] font-extrabold leading-[0.95] tracking-[-0.025em] sm:text-[52px] xl:text-[64px]">
+              <h1 className="mb-3 text-[36px] font-extrabold leading-[0.95] tracking-[-0.025em] sm:text-[52px] xl:text-[62px]">
                 Every AI Agent Worth Knowing, in One Place
               </h1>
 
-              <p className="max-w-[46rem] text-[18px] leading-[1.45] text-[var(--dir-muted)] sm:text-[19px]">
+              <p className="max-w-[44rem] text-[18px] leading-[1.45] text-[var(--dir-muted)] sm:text-[19px]">
                 {settings?.heroSubtitle ||
                   'Browse, compare, and integrate verified AI agents with real API, MCP, and CLI access. The curated switchboard for the agentic web.'}
               </p>
 
-              <dl className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-[15px]">
-                {[
-                  { value: agentCount, label: 'Agents' },
-                  { value: providerCount, label: 'Providers' },
-                  { value: categories.length, label: 'Categories' },
-                ].map(({ value, label }) => (
-                  <div key={label} className="flex items-baseline gap-1.5">
-                    <dt className="dir-label order-last font-semibold uppercase tracking-[0.1em] text-[var(--dir-muted)]">
-                      {label}
-                    </dt>
-                    <dd className="text-[18px] font-extrabold">{value}</dd>
-                  </div>
-                ))}
-              </dl>
+              <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+                <dl className="flex flex-wrap gap-x-5 gap-y-1 text-[15px]">
+                  {[
+                    { value: agentCount, label: 'Agents' },
+                    { value: providerCount, label: 'Providers' },
+                    { value: categories.length, label: 'Categories' },
+                    { value: officialCount, label: 'Official' },
+                    { value: mcpCount, label: 'MCP' },
+                  ].map(({ value, label }) => (
+                    <div key={label} className="flex items-baseline gap-1.5">
+                      <dt className="dir-label order-last font-semibold uppercase tracking-[0.1em] text-[var(--dir-muted)]">
+                        {label}
+                      </dt>
+                      <dd className="text-[18px] font-extrabold tabular-nums">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                {liveOkCount > 0 && (
+                  <Link
+                    href="/switchboard"
+                    className="mono inline-flex items-center border-2 border-[var(--dir-ink)]! bg-[var(--bg-secondary)] px-2 py-0.5 text-[12px] font-bold uppercase tracking-[0.06em] text-[var(--dir-ink)] no-underline hover:bg-[var(--dir-yellow)] hover:text-[var(--dir-on-yellow)]"
+                  >
+                    Probed weekly · {formatNumber(liveOkCount)} live →
+                  </Link>
+                )}
+              </div>
             </div>
 
+            <section
+              aria-labelledby="give-this-to-your-agent"
+              className="order-3 flex min-w-0 flex-col gap-2.5 border-[3px] border-[var(--dir-ink)]! bg-[var(--dir-bar-bg)] p-4 text-[var(--dir-bar-fg)] lg:order-2 lg:self-end"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <h2
+                  id="give-this-to-your-agent"
+                  className="inline-block bg-[var(--dir-yellow)] px-2 py-0.5 text-[13px] font-extrabold uppercase tracking-[0.1em] text-[var(--dir-on-yellow)]"
+                >
+                  Give this to your agent
+                </h2>
+                <CopyButton
+                  text={AGENT_PROMPT}
+                  what="the line for your agent"
+                  event="agent_prompt_copy"
+                  data={{ from: 'home' }}
+                  variant="hero"
+                />
+              </div>
+              <div className="mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#cccccc]">
+                Claude Code · Cursor · Codex · ChatGPT · Grok
+              </div>
+              <div className="border border-[#444444]! bg-[#1b1b1b] px-3 py-2.5">
+                <p className="mono text-[14px] font-semibold leading-snug text-[var(--dir-bar-fg)] wrap-break-word">
+                  {AGENT_PROMPT}
+                </p>
+              </div>
+              <div className="mono flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] text-[#cccccc]">
+                <span>No key or sign-up</span>
+                <span className="flex items-center gap-2.5">
+                  <Link
+                    href="/for-agents#mcp"
+                    className="text-[var(--dir-yellow)] underline underline-offset-2 hover:no-underline"
+                  >
+                    /api/mcp
+                  </Link>
+                  <Link
+                    href="/connect"
+                    className="text-[var(--dir-bar-fg)] underline underline-offset-2 hover:text-[var(--dir-yellow)]"
+                  >
+                    CLI &amp; setup →
+                  </Link>
+                </span>
+              </div>
+            </section>
+
             {/* Old release notes link /#i-need-an-agent-to; it opens the box that took over. */}
-            <div id="i-need-an-agent-to" className="scroll-mt-20">
+            <div id="i-need-an-agent-to" className="order-2 scroll-mt-20 lg:order-3 lg:col-span-2">
               <RecommendBox
                 example={example}
                 exampleNeed={RECOMMEND_EXAMPLE}
@@ -209,7 +282,7 @@ export default async function HomePage() {
             <h2 id="common-jobs" className="dir-label mb-2 text-[15px] font-bold uppercase tracking-[0.12em]">
               Or start from a common job
             </h2>
-            <TaskChips tasks={tasks} from="home" oneRowOnPhones />
+            <TaskChips tasks={tasks} from="home" oneRowOnPhones iconsByTask={iconsByTask} />
           </div>
         </section>
 
@@ -252,26 +325,6 @@ export default async function HomePage() {
               />
             )}
             {weekStack && <StackCallout stack={weekStack} entries={weekEntries} className="mb-2" />}
-            <section
-              aria-labelledby="give-this-to-your-agent"
-              className="mb-2 border border-[var(--dir-ink)]! px-4 py-3"
-            >
-              <h2 id="give-this-to-your-agent" className="text-[16px] font-extrabold">
-                Give this to your agent
-              </h2>
-              <p className="text-[15px] text-[var(--dir-muted)]">
-                Paste it into Claude, ChatGPT, Cursor or any agent. It reads how to search the directory, with no key
-                or sign-up.
-              </p>
-              <CopyBlock
-                label="One line to paste"
-                text={AGENT_PROMPT}
-                what="the line for your agent"
-                event="agent_prompt_copy"
-                data={{ from: 'home' }}
-                prose
-              />
-            </section>
             <Link
               href="/for-agents#mcp"
               className="group flex flex-col gap-1 border border-[var(--dir-ink)]! px-4 py-3 text-[var(--dir-ink)] no-underline sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-4"

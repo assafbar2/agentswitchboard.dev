@@ -1,6 +1,6 @@
 'use client';
 
-import { useActionState } from 'react';
+import { useActionState, useEffect, useRef } from 'react';
 import { Send } from 'lucide-react';
 import { submitAgent, type SubmitState } from '@/app/submit/actions';
 
@@ -8,6 +8,12 @@ const initialState: SubmitState = { status: 'idle', message: '' };
 
 export function SubmitForm() {
   const [state, formAction, pending] = useActionState(submitAgent, initialState);
+  const loadedAtRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (loadedAtRef.current) {
+      loadedAtRef.current.value = String(Date.now());
+    }
+  }, []);
 
   if (state.status === 'ok') {
     return (
@@ -87,6 +93,7 @@ export function SubmitForm() {
 
       {/* Honeypot — hidden from humans */}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <input ref={loadedAtRef} type="hidden" name="loadedAt" defaultValue="" />
 
       <p id="submit-visibility" className="text-[15px] leading-relaxed text-[var(--dir-muted)]">
         Your description becomes a <strong>public GitHub issue</strong>, and that&apos;s where

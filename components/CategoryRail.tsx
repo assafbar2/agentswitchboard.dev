@@ -16,7 +16,7 @@ const RAIL_SHORT: Record<string, string> = {
  * name is still the full category name.
  */
 function railLabel(name: string): string {
-  const word = name.split(/\s*&\s*|\s+/)[0] || name;
+  const word = (name.split(/\s*&\s*|\s+/)[0] || name).replace(/[,;:]+$/, '');
   return RAIL_SHORT[word.toLowerCase()] ?? (word.length > 12 ? `${word.slice(0, 5)}.` : word);
 }
 

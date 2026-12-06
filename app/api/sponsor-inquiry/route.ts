@@ -13,6 +13,7 @@
  */
 
 import { logConsumer } from '@/lib/log';
+import { crossOriginForbidden, isCrossOriginRequest } from '@/lib/origin-guard';
 import { restRateLimit } from '@/lib/rest-rate-limit';
 import { sponsorInquirySchema, submitSponsorInquiry } from '@/lib/sponsor-inquiry';
 
@@ -33,6 +34,7 @@ function invalid(message: string): Response {
 }
 
 export async function POST(req: Request): Promise<Response> {
+  if (isCrossOriginRequest(req)) return crossOriginForbidden();
   const limited = restRateLimit('/api/sponsor-inquiry', req);
   if (limited) return limited;
   logConsumer('/api/sponsor-inquiry', req);

@@ -26,6 +26,7 @@ export function CopyButton({
   what,
   event,
   data,
+  variant = 'default',
 }: {
   text: string;
   /** Completes the button's name for screen readers: "Copy" + " the Search files prompt". */
@@ -33,6 +34,7 @@ export function CopyButton({
   /** Analytics event counted on each copy. */
   event: string;
   data?: Record<string, string | number | boolean>;
+  variant?: 'default' | 'hero';
 }) {
   const available = useSyncExternalStore(noopSubscribe, hasClipboard, () => false);
   const [state, setState] = useState<keyof typeof LABELS>('idle');
@@ -56,14 +58,21 @@ export function CopyButton({
   }
 
   const Icon = state === 'copied' ? Check : Copy;
-  const fill = state === 'copied' ? 'bg-[var(--dir-yellow)] text-[var(--dir-on-yellow)]' : 'bg-[var(--dir-paper)] text-[var(--dir-ink)]';
+  const buttonStyle =
+    variant === 'hero'
+      ? state === 'copied'
+        ? 'border-2 border-[var(--dir-bar-fg)]! bg-[var(--dir-bar-fg)] text-[var(--dir-bar-bg)] focus-visible:outline-[var(--dir-yellow)]'
+        : 'border-2 border-[var(--dir-yellow)]! bg-[var(--dir-yellow)] text-[var(--dir-on-yellow)] hover:bg-[var(--dir-bar-fg)] hover:border-[var(--dir-bar-fg)]! hover:text-[var(--dir-bar-bg)] focus-visible:outline-[var(--dir-yellow)]'
+      : state === 'copied'
+        ? 'border-2 border-[var(--dir-ink)]! bg-[var(--dir-yellow)] text-[var(--dir-on-yellow)] focus-visible:outline-[var(--dir-ink)]'
+        : 'border-2 border-[var(--dir-ink)]! bg-[var(--dir-paper)] text-[var(--dir-ink)] hover:bg-[var(--dir-yellow)] hover:text-[var(--dir-on-yellow)] focus-visible:outline-[var(--dir-ink)]';
   return (
     <>
       <button
         type="button"
         onClick={copy}
         hidden={!available}
-        className={`${fill} inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-none border-2 border-[var(--dir-ink)]! px-3 font-[family-name:var(--font-display)] text-sm font-extrabold uppercase tracking-[0.06em] transition-colors hover:bg-[var(--dir-yellow)] hover:text-[var(--dir-on-yellow)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--dir-ink)]`}
+        className={`${buttonStyle} inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-none px-3 font-[family-name:var(--font-display)] text-sm font-extrabold uppercase tracking-[0.06em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2`}
       >
         <Icon aria-hidden="true" className="h-4 w-4" />
         {LABELS[state]}

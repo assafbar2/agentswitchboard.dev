@@ -473,6 +473,29 @@ describe('taskScore and taskMatches', () => {
     expect(browseMatches(placed, none, '2026-11-14').map((a) => a.slug)[0]).toBe('named');
   });
 
+  it('ignores "SQL injection" false positives when matching the sql task keyword', () => {
+    const dbTask: TaskQuery = {
+      slug: 'query-a-database',
+      keywords: ['database', 'sql', 'postgres'],
+      categories: ['data-analytics', 'infrastructure', 'code-devtools'],
+      access: ['mcp'],
+    };
+    const sastScanner = {
+      ...agents[0],
+      id: 'code-reviewer',
+      slug: 'code-reviewer',
+      name: 'OpenCodeReview',
+      description: 'Reviews pull requests for null-pointer, XSS, and SQL injection defects.',
+      categories: [{ id: 'code-devtools', name: 'Code & DevTools', slug: 'code-devtools', sortOrder: 1 }],
+      tags: ['code-review', 'security-scanning'],
+      skills: [
+        { id: 'sec', name: 'Security Rulesets', description: 'Checks for SQL injection and XSS defects.' },
+      ],
+      accessMethods: ['cli', 'api'] as ('cli' | 'api')[],
+    };
+    expect(taskMatches([sastScanner], dbTask)).toEqual([]);
+  });
+
   it('writes the task first in a /browse URL', () => {
     expect(browseStateHref({ ...none, task })).toBe('/browse?task=query-data');
     expect(browseStateHref({ ...none, task, query: 'kit', access: ['mcp'] }, 'newest')).toBe(

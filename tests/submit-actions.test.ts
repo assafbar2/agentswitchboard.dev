@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { submitAgent, type SubmitState } from '@/app/submit/actions';
 import { fileSubmission } from '@/lib/submission';
+import { guardWebSubmission, resetSubmitFormLimiters, SUBMIT_FORM_LIMITS } from '@/lib/submit-guard';
 
 const GITHUB_ISSUES = 'https://api.github.com/repos/assafbar2/agentswitchboard.dev/issues';
 const AGENTMAIL_SEND =
@@ -46,6 +47,7 @@ describe('submitAgent', () => {
   let consoleSpies: ReturnType<typeof vi.spyOn>[];
 
   beforeEach(() => {
+    resetSubmitFormLimiters();
     vi.stubEnv('GITHUB_ISSUES_TOKEN', 'test-github-token');
     vi.stubEnv('AGENTMAIL_API_KEY', 'test-agentmail-key');
     consoleSpies = (['log', 'info', 'warn', 'error', 'debug'] as const).map((m) =>
@@ -176,5 +178,76 @@ describe('submitAgent', () => {
 
     expect(result.status).toBe('error');
     expect(callsTo(fetchMock, AGENTMAIL_SEND)).toHaveLength(0);
+  });
+
+  it('rejects submissions without an http(s) URL before calling GitHub or AgentMail', async () => {
+    const fetchMock = vi.fn(async () => githubCreated());
+    vi.stubGlobal('fetch', fetchMock);
+
+    const result = await submitAgent(
+      idle,
+      form({ ask: 'Taskfolk is an AI agent with no link anywhere in the body.', email: EMAIL })
+    );
+
+    expect(result.status).toBe('error');
+    expect(result.message).toMatch(/https?:\/\//);
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('rejects submissions whose URL is already listed in the catalog', async () => {
+    const fetchMock = vi.fn(async () => githubCreated());
+    vi.stubGlobal('fetch', fetchMock);
+
+    const result = await submitAgent(
+      idle,
+      form({ ask: 'Agent Switchboard — https://agentswitchboard.dev/for-agents, MCP + API.', email: EMAIL })
+    );
+
+    expect(result.status).toBe('error');
+    expect(result.message).toContain('already listed');
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('silently drops sub-1.5s scripted submissions without calling GitHub or AgentMail', async () => {
+    const fetchMock = vi.fn(async () => githubCreated());
+    vi.stubGlobal('fetch', fetchMock);
+
+    const result = await submitAgent(
+      idle,
+      form({
+        ask: 'Taskfolk — https://taskfolk.example, MCP + API.',
+        email: EMAIL,
+        loadedAt: String(Date.now() - 100),
+      })
+    );
+
+    expect(result.status).toBe('ok');
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('enforces per-URL and per-IP rate limits on web submissions', async () => {
+    const fetchMock = vi.fn(async () => githubCreated());
+    vi.stubGlobal('fetch', fetchMock);
+
+    const first = await submitAgent(idle, form({ ask: 'Taskfolk — https://taskfolk.example, MCP + API.', email: EMAIL }));
+    expect(first.status).toBe('ok');
+
+    const repeatUrl = await submitAgent(idle, form({ ask: 'Taskfolk — https://taskfolk.example, MCP + API.', email: EMAIL }));
+    expect(repeatUrl.status).toBe('error');
+    expect(repeatUrl.message).toContain('Too many submissions');
+
+    resetSubmitFormLimiters();
+    for (let idx = 0; idx < SUBMIT_FORM_LIMITS.perIpPerHour; idx++) {
+      const outcome = await guardWebSubmission(
+        { ask: `Tool ${idx} — https://tool-${idx}.example, MCP + API.`, useIt: '', website: '', loadedAt: '' },
+        { 'x-forwarded-for': '198.51.100.77' }
+      );
+      expect(outcome.ok).toBe(true);
+    }
+    const overIp = await guardWebSubmission(
+      { ask: 'Tool over — https://tool-over.example, MCP + API.', useIt: '', website: '', loadedAt: '' },
+      { 'x-forwarded-for': '198.51.100.77' }
+    );
+    expect(overIp).toMatchObject({ ok: false, kind: 'error' });
   });
 });
