@@ -1,0 +1,52 @@
+{
+  "id": "getgemini-region-checker",
+  "name": "Gemini & Antigravity Region Checker",
+  "slug": "getgemini-region-checker",
+  "description": "Checks whether a Google account's country can use Gemini and Antigravity, shows your network's apparent country, and guides account country correction.",
+  "providerName": "getgemini.net",
+  "providerUrl": "https://getgemini.net/",
+  "agentUrl": "https://github.com/lixiaofei162-code/getgemini-region-mcp",
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "gemini",
+    "antigravity",
+    "google-account",
+    "region-availability",
+    "country-check",
+    "mcp-server",
+    "stdio"
+  ],
+  "skills": [
+    {
+      "id": "check-region-availability",
+      "name": "Region Availability Check",
+      "description": "Reports whether a Google account associated with a given country can use the Gemini app and Google Antigravity, based on Google's official availability lists."
+    },
+    {
+      "id": "check-network-location",
+      "name": "Network Location Check",
+      "description": "Shows which country your current network appears to be in, so you can compare it with your Google account country."
+    },
+    {
+      "id": "region-change-guide",
+      "name": "Region Change Guide",
+      "description": "Gives step-by-step instructions for correcting your Google account country through Google's official form."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "mcpCommand": "npx -y github:lixiaofei162-code/getgemini-region-mcp",
+  "createdAt": "2026-12-07T00:00:00Z",
+  "updatedAt": "2026-12-07T00:00:00Z"
+}

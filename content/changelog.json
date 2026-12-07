@@ -1,6 +1,12 @@
 [
   {
     "action": "added",
+    "slug": "getgemini-region-checker",
+    "name": "Gemini & Antigravity Region Checker",
+    "date": "2026-12-07"
+  },
+  {
+    "action": "added",
     "slug": "penfield",
     "name": "Penfield",
     "date": "2026-12-06"
