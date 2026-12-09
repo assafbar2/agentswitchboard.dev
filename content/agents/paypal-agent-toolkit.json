@@ -37,7 +37,7 @@
   "authType": "oauth2",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
-  "mcpEndpoint": "https://mcp.paypal.com/http",
+  "mcpEndpoint": "https://mcp.paypal.com/mcp",
   "mcpCommand": "npx -y @paypal/mcp --tools=all",
   "quickstartUrl": "https://developer.paypal.com/api/rest/",
   "apiBaseUrl": "https://api-m.paypal.com",
@@ -65,5 +65,5 @@
     "api"
   ],
   "createdAt": "2026-09-02T07:21:11.746Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-09T17:56:38.872Z"
 }

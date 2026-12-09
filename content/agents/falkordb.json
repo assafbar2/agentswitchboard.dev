@@ -1,0 +1,59 @@
+{
+  "id": "falkordb",
+  "name": "FalkorDB",
+  "slug": "falkordb",
+  "description": "Queries and edits a FalkorDB knowledge graph for agents through an official MCP server.",
+  "providerName": "FalkorDB",
+  "providerUrl": "https://www.falkordb.com",
+  "agentUrl": "https://www.falkordb.com",
+  "categories": [
+    "data-analytics",
+    "infrastructure"
+  ],
+  "tags": [
+    "graph-database",
+    "opencypher",
+    "graphrag",
+    "redis-protocol",
+    "mcp-server"
+  ],
+  "skills": [
+    {
+      "id": "query-graph",
+      "name": "Query a graph",
+      "description": "Runs an OpenCypher query against a named FalkorDB graph, including a read-only mode."
+    },
+    {
+      "id": "list-graphs",
+      "name": "List graphs",
+      "description": "Lists every graph stored on the connected FalkorDB instance so an agent can choose one."
+    },
+    {
+      "id": "edit-graph",
+      "name": "Edit a graph",
+      "description": "Creates nodes and relationships in a FalkorDB graph by running an OpenCypher write."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y @falkordb/mcpserver@latest",
+  "quickstartUrl": "https://docs.falkordb.com/genai-tools/mcpserver/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-09T17:56:25.989Z",
+  "updatedAt": "2026-12-09T17:56:25.989Z",
+  "openSource": true,
+  "license": "AGPL-3.0 OR SSPL-1.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ],
+  "pricing": "open-source"
+}

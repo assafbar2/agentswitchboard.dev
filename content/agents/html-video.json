@@ -1,0 +1,52 @@
+{
+  "id": "html-video",
+  "name": "html-video",
+  "slug": "html-video",
+  "description": "Renders HTML, CSS, and data into an MP4 on your laptop for a local coding agent.",
+  "providerName": "Open Design",
+  "providerUrl": "https://open-design.ai",
+  "agentUrl": "https://github.com/nexu-io/html-video",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "html",
+    "mp4",
+    "chromium",
+    "local-render",
+    "ffmpeg"
+  ],
+  "skills": [
+    {
+      "id": "render-mp4",
+      "name": "Render an MP4",
+      "description": "Renders animated HTML in a headless Chromium browser and encodes the frames to an MP4 with ffmpeg."
+    },
+    {
+      "id": "check-setup",
+      "name": "Check the setup",
+      "description": "Checks which coding agents and render engines are already installed on this machine."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://github.com/nexu-io/html-video#quick-start",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-09T17:56:25.992Z",
+  "updatedAt": "2026-12-09T17:56:25.992Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "pricing": "open-source"
+}
