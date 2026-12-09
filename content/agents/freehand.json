@@ -1,0 +1,66 @@
+{
+  "id": "freehand",
+  "name": "FreeHand",
+  "slug": "freehand",
+  "description": "Runs coding and computer tasks for a frontier model, with one bash tool and context the model manages.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://github.com/microsoft",
+  "agentUrl": "https://microsoft.github.io/FreeHand/",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "coding-harness",
+    "bash",
+    "terminal",
+    "python",
+    "context"
+  ],
+  "skills": [
+    {
+      "id": "run-shell",
+      "name": "Run shell commands",
+      "description": "Runs one bash command at a time, with the timeout the model sets for that command."
+    },
+    {
+      "id": "manage-context",
+      "name": "Manage its context",
+      "description": "Edits its own conversation history, stored as a file, and drops stale command output."
+    },
+    {
+      "id": "headless-task",
+      "name": "Run a headless task",
+      "description": "Starts a task from one prompt and prints activity on stderr and the final summary on stdout."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install freehand-ai"
+  },
+  "quickstartUrl": "https://github.com/microsoft/FreeHand#quick-start",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-09T17:56:25.986Z",
+  "updatedAt": "2026-12-09T17:56:25.986Z",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "lifecycle": "beta",
+  "lifecycleNote": "The README calls this release alpha.",
+  "limitations": [
+    "The model's commands run with your permissions and nothing asks first."
+  ]
+}

@@ -54,8 +54,9 @@
   "discoveredBy": "manual",
   "accessMethods": [
     "api",
-    "cli"
+    "cli",
+    "mcp"
   ],
   "createdAt": "2026-04-08T07:17:12.803Z",
-  "updatedAt": "2026-04-08T07:17:12.803Z"
+  "updatedAt": "2026-12-09T17:56:37.196Z"
 }

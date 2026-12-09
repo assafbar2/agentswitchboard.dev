@@ -54,9 +54,10 @@
   "tier": "free",
   "discoveredBy": "manual",
   "accessMethods": [
-    "api"
+    "api",
+    "mcp"
   ],
   "createdAt": "2026-04-08T07:17:27.018Z",
-  "updatedAt": "2026-11-28T15:52:16.217Z",
+  "updatedAt": "2026-12-09T17:56:37.628Z",
   "apiBaseUrl": "https://api.nango.dev"
 }

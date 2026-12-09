@@ -1,5 +1,58 @@
 [
   {
+    "action": "updated",
+    "slug": "paypal-agent-toolkit",
+    "name": "PayPal Agent Toolkit",
+    "note": "mcpEndpoint updated",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "updated",
+    "slug": "mistral-ai",
+    "name": "Mistral AI",
+    "note": "agentUrl updated",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "updated",
+    "slug": "brex-ai",
+    "name": "Brex AI",
+    "note": "accessMethods updated",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "updated",
+    "slug": "nango",
+    "name": "Nango",
+    "note": "accessMethods updated",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "updated",
+    "slug": "daytona",
+    "name": "Daytona",
+    "note": "accessMethods updated",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "added",
+    "slug": "html-video",
+    "name": "html-video",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "added",
+    "slug": "falkordb",
+    "name": "FalkorDB",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "added",
+    "slug": "freehand",
+    "name": "FreeHand",
+    "date": "2026-12-09"
+  },
+  {
     "action": "added",
     "slug": "penfield",
     "name": "Penfield",

@@ -5,7 +5,7 @@
   "description": "Serves open-weight and frontier models through La Plateforme, with an Agents API adding persistent agents, built-in connectors, and MCP client support.",
   "providerName": "Mistral AI",
   "providerUrl": "https://mistral.ai",
-  "agentUrl": "https://docs.mistral.ai/capabilities/agents/",
+  "agentUrl": "https://docs.mistral.ai/studio/agents/",
   "categories": [
     "language",
     "orchestration"
@@ -51,5 +51,5 @@
     "api"
   ],
   "createdAt": "2026-08-15T07:16:38.661Z",
-  "updatedAt": "2026-11-02T07:11:18.425Z"
+  "updatedAt": "2026-12-09T17:56:38.465Z"
 }
