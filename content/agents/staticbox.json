@@ -1,0 +1,55 @@
+{
+  "id": "staticbox",
+  "name": "StaticBox",
+  "slug": "staticbox",
+  "description": "Run browser workflows and staging checks in a persistent cloud Chrome for coding agents. Reconnect to the same browser across runs or open a live view of the session.",
+  "providerName": "StaticBox",
+  "providerUrl": "https://staticbox.co",
+  "agentUrl": "https://staticbox.co",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "cloud-browser",
+    "headed-chrome",
+    "browser-automation",
+    "persistent-session",
+    "playwright",
+    "staging-qa",
+    "browser-handoff"
+  ],
+  "skills": [
+    {
+      "id": "run-browser-checks",
+      "name": "Run Browser Checks",
+      "description": "Open a page in cloud Chrome, inspect the rendered content, and capture a screenshot or page details for a staging smoke check."
+    },
+    {
+      "id": "reconnect-to-chrome",
+      "name": "Reconnect to Chrome",
+      "description": "Attach Playwright over Chrome DevTools Protocol to resume tabs and browser state from an earlier script run."
+    },
+    {
+      "id": "open-live-view",
+      "name": "Open Live View",
+      "description": "Share a live browser view with the person running the workflow so they can watch or take over the same session."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://staticbox.co/mcp",
+  "quickstartUrl": "https://staticbox.co/start?ref=agentswitchboard",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-09T21:02:40Z",
+  "updatedAt": "2026-12-09T21:02:40Z"
+}

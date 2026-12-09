@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "staticbox",
+    "name": "StaticBox",
+    "date": "2026-12-09"
+  },
+  {
     "action": "updated",
     "slug": "paypal-agent-toolkit",
     "name": "PayPal Agent Toolkit",
