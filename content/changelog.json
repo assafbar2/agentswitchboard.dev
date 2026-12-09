@@ -1,6 +1,12 @@
 [
   {
     "action": "added",
+    "slug": "blindoracle",
+    "name": "BlindOracle",
+    "date": "2026-12-09"
+  },
+  {
+    "action": "added",
     "slug": "penfield",
     "name": "Penfield",
     "date": "2026-12-06"

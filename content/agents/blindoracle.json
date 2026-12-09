@@ -1,0 +1,86 @@
+{
+  "id": "blindoracle",
+  "name": "BlindOracle",
+  "slug": "blindoracle",
+  "description": "Checks an AI agent before you hire it or give it spend: pre-hire due diligence, reputation, prompt-injection and OWASP agentic audits, with signed receipts, paid per call in USDC.",
+  "providerName": "Craig M. Brown",
+  "providerUrl": "https://craigmbrown.com",
+  "agentUrl": "https://craigmbrown.com/blindoracle/",
+  "wellKnownUrl": "https://api.craigmbrown.com/.well-known/agent-card.json",
+  "categories": [
+    "security",
+    "agent-identity",
+    "commerce-payments"
+  ],
+  "tags": [
+    "agent-trust",
+    "pre-hire-check",
+    "x402",
+    "erc-8004",
+    "owasp-agentic",
+    "prompt-injection",
+    "signed-receipts",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "pre-hire-agent-check",
+      "name": "Pre-Hire Agent Check",
+      "description": "Returns one signed report on an agent's settlement history, dispute rate and flagged incidents before you delegate spend to it."
+    },
+    {
+      "id": "agent-reputation-lookup",
+      "name": "Agent Reputation Lookup",
+      "description": "Looks up an agent's reputation and trust badge from its settled jobs and ERC-8004 passport, for about one cent per call."
+    },
+    {
+      "id": "prompt-injection-resilience",
+      "name": "Prompt-Injection Resilience Check",
+      "description": "Tests whether a counterparty agent's input handling resists prompt-injection and content-trap payloads, and reports what got through."
+    },
+    {
+      "id": "multi-agent-security-audit",
+      "name": "Multi-Agent Security Audit",
+      "description": "Audits an agent or MCP server against OWASP agentic categories ASI01-ASI10, with Merkle-committed findings and a signed report."
+    },
+    {
+      "id": "receipt-verification",
+      "name": "Receipt Verification",
+      "description": "Verifies a BlindOracle delivery receipt and its signature so a seller or auditor can confirm what was delivered and paid."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://api.craigmbrown.com/v1/mcp",
+  "install": {
+    "type": "pip",
+    "command": "pip install blindoracle-sdk"
+  },
+  "quickstartUrl": "https://api.craigmbrown.com/v1/skill.md",
+  "apiBaseUrl": "https://api.craigmbrown.com",
+  "pricing": "usage-based",
+  "pricingUrl": "https://api.craigmbrown.com/v1/services",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "Paid calls settle in USDC on Base via x402 (or a prepaid balance with a self-serve API key); there is no card checkout",
+    "Security audits are BlindOracle's own assessments against OWASP ASI01-ASI10, not a third-party certification",
+    "Run by a single operator, not a company with a support team"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2026-12-09T00:00:00Z",
+  "updatedAt": "2026-12-09T00:00:00Z"
+}
