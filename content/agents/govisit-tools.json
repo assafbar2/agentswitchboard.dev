@@ -1,0 +1,64 @@
+{
+  "id": "govisit-tools",
+  "name": "GoVisit Tools",
+  "slug": "govisit-tools",
+  "description": "Search destinations and places, explore published travel information, and check supported availability with read-only GoVisit tools for travel agents and assistants.",
+  "providerName": "InHotel S\u00e0rl",
+  "providerUrl": "https://govisit.ai",
+  "agentUrl": "https://govisit.ai/en/docs/developers/mcp/overview",
+  "categories": [
+    "research",
+    "productivity"
+  ],
+  "tags": [
+    "travel",
+    "hospitality",
+    "destination-search",
+    "place-search",
+    "availability",
+    "travel-planning",
+    "mcp"
+  ],
+  "skills": [
+    {
+      "id": "search-destinations",
+      "name": "Search Destinations",
+      "description": "Find GoVisit destinations from a place name or travel intent using the published destination catalog."
+    },
+    {
+      "id": "search-places",
+      "name": "Search Places",
+      "description": "Find GoVisit places by name or traveler intent and return matching public catalog results."
+    },
+    {
+      "id": "read-place-and-destination-content",
+      "name": "Read Place and Destination Content",
+      "description": "Read public place profiles, destination pages, sections, visit facts, FAQs, and related places."
+    },
+    {
+      "id": "search-availability",
+      "name": "Search Availability",
+      "description": "Find bookable options for supported hotels, restaurants, tours, and activities where the provider and itinerary are supported."
+    },
+    {
+      "id": "retrieve-travel-documentation",
+      "name": "Retrieve Travel Documentation",
+      "description": "Search and read GoVisit developer documentation and other published travel content."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://govisit.ai/mcp",
+  "quickstartUrl": "https://govisit.ai/en/docs/developers/mcp/overview",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T00:00:00Z",
+  "updatedAt": "2026-12-11T00:00:00Z"
+}
