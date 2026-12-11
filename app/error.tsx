@@ -1,6 +1,7 @@
 'use client'; // Error boundaries must be Client Components
 
 import { useEffect } from 'react';
+import * as Sentry from '@sentry/nextjs';
 import { AlertTriangle } from 'lucide-react';
 
 export default function Error({
@@ -11,8 +12,11 @@ export default function Error({
   unstable_retry: () => void;
 }) {
   useEffect(() => {
-    // Surfaces in Vercel logs; picked up by Sentry when a DSN is configured
+    // Surfaces in Vercel logs. Reported to Sentry only when the public DSN is set.
     console.error('[app-error]', error);
+    if (process.env.NEXT_PUBLIC_SENTRY_DSN) {
+      Sentry.captureException(error);
+    }
   }, [error]);
 
   return (

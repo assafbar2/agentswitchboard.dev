@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { withSentryConfig } from "@sentry/nextjs";
 
 const nextConfig: NextConfig = {
   // The catalog is pre-compiled into generated/catalog.compiled.json by
@@ -85,4 +86,14 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default withSentryConfig(nextConfig, {
+  org: "self-swl",
+  project: "agentswitchboard",
+
+  // Source map upload needs SENTRY_AUTH_TOKEN on the host. Without it the
+  // build skips upload and still succeeds. The token is never committed.
+  silent: !process.env.CI,
+  sourcemaps: {
+    disable: !process.env.SENTRY_AUTH_TOKEN,
+  },
+});
