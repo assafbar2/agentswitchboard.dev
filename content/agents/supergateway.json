@@ -1,0 +1,34 @@
+{
+  "id": "supergateway",
+  "name": "Supergateway",
+  "slug": "supergateway",
+  "description": "Bridges a stdio MCP server to HTTP so a remote client can call a local server.",
+  "providerName": "Supercorp",
+  "providerUrl": "https://github.com/supercorp-ai",
+  "agentUrl": "https://github.com/supercorp-ai/supergateway",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "mcp-bridge",
+    "stdio",
+    "streamable-http",
+    "local-proxy"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.605Z",
+  "updatedAt": "2026-12-11T22:13:02.605Z",
+  "openSource": true,
+  "license": "MIT"
+}

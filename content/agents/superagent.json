@@ -1,0 +1,34 @@
+{
+  "id": "superagent",
+  "name": "Superagent",
+  "slug": "superagent",
+  "description": "Screens prompts, model outputs, and dependencies before an agent acts on them.",
+  "providerName": "Superagent",
+  "providerUrl": "https://github.com/superagent-ai",
+  "agentUrl": "https://github.com/superagent-ai/superagent",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "guardrails",
+    "prompt-security",
+    "output-filtering",
+    "dependency-scanning"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-11T22:13:02.591Z",
+  "updatedAt": "2026-12-11T22:13:02.591Z",
+  "openSource": true,
+  "license": "MIT"
+}

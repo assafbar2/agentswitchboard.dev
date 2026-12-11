@@ -1,0 +1,34 @@
+{
+  "id": "mcp-proxy",
+  "name": "MCP Proxy",
+  "slug": "mcp-proxy",
+  "description": "Bridges streamable HTTP and stdio so an MCP client and server can use different transports.",
+  "providerName": "sparfenyuk",
+  "providerUrl": "https://github.com/sparfenyuk",
+  "agentUrl": "https://github.com/sparfenyuk/mcp-proxy",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "mcp-proxy",
+    "stdio",
+    "streamable-http",
+    "transport-bridge"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.607Z",
+  "updatedAt": "2026-12-11T22:13:02.607Z",
+  "openSource": true,
+  "license": "MIT"
+}

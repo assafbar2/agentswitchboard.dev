@@ -1,0 +1,34 @@
+{
+  "id": "kordoc",
+  "name": "Kordoc",
+  "slug": "kordoc",
+  "description": "Reads and writes Korean official documents so an agent can fill and check the forms.",
+  "providerName": "chrisryugj",
+  "providerUrl": "https://github.com/chrisryugj",
+  "agentUrl": "https://github.com/chrisryugj/kordoc",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "korean-documents",
+    "official-forms",
+    "document-generation",
+    "local-cli"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.602Z",
+  "updatedAt": "2026-12-11T22:13:02.602Z",
+  "openSource": true,
+  "license": "MIT"
+}

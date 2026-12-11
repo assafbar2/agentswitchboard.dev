@@ -5033,5 +5033,101 @@
   "zvec": {
     "v": "163f757b",
     "source": "https://github.com/alibaba.png?size=256"
+  },
+  "aikido-mcp": {
+    "v": "763a6f04",
+    "source": "https://cdn.prod.website-files.com/642adcaf364024552e71df01/6acf3def441df9fbcf54b3ac_favicon-512.jpg"
+  },
+  "apm": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
+  "aws-mcp-proxy": {
+    "v": "fd9c599f",
+    "source": "https://aws.amazon.com/apple-touch-icon.png"
+  },
+  "beancount-io": {
+    "v": "b5574345",
+    "source": "https://github.com/bex-co.png?size=256"
+  },
+  "cloudflare-docs-mcp": {
+    "v": "7c4f193b",
+    "source": "https://developers.cloudflare.com/favicon.png"
+  },
+  "culture-amp": {
+    "v": "0cc23a41",
+    "source": "https://image-service.usw2.wp-prod-us.cultureamp-cdn.com/T5JfgVukEEO_aNOa1KROQRhiHfo=/96x96/cultureampcom/production/4ea/815/07a/4ea81507a9374c4607bbb6a6/enso-favicon.png"
+  },
+  "datadog-mcp": {
+    "v": "10f5908a",
+    "source": "https://corp.dd-static.net/img/favicons/apple-touch-icon.png"
+  },
+  "emailmd": {
+    "v": "0c02e831",
+    "source": "https://github.com/anypost.png?size=256"
+  },
+  "encore": {
+    "v": "e6ea84be",
+    "source": "https://github.com/encoredev.png?size=256"
+  },
+  "fast-anything": {
+    "v": "e34d6afe",
+    "source": "https://github.com/EL4CTEO.png?size=256"
+  },
+  "full-chain-sentinel": {
+    "v": "0ef94bbc",
+    "source": "https://github.com/zgsfsec.png?size=256"
+  },
+  "ha-mcp": {
+    "v": "9bc722d9",
+    "source": "https://github.com/homeassistant-ai.png?size=256"
+  },
+  "intercom-mcp": {
+    "v": "50425543",
+    "source": "https://developers.intercom.com/content-assets/favicon-be30b104979e144e.png"
+  },
+  "lightpanda": {
+    "v": "305f6704",
+    "source": "https://github.com/lightpanda-io.png?size=256"
+  },
+  "mapbox-mcp": {
+    "v": "b3c772fe",
+    "source": "https://static-assets.mapbox.com/branding/favicon/v2/apple-touch-icon.png?v=gAd4JjrGWl"
+  },
+  "ms-365-mcp-server": {
+    "v": "3044f7bf",
+    "source": "https://github.com/Softeria.png?size=256"
+  },
+  "nimbus": {
+    "v": "7c4f193b",
+    "source": "https://www.cloudflare.com/favicon.ico"
+  },
+  "opengame": {
+    "v": "b277bb29",
+    "source": "https://github.com/nexu-io.png?size=256"
+  },
+  "pagerduty-mcp": {
+    "v": "3e815fad",
+    "source": "https://docs.pagerduty.com/icon.svg"
+  },
+  "pubmed-mcp": {
+    "v": "53b7bf2b",
+    "source": "https://claude.com/icon.svg"
+  },
+  "reticle": {
+    "v": "a5d7592c",
+    "source": "https://github.com/reticlehq.png?size=256"
+  },
+  "ripwire": {
+    "v": "7197416b",
+    "source": "https://github.com/redhat-et.png?size=256"
+  },
+  "superagent": {
+    "v": "09b09a07",
+    "source": "https://github.com/superagent-ai.png?size=256"
+  },
+  "supergateway": {
+    "v": "c47be921",
+    "source": "https://github.com/supercorp-ai.png?size=256"
   }
 }

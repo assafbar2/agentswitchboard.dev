@@ -1,0 +1,35 @@
+{
+  "id": "beancount-io",
+  "name": "Beancount.io",
+  "slug": "beancount-io",
+  "description": "Keeps plain-text books an agent can query, with a CLI and an MCP server.",
+  "providerName": "bex-co",
+  "providerUrl": "https://github.com/bex-co",
+  "agentUrl": "https://github.com/bex-co/beancount-io",
+  "categories": [
+    "finance"
+  ],
+  "tags": [
+    "accounting",
+    "plain-text-ledger",
+    "bookkeeping",
+    "local-mcp"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.622Z",
+  "updatedAt": "2026-12-11T22:13:02.622Z",
+  "openSource": true,
+  "license": "MIT"
+}

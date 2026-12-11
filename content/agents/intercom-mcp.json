@@ -1,0 +1,35 @@
+{
+  "id": "intercom-mcp",
+  "name": "Intercom MCP",
+  "slug": "intercom-mcp",
+  "description": "Searches Intercom conversations and contacts from an agent through Intercom's hosted MCP server.",
+  "providerName": "Intercom",
+  "providerUrl": "https://www.intercom.com",
+  "agentUrl": "https://developers.intercom.com/docs/guides/mcp",
+  "categories": [
+    "customer-support"
+  ],
+  "tags": [
+    "helpdesk",
+    "conversations",
+    "contacts",
+    "hosted-mcp"
+  ],
+  "skills": [],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.642Z",
+  "updatedAt": "2026-12-11T22:13:02.642Z",
+  "mcpEndpoint": "https://mcp.intercom.com/mcp",
+  "quickstartUrl": "https://developers.intercom.com/docs/guides/mcp"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "full-chain-sentinel",
+  "name": "Full-Chain Sentinel",
+  "slug": "full-chain-sentinel",
+  "description": "Runs security tests against web and mobile apps and returns the findings to the agent.",
+  "providerName": "zgsfsec",
+  "providerUrl": "https://github.com/zgsfsec",
+  "agentUrl": "https://github.com/zgsfsec/full-chain-sentinel-system",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "security-testing",
+    "web-assessment",
+    "mobile-assessment",
+    "findings"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.629Z",
+  "updatedAt": "2026-12-11T22:13:02.629Z",
+  "openSource": true,
+  "license": "MIT"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "aws-mcp-proxy",
+  "name": "AWS MCP Proxy",
+  "slug": "aws-mcp-proxy",
+  "description": "Proxies MCP traffic for AWS with Amazon's first-party mcp-proxy-for-aws.",
+  "providerName": "Amazon Web Services",
+  "providerUrl": "https://aws.amazon.com",
+  "agentUrl": "https://github.com/aws/mcp-proxy-for-aws",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "aws",
+    "mcp-proxy",
+    "first-party",
+    "cloud"
+  ],
+  "skills": [],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.613Z",
+  "updatedAt": "2026-12-11T22:13:02.613Z"
+}

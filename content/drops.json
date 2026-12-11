@@ -1,4 +1,7 @@
 {
+  "2026-12-11": {
+    "intro": "Datadog, Intercom, PagerDuty, and Cloudflare's docs MCP lead 30 additions, eight of them Official, with Anthropic's PubMed connector, Mapbox, Lightpanda, and Encore."
+  },
   "2026-12-06": {
     "intro": "Microsoft's Agent 365 SDK, SAP's Fiori MCP, OpenAI's mcpfs, Vercel's UI SDK and bash-tool, AWS Context, Vultr Serverless Inference, and LangChain Deep Agents lead 30 additions, eight of them Official, with Windows-MCP, DBHub, and Payload MCP."
   },

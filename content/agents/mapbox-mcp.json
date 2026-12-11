@@ -1,0 +1,34 @@
+{
+  "id": "mapbox-mcp",
+  "name": "Mapbox MCP Server",
+  "slug": "mapbox-mcp",
+  "description": "Geocodes places, searches points of interest, and routes trips through Mapbox's hosted MCP server.",
+  "providerName": "Mapbox",
+  "providerUrl": "https://www.mapbox.com",
+  "agentUrl": "https://docs.mapbox.com/api/guides/mcp-server",
+  "categories": [
+    "data-analytics"
+  ],
+  "tags": [
+    "geocoding",
+    "routing",
+    "maps",
+    "hosted-mcp"
+  ],
+  "skills": [],
+  "authType": "bearer",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.648Z",
+  "updatedAt": "2026-12-11T22:13:02.648Z",
+  "mcpEndpoint": "https://mcp.mapbox.com/mcp",
+  "quickstartUrl": "https://docs.mapbox.com/api/guides/mcp-server"
+}

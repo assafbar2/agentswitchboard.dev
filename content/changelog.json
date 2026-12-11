@@ -1,6 +1,227 @@
 [
   {
     "action": "updated",
+    "slug": "datadog-llm-observability",
+    "name": "Datadog LLM Observability",
+    "note": "mcp endpoint moved to datadog-mcp",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "updated",
+    "slug": "intercom-fin",
+    "name": "Intercom Fin",
+    "note": "mcp endpoint moved to intercom-mcp",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "updated",
+    "slug": "pagerduty-aiops",
+    "name": "PagerDuty AIOps",
+    "note": "mcp endpoint moved to pagerduty-mcp",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "updated",
+    "slug": "future-agi",
+    "name": "Future AGI",
+    "note": "accessMethods updated",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "updated",
+    "slug": "productboard-mcp",
+    "name": "Productboard MCP Server",
+    "note": "quickstartUrl updated",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "removed",
+    "slug": "autogen",
+    "name": "AutoGen",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "pubmed-mcp",
+    "name": "PubMed MCP Connector",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "mapbox-mcp",
+    "name": "Mapbox MCP Server",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "cloudflare-docs-mcp",
+    "name": "Cloudflare Docs MCP",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "pagerduty-mcp",
+    "name": "PagerDuty MCP",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "intercom-mcp",
+    "name": "Intercom MCP",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "datadog-mcp",
+    "name": "Datadog MCP Server",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "eleven",
+    "name": "Eleven",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "ms-365-mcp-server",
+    "name": "Microsoft 365 MCP",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "full-chain-sentinel",
+    "name": "Full-Chain Sentinel",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "reticle",
+    "name": "Reticle",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "emailmd",
+    "name": "emailmd",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "beancount-io",
+    "name": "Beancount.io",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "safe-anything",
+    "name": "Safe Anything",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "nimbus",
+    "name": "Nimbus",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "aws-mcp-proxy",
+    "name": "AWS MCP Proxy",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "ripwire",
+    "name": "Ripwire",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "mcp-proxy",
+    "name": "MCP Proxy",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "supergateway",
+    "name": "Supergateway",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "kordoc",
+    "name": "Kordoc",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "apm",
+    "name": "Agent Package Manager",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "agy-fast",
+    "name": "agy-fast",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "opengame",
+    "name": "OpenGame",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "superagent",
+    "name": "Superagent",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "fast-anything",
+    "name": "fast-anything",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "ha-mcp",
+    "name": "Home Assistant MCP",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "aikido-mcp",
+    "name": "Aikido MCP",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "culture-amp",
+    "name": "Culture Amp",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "encore",
+    "name": "Encore",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "openmontage",
+    "name": "OpenMontage",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "added",
+    "slug": "lightpanda",
+    "name": "Lightpanda",
+    "date": "2026-12-11"
+  },
+  {
+    "action": "updated",
     "slug": "paypal-agent-toolkit",
     "name": "PayPal Agent Toolkit",
     "note": "mcpEndpoint updated",
@@ -4020,7 +4241,7 @@
   {
     "action": "added",
     "slug": "harness2",
-    "name": "Harness²",
+    "name": "Harness\u00b2",
     "date": "2026-10-31"
   },
   {
@@ -4683,7 +4904,7 @@
     "action": "added",
     "slug": "rival-ads",
     "name": "Rival Ads",
-    "note": "Tracks competitors’ ads on Meta, Google, TikTok and LinkedIn from public ad libraries, and exposes monitors, a",
+    "note": "Tracks competitors\u2019 ads on Meta, Google, TikTok and LinkedIn from public ad libraries, and exposes monitors, a",
     "date": "2026-10-24"
   },
   {
@@ -4718,7 +4939,7 @@
     "action": "added",
     "slug": "clify",
     "name": "Clify",
-    "note": "Calls 135 public websites — package registries, weather, transit, government and science data — as typed JSON ",
+    "note": "Calls 135 public websites \u2014 package registries, weather, transit, government and science data \u2014 as typed JSON ",
     "date": "2026-10-24"
   },
   {
@@ -4732,7 +4953,7 @@
     "action": "added",
     "slug": "founden",
     "name": "Founden",
-    "note": "Builds and deploys a running company from a plain-language prompt — website, user app with sign-in, and back o",
+    "note": "Builds and deploys a running company from a plain-language prompt \u2014 website, user app with sign-in, and back o",
     "date": "2026-10-24"
   },
   {
@@ -4774,7 +4995,7 @@
     "action": "added",
     "slug": "hol-guard",
     "name": "HOL Guard",
-    "note": "Blocks risky AI coding agent actions at runtime on your machine — shell commands, secret access, MCP servers, ",
+    "note": "Blocks risky AI coding agent actions at runtime on your machine \u2014 shell commands, secret access, MCP servers, ",
     "date": "2026-10-24"
   },
   {
@@ -4809,14 +5030,14 @@
     "action": "added",
     "slug": "aitraining-jobs",
     "name": "AITraining.jobs",
-    "note": "Searches open AI-training jobs — trainers, RLHF evaluators, annotators, domain experts — collected hourly from",
+    "note": "Searches open AI-training jobs \u2014 trainers, RLHF evaluators, annotators, domain experts \u2014 collected hourly from",
     "date": "2026-10-24"
   },
   {
     "action": "added",
     "slug": "arvow",
     "name": "Arvow",
-    "note": "AI SEO agents — REST API (OpenAPI 3.1) + OAuth-gated MCP.",
+    "note": "AI SEO agents \u2014 REST API (OpenAPI 3.1) + OAuth-gated MCP.",
     "date": "2026-10-24"
   },
   {
@@ -4844,7 +5065,7 @@
     "action": "added",
     "slug": "sandbox0",
     "name": "Sandbox0",
-    "note": "Managed cloud sandboxes for agent code — REST API + CLI.",
+    "note": "Managed cloud sandboxes for agent code \u2014 REST API + CLI.",
     "date": "2026-10-24"
   },
   {
@@ -8668,7 +8889,7 @@
     "action": "added",
     "slug": "agentswitchboard",
     "name": "Agent Switchboard",
-    "note": "The directory listed itself — it qualifies: live MCP server, verified endpoints, identifiable provider",
+    "note": "The directory listed itself \u2014 it qualifies: live MCP server, verified endpoints, identifiable provider",
     "date": "2026-07-23"
   },
   {
@@ -8682,7 +8903,7 @@
     "action": "removed",
     "slug": "sangria",
     "name": "Sangria",
-    "note": "Product discontinued — repo deleted",
+    "note": "Product discontinued \u2014 repo deleted",
     "date": "2026-07-17"
   },
   {

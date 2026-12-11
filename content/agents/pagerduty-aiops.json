@@ -18,7 +18,6 @@
   "authType": "apiKey",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
-  "mcpEndpoint": "https://mcp.pagerduty.com/mcp",
   "quickstartUrl": "https://docs.pagerduty.com/developer/rest-api-overview",
   "apiBaseUrl": "https://api.pagerduty.com",
   "status": "published",
@@ -29,9 +28,8 @@
   "discoveredBy": "manual",
   "accessMethods": [
     "api",
-    "mcp",
     "cli"
   ],
   "createdAt": "2026-03-22T09:52:52.535Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-11T22:13:39.099Z"
 }

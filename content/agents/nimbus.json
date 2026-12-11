@@ -1,0 +1,36 @@
+{
+  "id": "nimbus",
+  "name": "Nimbus",
+  "slug": "nimbus",
+  "description": "Serves Cloudflare documentation to people and to agents from Cloudflare's own docs site.",
+  "providerName": "Cloudflare",
+  "providerUrl": "https://www.cloudflare.com",
+  "agentUrl": "https://github.com/cloudflare/nimbus",
+  "categories": [
+    "research",
+    "infrastructure"
+  ],
+  "tags": [
+    "cloudflare-docs",
+    "documentation",
+    "docs-site",
+    "first-party"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-11T22:13:02.615Z",
+  "updatedAt": "2026-12-11T22:13:02.615Z",
+  "openSource": true,
+  "license": "MIT"
+}

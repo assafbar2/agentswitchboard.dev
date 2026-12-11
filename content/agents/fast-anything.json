@@ -1,0 +1,33 @@
+{
+  "id": "fast-anything",
+  "name": "fast-anything",
+  "slug": "fast-anything",
+  "description": "Ports hot functions with a local CLI and MCP, so an agent can rewrite a slow path and check it.",
+  "providerName": "EL4CTEO",
+  "providerUrl": "https://github.com/EL4CTEO",
+  "agentUrl": "https://github.com/EL4CTEO/fast-anything",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "performance",
+    "code-porting",
+    "local-cli",
+    "local-mcp"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.588Z",
+  "updatedAt": "2026-12-11T22:13:02.588Z"
+}
