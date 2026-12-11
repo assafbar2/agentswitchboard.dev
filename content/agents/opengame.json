@@ -1,0 +1,36 @@
+{
+  "id": "opengame",
+  "name": "OpenGame",
+  "slug": "opengame",
+  "description": "Lets an agent build games in a local studio that exposes an MCP server.",
+  "providerName": "nexu-io",
+  "providerUrl": "https://github.com/nexu-io",
+  "agentUrl": "https://github.com/nexu-io/opengame",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "game-development",
+    "local-studio",
+    "local-mcp",
+    "creative-tools"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.593Z",
+  "updatedAt": "2026-12-11T22:13:02.593Z",
+  "openSource": true,
+  "license": "Apache-2.0"
+}

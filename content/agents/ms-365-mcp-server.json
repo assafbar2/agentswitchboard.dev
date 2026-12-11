@@ -1,0 +1,34 @@
+{
+  "id": "ms-365-mcp-server",
+  "name": "Microsoft 365 MCP",
+  "slug": "ms-365-mcp-server",
+  "description": "Reads and writes Microsoft 365 from an agent through a community MCP server, not Microsoft's own.",
+  "providerName": "Softeria",
+  "providerUrl": "https://github.com/Softeria",
+  "agentUrl": "https://github.com/Softeria/ms-365-mcp-server",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "microsoft-365",
+    "outlook",
+    "community-mcp",
+    "office"
+  ],
+  "skills": [],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.633Z",
+  "updatedAt": "2026-12-11T22:13:02.633Z",
+  "openSource": true,
+  "license": "MIT"
+}

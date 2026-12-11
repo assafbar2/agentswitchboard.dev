@@ -49,7 +49,7 @@
   "supportsStreaming": false,
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://mcp.productboard.com",
-  "quickstartUrl": "https://developer.productboard.com/reference/mcp-install",
+  "quickstartUrl": "https://developer.productboard.com/reference/mcp-connect-a-coding-agent",
   "apiBaseUrl": "https://api.productboard.com/v2",
   "status": "published",
   "featured": false,
@@ -62,5 +62,5 @@
     "api"
   ],
   "createdAt": "2026-11-13T12:18:30.834Z",
-  "updatedAt": "2026-11-13T12:18:30.834Z"
+  "updatedAt": "2026-12-11T22:13:39.099Z"
 }

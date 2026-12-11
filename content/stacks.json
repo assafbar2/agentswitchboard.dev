@@ -1,5 +1,18 @@
 [
   {
+    "slug": "ship-agents-to-production",
+    "title": "Ship an agent into your own cloud",
+    "promise": "A cloud framework, a headless browser, a guardrail, and a repo map for the coding agent.",
+    "week": "2026-12-11",
+    "items": [
+      {"slug": "encore", "why": "Ships the agent into your cloud."},
+      {"slug": "lightpanda", "why": "Headless browser built for agents."},
+      {"slug": "superagent", "why": "Screens prompts and outputs."},
+      {"slug": "ripwire", "why": "Maps a repository so a coding agent can search it."},
+      {"slug": "culture-amp", "why": "Hosted MCP for the team data the agent reads."}
+    ]
+  },
+  {
     "slug": "desktop-and-database-mcp",
     "title": "Drive a desktop and query a database",
     "promise": "Give an agent a Windows desktop, a SQL connection, and a CMS, then mount any MCP server as files.",

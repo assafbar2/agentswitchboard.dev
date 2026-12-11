@@ -1,0 +1,35 @@
+{
+  "id": "pubmed-mcp",
+  "name": "PubMed MCP Connector",
+  "slug": "pubmed-mcp",
+  "description": "Searches PubMed citations and PubMed Central full text from an agent, with no sign-in.",
+  "providerName": "Anthropic",
+  "providerUrl": "https://www.anthropic.com",
+  "agentUrl": "https://claude.com/marketplace/connectors/pubmed",
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "pubmed",
+    "biomedical-literature",
+    "citations",
+    "keyless-mcp"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.651Z",
+  "updatedAt": "2026-12-11T22:13:02.651Z",
+  "mcpEndpoint": "https://pubmed.mcp.claude.com/mcp",
+  "quickstartUrl": "https://claude.com/marketplace/connectors/pubmed"
+}

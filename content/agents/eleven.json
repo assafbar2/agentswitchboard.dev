@@ -1,0 +1,36 @@
+{
+  "id": "eleven",
+  "name": "Eleven",
+  "slug": "eleven",
+  "description": "Reverse-engineers a binary with its own MCP server, so an agent can inspect the program.",
+  "providerName": "zfinix",
+  "providerUrl": "https://github.com/zfinix",
+  "agentUrl": "https://github.com/zfinix/eleven",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "reverse-engineering",
+    "binary-analysis",
+    "local-mcp",
+    "disassembly"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.636Z",
+  "updatedAt": "2026-12-11T22:13:02.636Z",
+  "openSource": true,
+  "license": "Apache-2.0"
+}

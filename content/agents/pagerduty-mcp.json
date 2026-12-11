@@ -1,0 +1,35 @@
+{
+  "id": "pagerduty-mcp",
+  "name": "PagerDuty MCP",
+  "slug": "pagerduty-mcp",
+  "description": "Lists incidents, services, and on-call schedules from an agent through PagerDuty's hosted MCP server.",
+  "providerName": "PagerDuty",
+  "providerUrl": "https://www.pagerduty.com",
+  "agentUrl": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "incident-management",
+    "on-call",
+    "hosted-mcp",
+    "paging"
+  ],
+  "skills": [],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.644Z",
+  "updatedAt": "2026-12-11T22:13:02.644Z",
+  "mcpEndpoint": "https://mcp.pagerduty.com/mcp",
+  "quickstartUrl": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "reticle",
+  "name": "Reticle",
+  "slug": "reticle",
+  "description": "Drives a real app and records what the agent did, so a later run can replay the session.",
+  "providerName": "Reticle",
+  "providerUrl": "https://github.com/reticlehq",
+  "agentUrl": "https://github.com/reticlehq/reticle",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "ui-automation",
+    "session-recording",
+    "app-driving",
+    "local-cli"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.626Z",
+  "updatedAt": "2026-12-11T22:13:02.626Z",
+  "openSource": true,
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "openmontage",
+  "name": "OpenMontage",
+  "slug": "openmontage",
+  "description": "Builds video with a local open-source CLI, so an agent can assemble clips on the machine instead of a hosted studio.",
+  "providerName": "OpenMontage",
+  "providerUrl": "https://github.com/OpenMontageInc",
+  "agentUrl": "https://github.com/OpenMontageInc/OpenMontage",
+  "categories": [
+    "content-media"
+  ],
+  "tags": [
+    "video-editing",
+    "local-cli",
+    "media-pipeline",
+    "open-source"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.571Z",
+  "updatedAt": "2026-12-11T22:13:02.571Z",
+  "openSource": true,
+  "license": "AGPL-3.0"
+}

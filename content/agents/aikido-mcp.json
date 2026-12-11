@@ -1,0 +1,32 @@
+{
+  "id": "aikido-mcp",
+  "name": "Aikido MCP",
+  "slug": "aikido-mcp",
+  "description": "Gives a coding agent Aikido's security findings through the vendor's own MCP server.",
+  "providerName": "Aikido",
+  "providerUrl": "https://aikido.dev",
+  "agentUrl": "https://aikido.dev",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "application-security",
+    "vulnerability-scanning",
+    "code-security",
+    "hosted-mcp"
+  ],
+  "skills": [],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.582Z",
+  "updatedAt": "2026-12-11T22:13:02.582Z"
+}

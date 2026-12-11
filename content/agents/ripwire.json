@@ -1,0 +1,35 @@
+{
+  "id": "ripwire",
+  "name": "Ripwire",
+  "slug": "ripwire",
+  "description": "Maps a repository for a coding agent, with a CLI and an MCP server the agent can query.",
+  "providerName": "Red Hat Emerging Technologies",
+  "providerUrl": "https://github.com/redhat-et",
+  "agentUrl": "https://github.com/redhat-et/ripwire",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "codebase-map",
+    "repository-search",
+    "coding-agent",
+    "local-mcp"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.610Z",
+  "updatedAt": "2026-12-11T22:13:02.610Z",
+  "openSource": true,
+  "license": "Apache-2.0"
+}

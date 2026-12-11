@@ -1,0 +1,35 @@
+{
+  "id": "datadog-mcp",
+  "name": "Datadog MCP Server",
+  "slug": "datadog-mcp",
+  "description": "Queries Datadog monitors, logs, and dashboards from an agent through Datadog's hosted MCP server.",
+  "providerName": "Datadog",
+  "providerUrl": "https://www.datadoghq.com",
+  "agentUrl": "https://docs.datadoghq.com/mcp_server/",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "observability",
+    "logs",
+    "monitors",
+    "hosted-mcp"
+  ],
+  "skills": [],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.639Z",
+  "updatedAt": "2026-12-11T22:13:02.639Z",
+  "mcpEndpoint": "https://mcp.datadoghq.com/v1/mcp",
+  "quickstartUrl": "https://docs.datadoghq.com/mcp_server/setup"
+}

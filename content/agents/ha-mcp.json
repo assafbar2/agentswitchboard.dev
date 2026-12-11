@@ -1,0 +1,34 @@
+{
+  "id": "ha-mcp",
+  "name": "Home Assistant MCP",
+  "slug": "ha-mcp",
+  "description": "Controls a Home Assistant installation from an agent through a local MCP server.",
+  "providerName": "homeassistant-ai",
+  "providerUrl": "https://github.com/homeassistant-ai",
+  "agentUrl": "https://github.com/homeassistant-ai/ha-mcp",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "home-assistant",
+    "smart-home",
+    "local-mcp",
+    "home-automation"
+  ],
+  "skills": [],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.585Z",
+  "updatedAt": "2026-12-11T22:13:02.585Z",
+  "openSource": true,
+  "license": "MIT"
+}

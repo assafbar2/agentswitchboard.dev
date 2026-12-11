@@ -1,0 +1,34 @@
+{
+  "id": "lightpanda",
+  "name": "Lightpanda",
+  "slug": "lightpanda",
+  "description": "Runs a headless browser built for agents and automation, so a script can open pages and read them without a full desktop browser.",
+  "providerName": "Lightpanda",
+  "providerUrl": "https://github.com/lightpanda-io",
+  "agentUrl": "https://github.com/lightpanda-io/browser",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "headless-browser",
+    "browser-automation",
+    "web-scraping",
+    "page-rendering"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.568Z",
+  "updatedAt": "2026-12-11T22:13:02.568Z",
+  "openSource": true,
+  "license": "AGPL-3.0"
+}

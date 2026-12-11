@@ -1,0 +1,35 @@
+{
+  "id": "encore",
+  "name": "Encore",
+  "slug": "encore",
+  "description": "Ships agents into your own cloud with a framework and CLI, so the service runs on infrastructure you control.",
+  "providerName": "Encore",
+  "providerUrl": "https://github.com/encoredev",
+  "agentUrl": "https://github.com/encoredev/encore",
+  "categories": [
+    "infrastructure",
+    "orchestration"
+  ],
+  "tags": [
+    "cloud-deployment",
+    "backend-framework",
+    "infrastructure-as-code",
+    "typescript"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.575Z",
+  "updatedAt": "2026-12-11T22:13:02.575Z",
+  "openSource": true,
+  "license": "MPL-2.0"
+}

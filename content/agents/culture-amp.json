@@ -1,0 +1,32 @@
+{
+  "id": "culture-amp",
+  "name": "Culture Amp",
+  "slug": "culture-amp",
+  "description": "Connects an agent to Culture Amp over a hosted MCP, so it can read employee-experience data the signed-in user can see.",
+  "providerName": "Culture Amp",
+  "providerUrl": "https://www.cultureamp.com",
+  "agentUrl": "https://www.cultureamp.com",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "employee-experience",
+    "hr",
+    "hosted-mcp",
+    "oauth"
+  ],
+  "skills": [],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.579Z",
+  "updatedAt": "2026-12-11T22:13:02.579Z"
+}

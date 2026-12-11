@@ -1,0 +1,35 @@
+{
+  "id": "safe-anything",
+  "name": "Safe Anything",
+  "slug": "safe-anything",
+  "description": "Reviews code and agent actions for security issues before they run.",
+  "providerName": "erkamyaman",
+  "providerUrl": "https://github.com/erkamyaman",
+  "agentUrl": "https://github.com/erkamyaman/safe-anything",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "code-review",
+    "security-review",
+    "local-cli",
+    "static-analysis"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-11T22:13:02.618Z",
+  "updatedAt": "2026-12-11T22:13:02.618Z",
+  "openSource": true,
+  "license": "MIT"
+}

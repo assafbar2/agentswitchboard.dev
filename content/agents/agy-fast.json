@@ -1,0 +1,34 @@
+{
+  "id": "agy-fast",
+  "name": "agy-fast",
+  "slug": "agy-fast",
+  "description": "Batches actions inside Antigravity through a local MCP server so an agent takes fewer round trips.",
+  "providerName": "INK-Q",
+  "providerUrl": "https://github.com/INK-Q",
+  "agentUrl": "https://github.com/INK-Q/agy-fast",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "antigravity",
+    "local-mcp",
+    "action-batching",
+    "coding-agent"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.597Z",
+  "updatedAt": "2026-12-11T22:13:02.597Z",
+  "openSource": true,
+  "license": "MIT"
+}

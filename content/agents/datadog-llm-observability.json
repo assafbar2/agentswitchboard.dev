@@ -2,7 +2,7 @@
   "id": "5kz12uSFN8CtN4UV0HNvlf",
   "name": "Datadog LLM Observability",
   "slug": "datadog-llm-observability",
-  "description": "End-to-end monitoring for LLM applications — trace prompts, evaluate responses, track costs, and debug AI pipelines in production.",
+  "description": "End-to-end monitoring for LLM applications \u2014 trace prompts, evaluate responses, track costs, and debug AI pipelines in production.",
   "providerName": "Datadog",
   "providerUrl": "https://datadoghq.com",
   "agentUrl": "https://www.datadoghq.com/product/llm-observability/",
@@ -18,7 +18,6 @@
   "authType": "apiKey",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
-  "mcpEndpoint": "https://mcp.datadoghq.com/v1/mcp",
   "install": {
     "type": "brew",
     "command": "brew install datadog/lapdog/lapdog"
@@ -32,9 +31,8 @@
   "discoveredBy": "manual",
   "accessMethods": [
     "api",
-    "mcp",
     "cli"
   ],
   "createdAt": "2026-03-22T09:52:51.040Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-11T22:13:39.099Z"
 }

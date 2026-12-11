@@ -44,7 +44,6 @@
   "authType": "bearer",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
-  "mcpEndpoint": "https://mcp.intercom.com/mcp",
   "install": {
     "type": "npm",
     "command": "npm install -g @intercom/cli"
@@ -59,9 +58,8 @@
   "discoveredBy": "manual",
   "accessMethods": [
     "api",
-    "mcp",
     "cli"
   ],
   "createdAt": "2026-03-22T09:51:39.198Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-11T22:13:39.099Z"
 }

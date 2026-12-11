@@ -1,0 +1,36 @@
+{
+  "id": "cloudflare-docs-mcp",
+  "name": "Cloudflare Docs MCP",
+  "slug": "cloudflare-docs-mcp",
+  "description": "Searches Cloudflare's developer documentation from an agent, with no account sign-in.",
+  "providerName": "Cloudflare",
+  "providerUrl": "https://www.cloudflare.com",
+  "agentUrl": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+  "categories": [
+    "research",
+    "infrastructure"
+  ],
+  "tags": [
+    "cloudflare-docs",
+    "documentation-search",
+    "keyless-mcp",
+    "developer-docs"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-11T22:13:02.646Z",
+  "updatedAt": "2026-12-11T22:13:02.646Z",
+  "mcpEndpoint": "https://docs.mcp.cloudflare.com/mcp",
+  "quickstartUrl": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+}
