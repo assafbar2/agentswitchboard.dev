@@ -395,7 +395,8 @@ describe('getRelatedAgents on the real catalog', () => {
     const all = await getEveryAgent();
     const alternativesTo = (slug: string) => slugs(getAlternatives(all.find((a) => a.slug === slug)!, all).map((a) => a.agent));
     expect(alternativesTo('praisonai')).toEqual(expect.arrayContaining(['ag2', 'google-adk', 'microsoft-agent-framework']));
-    expect(alternativesTo('langgraph')).toEqual(expect.arrayContaining(['autogen', 'crewai']));
+    expect(alternativesTo('langgraph')).toEqual(expect.arrayContaining(['crewai']));
+    expect(alternativesTo('langgraph')).not.toContain('autogen');
     // Google Cloud; deploy and deployment; time series.
     expect(alternativesTo('terravision')).not.toContain('vertex-ai-agent-builder');
     expect(alternativesTo('langgraph')).not.toContain('alpic');
