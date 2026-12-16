@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "moltskin-browser",
+    "name": "Moltskin Browser",
+    "date": "2026-12-16"
+  },
+  {
     "action": "updated",
     "slug": "datadog-llm-observability",
     "name": "Datadog LLM Observability",

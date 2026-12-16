@@ -1,0 +1,80 @@
+{
+  "id": "moltskin-browser",
+  "name": "Moltskin Browser",
+  "slug": "moltskin-browser",
+  "description": "Runs separate Chromium profiles so developers can test the same site as different users. A local MCP server lets an assistant inspect forms and capture each view.",
+  "providerName": "Moltskin Browser contributors",
+  "providerUrl": "https://github.com/yushui2022/Moltskin-Browser",
+  "agentUrl": "https://pypi.org/project/moltskin/",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "chromium",
+    "browser-profiles",
+    "playwright",
+    "session-isolation",
+    "browser-testing",
+    "local-mcp",
+    "python"
+  ],
+  "skills": [
+    {
+      "id": "create-profile",
+      "name": "Create test profiles",
+      "description": "Creates separate Chromium profiles so a developer can sign in as an editor and a reviewer on the same test site."
+    },
+    {
+      "id": "launch-profile",
+      "name": "Launch a profile",
+      "description": "Opens an existing profile with its own cookies and local storage so a test can pick up a previous session."
+    },
+    {
+      "id": "snapshot-page",
+      "name": "Inspect page elements",
+      "description": "Returns a structured view of a page so an agent can locate controls and compare the actions available to each role."
+    },
+    {
+      "id": "fill-page",
+      "name": "Fill form fields",
+      "description": "Enters values in form fields to exercise a workflow such as inviting a reviewer to a draft on a staging site."
+    },
+    {
+      "id": "screenshot-page",
+      "name": "Capture page screenshots",
+      "description": "Saves the rendered view of a page so a tester can compare the original form with the confirmation shown after submission."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx --from moltskin moltskin-mcp",
+  "install": {
+    "type": "pip",
+    "command": "pip install moltskin"
+  },
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "lifecycle": "beta",
+  "limitations": [
+    "The local MCP server discovers the running Moltskin service and its bearer token on the same machine.",
+    "The Python package requires Python 3.11 or later."
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2026-12-16T00:49:47Z",
+  "updatedAt": "2026-12-16T00:49:47Z"
+}
