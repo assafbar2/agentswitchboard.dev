@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "peeve",
+    "name": "Peeve",
+    "date": "2026-12-17"
+  },
+  {
     "action": "updated",
     "slug": "culture-amp",
     "name": "Culture Amp",

@@ -1,0 +1,61 @@
+{
+  "id": "peeve",
+  "name": "Peeve",
+  "slug": "peeve",
+  "description": "Answers support hand-offs, looks up customers, works leads and manages connectors in Peeve, the AI customer support agent, through its hosted MCP server.",
+  "providerName": "Peeve",
+  "providerUrl": "https://peeve.ai",
+  "agentUrl": "https://docs.peeve.ai/mcp/overview",
+  "categories": [
+    "customer-support"
+  ],
+  "tags": [
+    "helpdesk",
+    "hand-offs",
+    "customer-history",
+    "lead-capture",
+    "zendesk",
+    "freshdesk",
+    "intercom",
+    "hosted-mcp"
+  ],
+  "skills": [
+    {
+      "id": "handoff-inbox",
+      "name": "Hand-off Inbox",
+      "description": "Reads the hand-off inbox, replies to customers, resolves and assigns hand-offs, and sends them to a connected helpdesk."
+    },
+    {
+      "id": "customer-lookup",
+      "name": "Customer Lookup",
+      "description": "Reads sessions and contacts to look up a customer's history, and exports or erases a contact when asked."
+    },
+    {
+      "id": "connector-management",
+      "name": "Connector Management",
+      "description": "Lists and sets up connectors, runs custom tools, and manages Stripe, scheduling, HubSpot, Linear and webhook settings."
+    },
+    {
+      "id": "workspace-admin",
+      "name": "Workspace Admin",
+      "description": "Manages workspace settings, team members, notifications and personal tokens, and reads activity and audit logs."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2026-12-17T14:00:00Z",
+  "updatedAt": "2026-12-17T14:00:00Z",
+  "mcpEndpoint": "https://mcp.peeve.ai/mcp",
+  "quickstartUrl": "https://docs.peeve.ai/mcp/connect",
+  "apiBaseUrl": "https://api.peeve.ai"
+}
