@@ -1,0 +1,66 @@
+{
+  "id": "leadsets",
+  "name": "Leadsets",
+  "slug": "leadsets",
+  "description": "Gives AI agents B2B contact data through a hosted MCP server and REST API: people and company search, enrichment with verified work email, email verification, and company website and job scraping.",
+  "providerName": "Leadsets",
+  "providerUrl": "https://www.leadsets.ai",
+  "agentUrl": "https://www.leadsets.ai/docs/mcp",
+  "categories": [
+    "sales-marketing",
+    "research"
+  ],
+  "tags": [
+    "b2b-data",
+    "lead-generation",
+    "contact-enrichment",
+    "people-search",
+    "company-search",
+    "email-verification",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "search-people",
+      "name": "Search People",
+      "description": "Finds B2B people by title, seniority, company size, industry and location, with optional verified work emails."
+    },
+    {
+      "id": "search-companies",
+      "name": "Search Companies",
+      "description": "Finds companies by what they do, industry, size, location and technology, for building target account lists."
+    },
+    {
+      "id": "enrich-person",
+      "name": "Enrich Person",
+      "description": "Fills in a person's current role and verified work email from a name, company, LinkedIn URL or email."
+    },
+    {
+      "id": "enrich-company",
+      "name": "Enrich Company",
+      "description": "Returns a company profile from a domain, including industry, headcount band, location and technology stack."
+    },
+    {
+      "id": "verify-email",
+      "name": "Verify Email",
+      "description": "Verifies one or many email addresses and returns a status for each, such as verified, catch-all or invalid."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "mcpEndpoint": "https://mcp.leadsets.ai",
+  "quickstartUrl": "https://www.leadsets.ai/docs/quickstart",
+  "apiBaseUrl": "https://api.leadsets.ai/v1",
+  "createdAt": "2026-12-17T13:56:52Z",
+  "updatedAt": "2026-12-17T13:56:52Z"
+}
