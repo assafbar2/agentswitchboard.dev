@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "blotato",
+    "name": "Blotato",
+    "date": "2026-12-19"
+  },
+  {
     "action": "updated",
     "slug": "culture-amp",
     "name": "Culture Amp",
