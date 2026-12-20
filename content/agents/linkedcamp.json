@@ -1,0 +1,70 @@
+{
+  "id": "linkedcamp",
+  "name": "LinkedCamp",
+  "slug": "linkedcamp",
+  "description": "Runs LinkedIn and email outreach from an AI assistant through a hosted MCP server and REST API: campaigns, sequences, leads, unified inbox and analytics.",
+  "providerName": "LinkedCamp",
+  "providerUrl": "https://www.linkedcamp.com",
+  "agentUrl": "https://docs.linkedcamp.com/mcp/overview",
+  "categories": [
+    "sales-marketing",
+    "communication"
+  ],
+  "tags": [
+    "linkedin-outreach",
+    "email-outreach",
+    "campaigns",
+    "sequences",
+    "unified-inbox",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "build-campaigns",
+      "name": "Build Campaigns",
+      "description": "Creates and configures LinkedIn and email outreach campaigns, sources prospects, and launches, pauses or resumes them."
+    },
+    {
+      "id": "author-sequences",
+      "name": "Author Sequences",
+      "description": "Authors a campaign's outreach sequence, including branching steps, and inspects each step before the campaign runs."
+    },
+    {
+      "id": "triage-unified-inbox",
+      "name": "Triage Unified Inbox",
+      "description": "Goes through conversations in the unified inbox, uses saved replies and prepares AI-drafted replies for the user to approve."
+    },
+    {
+      "id": "manage-leads",
+      "name": "Manage Leads",
+      "description": "Works with prospects, their notes and scheduled actions, and keeps track of sending accounts and their safety limits."
+    },
+    {
+      "id": "pull-analytics",
+      "name": "Pull Analytics",
+      "description": "Reports campaign, account and trend analytics, such as which active campaign has the best reply rate."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.linkedcamp.com/mcp",
+  "quickstartUrl": "https://docs.linkedcamp.com/mcp/quickstart",
+  "apiBaseUrl": "https://api.linkedcamp.com/v2",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-20T04:27:19.000Z",
+  "updatedAt": "2026-12-20T04:27:19.000Z",
+  "pricing": "paid",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ]
+}
