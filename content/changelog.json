@@ -1,6 +1,12 @@
 [
   {
     "action": "added",
+    "slug": "linkedcamp",
+    "name": "LinkedCamp",
+    "date": "2026-12-20"
+  },
+  {
+    "action": "added",
     "slug": "dash0",
     "name": "Dash0",
     "date": "2026-12-19"
