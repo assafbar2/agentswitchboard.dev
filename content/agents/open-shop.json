@@ -1,0 +1,73 @@
+{
+  "id": "open-shop",
+  "name": "Open Shop",
+  "slug": "open-shop",
+  "description": "Matches replacement parts such as key fobs, garage remotes, batteries and filters to a customer's exact car, opener or device, checks fit, quotes an order and creates a checkout link.",
+  "providerName": "Open Shop",
+  "providerUrl": "https://buyopenshop.com",
+  "agentUrl": "https://buyopenshop.com/for-agents",
+  "categories": [
+    "commerce-payments"
+  ],
+  "tags": [
+    "e-commerce",
+    "replacement-parts",
+    "fitment-check",
+    "product-search",
+    "checkout",
+    "remote-mcp",
+    "mcp-server"
+  ],
+  "skills": [
+    {
+      "id": "find-key-fob",
+      "name": "Find Key Fob",
+      "description": "Finds key fobs that fit a car by make, model, year and ignition type, or by the FCC ID printed on the fob."
+    },
+    {
+      "id": "find-garage-remote",
+      "name": "Find Garage Remote",
+      "description": "Finds compatible garage door remotes for LiftMaster, Chamberlain, Genie or Craftsman openers by learn button color."
+    },
+    {
+      "id": "find-product",
+      "name": "Find Product",
+      "description": "Finds matching parts and accessories from a part number, model, UPC or FCC ID, or from a description of what the customer needs."
+    },
+    {
+      "id": "check-product-fit",
+      "name": "Check Product Fit",
+      "description": "Checks whether a product is listed as fitting the customer's make, model, year, device or part number, with the listing's wording as evidence."
+    },
+    {
+      "id": "quote-order",
+      "name": "Quote Order",
+      "description": "Returns the item total, shipping, sales tax and final total for a product, quantity and US ship-to address, without reserving or charging anything."
+    },
+    {
+      "id": "create-checkout",
+      "name": "Create Checkout",
+      "description": "Creates a checkout link for a customer-approved product and quantity that opens the store's Stripe payment page."
+    },
+    {
+      "id": "get-order-status",
+      "name": "Get Order Status",
+      "description": "Returns the status of an order placed through the store's checkout, so an agent can answer where an order stands."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://buyopenshop.com/mcp",
+  "quickstartUrl": "https://buyopenshop.com/for-agents",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-21T00:00:00Z",
+  "updatedAt": "2026-12-21T00:00:00Z"
+}

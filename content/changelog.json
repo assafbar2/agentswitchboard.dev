@@ -1,6 +1,12 @@
 [
   {
     "action": "added",
+    "slug": "open-shop",
+    "name": "Open Shop",
+    "date": "2026-12-21"
+  },
+  {
+    "action": "added",
     "slug": "dash0",
     "name": "Dash0",
     "date": "2026-12-19"
