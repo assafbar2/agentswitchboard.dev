@@ -1,0 +1,66 @@
+{
+  "id": "arteontools-mcp",
+  "name": "ArteonTools MCP",
+  "slug": "arteontools-mcp",
+  "description": "Runs eight deterministic utility tools over keyless Streamable HTTP MCP for unit conversion, color conversion, WCAG 2.2 contrast checks, readability scoring, and text analysis.",
+  "providerName": "Arteon",
+  "providerUrl": "https://arteontools.com",
+  "agentUrl": "https://arteontools.com",
+  "categories": [
+    "productivity",
+    "code-devtools"
+  ],
+  "tags": [
+    "unit-conversion",
+    "color-conversion",
+    "wcag-contrast",
+    "readability",
+    "text-analysis",
+    "keyless-mcp"
+  ],
+  "skills": [
+    {
+      "id": "convert-units",
+      "name": "Convert Units",
+      "description": "Converts numbers across roughly 1,200 measurement, data size, transfer speed, and print or screen units such as pixels and rem."
+    },
+    {
+      "id": "check-color-contrast",
+      "name": "Check Color and Contrast",
+      "description": "Converts colors across HEX, RGB, HSL, CMYK, and OKLCH notations and calculates WCAG 2.2 AA and AAA contrast ratios."
+    },
+    {
+      "id": "analyze-text-readability",
+      "name": "Analyze Text and Readability",
+      "description": "Counts words, characters, and reading time and computes Flesch reading ease, Flesch-Kincaid grade, and Gunning FOG scores."
+    },
+    {
+      "id": "search-utility-tools",
+      "name": "Search Utility Tools",
+      "description": "Converts Roman numerals and searches across 330+ browser-based utility pages on arteontools.com."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://arteontools.com/mcp",
+  "quickstartUrl": "https://arteontools.com/ai-assistants",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-19T07:20:38.457Z",
+  "updatedAt": "2026-12-19T07:20:38.457Z",
+  "pricing": "free",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Read-only server with a 60 requests/minute rate limit; does not accept file uploads."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "dash0",
+  "name": "Dash0",
+  "slug": "dash0",
+  "description": "Queries OpenTelemetry logs, traces, metrics, services, SLOs, and synthetic checks over a cloud-hosted read-only MCP server and delegates root-cause investigations to Agent0.",
+  "providerName": "Dash0",
+  "providerUrl": "https://www.dash0.com",
+  "agentUrl": "https://www.dash0.com",
+  "categories": [
+    "infrastructure",
+    "data-analytics"
+  ],
+  "tags": [
+    "opentelemetry",
+    "observability",
+    "distributed-tracing",
+    "log-analysis",
+    "metrics",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "query-telemetry",
+      "name": "Query Logs, Traces, and Metrics",
+      "description": "Queries OpenTelemetry logs, distributed traces, and metrics to troubleshoot production incidents from an AI assistant."
+    },
+    {
+      "id": "inspect-service-health",
+      "name": "Inspect Services and SLOs",
+      "description": "Reads service health, failed checks, synthetic checks, SLOs, dashboards, and monitored websites across Dash0."
+    },
+    {
+      "id": "delegate-agent0-investigation",
+      "name": "Delegate Agent0 Investigation",
+      "description": "Delegates multi-step read-only root-cause investigations to Agent0 and returns structured findings with a recommended fix."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://www.dash0.com/hub/integrations/int_dash0_mcp/overview",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-19T07:20:38.462Z",
+  "updatedAt": "2026-12-19T07:20:38.462Z",
+  "pricing": "usage-based",
+  "pricingUrl": "https://www.dash0.com/pricing",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "All MCP tools are read-only; Agent0 investigations return findings without applying changes.",
+    "Regional MCP endpoint URL depends on the organization's AWS or GCP region."
+  ]
+}

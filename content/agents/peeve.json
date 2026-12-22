@@ -1,0 +1,58 @@
+{
+  "id": "peeve",
+  "name": "Peeve",
+  "slug": "peeve",
+  "description": "Resolves SaaS customer support requests inside web apps by answering questions, guiding users on screen, running confirmed backend actions, and syncing hand-offs via MCP and REST API.",
+  "providerName": "Peeve",
+  "providerUrl": "https://peeve.ai",
+  "agentUrl": "https://peeve.ai",
+  "categories": [
+    "customer-support"
+  ],
+  "tags": [
+    "customer-support",
+    "saas-support",
+    "helpdesk",
+    "in-app-guidance",
+    "handoffs",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "manage-handoffs",
+      "name": "Manage Support Hand-offs",
+      "description": "Reads open customer hand-offs, posts replies, resolves or assigns tickets, and routes escalations to connected help desks."
+    },
+    {
+      "id": "inspect-conversations",
+      "name": "Inspect Support Conversations",
+      "description": "Retrieves customer support conversation histories, routed paths, and session context from the Peeve workspace."
+    },
+    {
+      "id": "run-connectors",
+      "name": "Run Backend Connectors",
+      "description": "Executes configured read and write connector capabilities against connected SaaS backends and MCP servers."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "mcpEndpoint": "https://mcp.peeve.ai/mcp",
+  "quickstartUrl": "https://docs.peeve.ai/mcp/connect",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-19T07:20:38.434Z",
+  "updatedAt": "2026-12-19T07:20:38.434Z",
+  "pricing": "paid",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ]
+}

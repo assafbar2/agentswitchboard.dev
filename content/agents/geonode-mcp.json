@@ -1,0 +1,62 @@
+{
+  "id": "geonode-mcp",
+  "name": "Geonode MCP Server",
+  "slug": "geonode-mcp",
+  "description": "Extracts web pages as Markdown, searches the web, maps URLs, and runs multi-page crawl and batch scraping jobs with JavaScript rendering and country targeting over hosted MCP.",
+  "providerName": "Geonode",
+  "providerUrl": "https://geonode.com",
+  "agentUrl": "https://geonode.com/integrations/mcp",
+  "categories": [
+    "browser-computer",
+    "research"
+  ],
+  "tags": [
+    "web-scraping",
+    "web-crawling",
+    "web-search",
+    "markdown-extraction",
+    "proxies",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "extract-webpage",
+      "name": "Extract Webpage Content",
+      "description": "Fetches individual web pages and returns clean Markdown or HTML with optional JavaScript rendering and geo-targeting."
+    },
+    {
+      "id": "map-and-crawl-sites",
+      "name": "Map and Crawl Websites",
+      "description": "Discovers site URLs and runs recursive multi-page crawls across websites and documentation portals."
+    },
+    {
+      "id": "search-and-batch-scrape",
+      "name": "Search and Batch Scrape",
+      "description": "Runs live web searches, submits batch extraction jobs across URL lists, and monitors long-running job status."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.geonode.com/mcp",
+  "quickstartUrl": "https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-19T07:20:38.448Z",
+  "updatedAt": "2026-12-19T07:20:38.448Z",
+  "pricing": "freemium",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Keyless mode is limited to synchronous extract (5 req/min, 100 MB/day); API key required for crawl, map, search, and JS rendering."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "nitrosend",
+  "name": "Nitrosend",
+  "slug": "nitrosend",
+  "description": "Creates and sends email campaigns, automated lifecycle flows, and transactional emails, manages contacts and Brand Kits, and reports deliverability and analytics via MCP, REST API, and CLI.",
+  "providerName": "Nitrosend",
+  "providerUrl": "https://nitrosend.com",
+  "agentUrl": "https://nitrosend.com",
+  "categories": [
+    "communication",
+    "sales-marketing"
+  ],
+  "tags": [
+    "email-marketing",
+    "transactional-email",
+    "email-campaigns",
+    "lifecycle-flows",
+    "deliverability",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "compose-campaigns",
+      "name": "Compose Email Campaigns",
+      "description": "Drafts on-brand newsletters and email campaigns from a Brand Kit, runs deliverability checks, and sends test or scheduled messages."
+    },
+    {
+      "id": "build-email-flows",
+      "name": "Build Email Automation Flows",
+      "description": "Creates multi-step onboarding, abandoned-cart, and re-engagement email flows triggered by custom product events."
+    },
+    {
+      "id": "send-transactional-email",
+      "name": "Send Transactional Email",
+      "description": "Dispatches single-recipient receipts, password resets, and notifications using reusable templates with idempotent retries."
+    },
+    {
+      "id": "manage-contacts-segments",
+      "name": "Manage Contacts and Segments",
+      "description": "Imports subscribers from CSV or connected providers, manages tags and mailing lists, and builds filtered audience segments."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "mcpEndpoint": "https://api.nitrosend.com/mcp",
+  "quickstartUrl": "https://docs.nitrosend.com",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-19T07:20:38.452Z",
+  "updatedAt": "2026-12-19T07:20:38.452Z",
+  "pricing": "freemium",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ]
+}

@@ -1,5 +1,32 @@
 [
   {
+    "slug": "modern-agent-communication-and-support",
+    "title": "Modern Agent Communication and Support Stack",
+    "promise": "Equip your agents with customer support autonomy, transactional email, B2B data, web proxies, and OTel observability.",
+    "items": [
+      {
+        "slug": "peeve",
+        "why": "Autonomous customer support agent handling SaaS user workflows."
+      },
+      {
+        "slug": "nitrosend",
+        "why": "AI-native transactional email and notification delivery for agents."
+      },
+      {
+        "slug": "leadsets",
+        "why": "B2B contact data and intelligence API and MCP for sales agents."
+      },
+      {
+        "slug": "geonode-mcp",
+        "why": "Scraping and proxy infrastructure for reliable data retrieval."
+      },
+      {
+        "slug": "dash0",
+        "why": "OpenTelemetry-native distributed tracing and observability."
+      }
+    ]
+  },
+  {
     "slug": "agentic-dev-workflow-stack",
     "title": "Run an end-to-end agentic engineering workflow",
     "promise": "Code in the terminal, wire up DevOps and web browsing over MCP, run agents in isolated sandboxes, and benchmark every skill.",

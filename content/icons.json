@@ -408,6 +408,10 @@
     "v": "d1e5a402",
     "source": "https://github.com/google.png?size=256"
   },
+  "arteontools-mcp": {
+    "v": "acc2561e",
+    "source": "https://arteontools.com/apple-touch-icon.png"
+  },
   "artifact-council": {
     "v": "7e87f5ff",
     "source": "https://artifactcouncil.com/favicon.svg"
@@ -1256,6 +1260,10 @@
     "v": "39cca250",
     "source": "https://www.darkbloom.ai/favicon.svg"
   },
+  "dash0": {
+    "v": "ba1dbc14",
+    "source": "https://www.dash0.com/apple-touch-icon.png"
+  },
   "databricks-ai": {
     "v": "60a3b2fa",
     "source": "https://www.google.com/s2/favicons?domain=databricks.com&sz=128"
@@ -1817,6 +1825,10 @@
   "geoloods": {
     "v": "f5cadb20",
     "source": "https://geoloods.io/icon-512.png"
+  },
+  "geonode-mcp": {
+    "v": "5be3487b",
+    "source": "https://geonode.com/favicons/icon.svg"
   },
   "ghidra-mcp": {
     "v": "97cfd1d9",
@@ -2517,6 +2529,10 @@
     "v": "3ea23a18",
     "source": "https://layerfs.ai/favicon.svg"
   },
+  "leadsets": {
+    "v": "11699be7",
+    "source": "https://www.leadsets.ai/icon.svg?icon.0j-t-helz8q94.svg"
+  },
   "legora": {
     "v": "637d7f5e",
     "source": "https://framerusercontent.com/images/t4E7HtGvgFipxaYtePy1dSQAjks.png"
@@ -3130,6 +3146,10 @@
     "v": "7c4f193b",
     "source": "https://www.cloudflare.com/favicon.ico"
   },
+  "nitrosend": {
+    "v": "3a072600",
+    "source": "https://nitrosend.com/android-chrome-512x512.png"
+  },
   "nitrostack": {
     "v": "000e2309",
     "source": "https://nitrostack.ai/favicon.ico"
@@ -3676,6 +3696,10 @@
   "paypal-agent-toolkit": {
     "v": "50959bfa",
     "source": "https://www.paypalobjects.com/marketing/web/icons/monogram/pp258.png"
+  },
+  "peeve": {
+    "v": "8463d491",
+    "source": "https://github.com/peeveai.png?size=256"
   },
   "pendo-mcp": {
     "v": "ba057574",

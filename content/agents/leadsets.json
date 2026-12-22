@@ -1,0 +1,68 @@
+{
+  "id": "leadsets",
+  "name": "Leadsets",
+  "slug": "leadsets",
+  "description": "Searches B2B contacts and companies, enriches profiles, verifies work emails, and scrapes company websites and job boards for sales and research workflows via hosted MCP and REST API.",
+  "providerName": "Leadsets",
+  "providerUrl": "https://www.leadsets.ai",
+  "agentUrl": "https://leadsets.ai",
+  "categories": [
+    "sales-marketing",
+    "research"
+  ],
+  "tags": [
+    "b2b-data",
+    "lead-enrichment",
+    "email-verification",
+    "company-research",
+    "prospecting",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "search-people-companies",
+      "name": "Search People and Companies",
+      "description": "Finds B2B contacts by title, seniority, location, and industry, or searches accounts by headcount and technology."
+    },
+    {
+      "id": "enrich-contacts-companies",
+      "name": "Enrich Contacts and Companies",
+      "description": "Enriches person profiles with current roles and verified work emails, and returns domain firmographics with source freshness."
+    },
+    {
+      "id": "verify-work-emails",
+      "name": "Verify Work Emails",
+      "description": "Checks email addresses and labels each as verified, catch-all, unknown, or invalid with a confidence score."
+    },
+    {
+      "id": "scrape-company-jobs",
+      "name": "Scrape Sites and Jobs",
+      "description": "Extracts products, positioning, and key links from company homepages and pulls open roles from careers pages."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.leadsets.ai",
+  "quickstartUrl": "https://www.leadsets.ai/integrations/cursor",
+  "apiBaseUrl": "https://api.leadsets.ai/v1",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-19T07:20:38.443Z",
+  "updatedAt": "2026-12-19T07:20:38.443Z",
+  "pricing": "freemium",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Does not return phone numbers; returns work emails, US personal emails on paid plans, roles, and company data."
+  ]
+}

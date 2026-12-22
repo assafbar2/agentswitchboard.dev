@@ -6,6 +6,42 @@
     "date": "2026-12-19"
   },
   {
+    "action": "added",
+    "slug": "dash0",
+    "name": "Dash0",
+    "date": "2026-12-19"
+  },
+  {
+    "action": "added",
+    "slug": "arteontools-mcp",
+    "name": "ArteonTools MCP",
+    "date": "2026-12-19"
+  },
+  {
+    "action": "added",
+    "slug": "nitrosend",
+    "name": "Nitrosend",
+    "date": "2026-12-19"
+  },
+  {
+    "action": "added",
+    "slug": "geonode-mcp",
+    "name": "Geonode MCP Server",
+    "date": "2026-12-19"
+  },
+  {
+    "action": "added",
+    "slug": "leadsets",
+    "name": "Leadsets",
+    "date": "2026-12-19"
+  },
+  {
+    "action": "added",
+    "slug": "peeve",
+    "name": "Peeve",
+    "date": "2026-12-19"
+  },
+  {
     "action": "updated",
     "slug": "culture-amp",
     "name": "Culture Amp",
