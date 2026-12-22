@@ -1,0 +1,46 @@
+{
+  "id": "hard",
+  "name": "HARD",
+  "slug": "hard",
+  "description": "Checks a message, link or phone number for scams, and a company's agent card, for people and agents before they act on it or sign in.",
+  "providerName": "HARD",
+  "providerUrl": "https://hard.fyi",
+  "agentUrl": "https://hard.fyi/agents/",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "scam-detection",
+    "phishing",
+    "link-checking",
+    "phone-number-checking",
+    "agent-cards",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "check-for-scam",
+      "name": "Scam Check",
+      "description": "Check a message, email, link or phone number for signs of a scam before anyone acts on it."
+    },
+    {
+      "id": "check-company",
+      "name": "Company Agent Card",
+      "description": "Check a company's agent card when asking whether it is safe to sign in or act there."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "mcpEndpoint": "https://api.hard.fyi/mcp",
+  "createdAt": "2026-12-22T00:00:00Z",
+  "updatedAt": "2026-12-22T00:00:00Z"
+}
