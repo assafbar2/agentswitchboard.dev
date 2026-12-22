@@ -1,0 +1,112 @@
+{
+  "id": "blotato",
+  "name": "Blotato",
+  "slug": "blotato",
+  "description": "Schedules social media posts, runs comment-to-DM automations, replies to comments and DMs, and pulls analytics across Instagram, TikTok, YouTube and more, via MCP or REST API.",
+  "providerName": "Blotato",
+  "providerUrl": "https://www.blotato.com",
+  "agentUrl": "https://www.blotato.com",
+  "categories": [
+    "sales-marketing",
+    "content-media",
+    "productivity"
+  ],
+  "tags": [
+    "social-media",
+    "scheduling",
+    "dm-automation",
+    "social-analytics",
+    "social-inbox",
+    "multi-platform",
+    "mcp",
+    "rest-api"
+  ],
+  "skills": [
+    {
+      "id": "automate-facebook",
+      "name": "Automate Facebook",
+      "description": "Walks a beginner step by step from a brand brief to a Reel scheduled on their Facebook Page, with an auto-message for anyone who comments a keyword."
+    },
+    {
+      "id": "automate-instagram",
+      "name": "Automate Instagram",
+      "description": "Walks a beginner step by step from a brand brief to a Reel scheduled on Instagram, with an automatic DM for anyone who comments a keyword."
+    },
+    {
+      "id": "automate-linkedin",
+      "name": "Automate LinkedIn",
+      "description": "Walks a beginner step by step from a brand brief and viral hook to a video post with its caption, scheduled on LinkedIn through Blotato."
+    },
+    {
+      "id": "automate-twitter",
+      "name": "Automate X (Twitter)",
+      "description": "Walks a beginner step by step from a brand brief and viral hook to a text post written in their voice and scheduled on X through Blotato."
+    },
+    {
+      "id": "automate-youtube",
+      "name": "Automate YouTube",
+      "description": "Walks a beginner step by step from a brand brief to a YouTube Short with its title and description, scheduled on their channel via Blotato."
+    },
+    {
+      "id": "brand-brief",
+      "name": "Brand Brief",
+      "description": "Captures a business's offer, audience, call to action, stories and voice once, and saves it so every other content skill writes on-brand."
+    },
+    {
+      "id": "content-coach",
+      "name": "Content Coach",
+      "description": "Takes a beginner from \"I don't know what to post\" to a scheduled post: brand brief, idea brainstorm, writing, grading and scheduling."
+    },
+    {
+      "id": "post-grader",
+      "name": "Post Grader",
+      "description": "Scores a social post out of 10 for virality, weighting the hook at 50%, and returns a scorecard with the top 3 fixes ranked by impact."
+    },
+    {
+      "id": "post-scheduler",
+      "name": "Post Scheduler",
+      "description": "Schedules an approved post to one or more connected social accounts through Blotato after a final check, and returns post IDs and times."
+    },
+    {
+      "id": "post-writer",
+      "name": "Post Writer",
+      "description": "Writes a complete post (hook, body and call to action) sized for the target platform in the saved brand voice, and grades it before returning it."
+    },
+    {
+      "id": "repurpose",
+      "name": "Repurpose",
+      "description": "Turns one blog post, newsletter, transcript or script into 3 LinkedIn posts, 5 X threads and 2 short-form video scripts, each one graded."
+    },
+    {
+      "id": "viral-hooks",
+      "name": "Viral Hooks",
+      "description": "Picks from 100 proven hook frameworks in 13 categories to write 3 opening-line variations for a topic and platform, and keeps the strongest."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.blotato.com/mcp",
+  "quickstartUrl": "https://help.blotato.com/start-with-an-ai-agent/start",
+  "apiBaseUrl": "https://backend.blotato.com/v2",
+  "pricing": "paid",
+  "pricingUrl": "https://www.blotato.com/pricing",
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "active",
+  "limitations": [
+    "API and MCP access need a paid plan. Generating an API key ends the free trial."
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2026-12-19T00:00:00Z",
+  "updatedAt": "2026-12-19T00:00:00Z"
+}
