@@ -1,0 +1,57 @@
+{
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "slug": "health-vietnam",
+  "description": "Provides zero-auth remote MCP access to 60 deterministic clinical calculators, 52 health quizzes, localized methodology dossiers, and 134,700+ Vietnam medical facilities.",
+  "providerName": "Health Vietnam",
+  "providerUrl": "https://healthvietnam.com",
+  "agentUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "clinical-calculators",
+    "medical-reference",
+    "vietnam-healthcare",
+    "health-quizzes",
+    "zero-phi",
+    "clinical-methodology"
+  ],
+  "skills": [
+    {
+      "id": "calculate-health-metric",
+      "name": "Clinical Calculators",
+      "description": "Executes deterministic clinical scoring and medical formulas across 60 validated calculators via stateless zero-auth MCP calls."
+    },
+    {
+      "id": "search-medical-guides",
+      "name": "Medical Guides & Graph",
+      "description": "Searches evidence-based medical articles and traverses localized ICD-10, ATC drug, vaccine, and topic knowledge graphs."
+    },
+    {
+      "id": "search-medical-directory",
+      "name": "Vietnam Facility Directory",
+      "description": "Queries 134,700+ verified hospitals, specialty clinics, vaccination centers, pharmacies, and BHYT facilities in Vietnam."
+    },
+    {
+      "id": "get-methodology-dossier",
+      "name": "Clinical Methodology Dossiers",
+      "description": "Retrieves transparent formula specs, quiz scoring logic across 52 assessments, and Vietnam salary or BHXH statutory calculations."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "mcpEndpoint": "https://healthvietnam.com/mcp",
+  "quickstartUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "createdAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z"
+}
