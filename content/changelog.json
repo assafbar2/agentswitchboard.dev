@@ -1,5 +1,12 @@
 [
   {
+    "action": "updated",
+    "slug": "taskade",
+    "name": "Taskade",
+    "note": "CLI install command added",
+    "date": "2026-12-23"
+  },
+  {
     "action": "added",
     "slug": "dash0",
     "name": "Dash0",
