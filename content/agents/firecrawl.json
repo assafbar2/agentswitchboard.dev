@@ -2,7 +2,7 @@
   "id": "3jCkyR94yJ4PsgFIuSB4ck",
   "name": "Firecrawl",
   "slug": "firecrawl",
-  "description": "Turn websites into LLM-ready data — crawl, scrape, and convert web pages to clean markdown for AI consumption.",
+  "description": "Search, scrape, crawl, and parse live web pages into clean Markdown or JSON, and query structured data providers in Firecrawl Alexandria via one API, MCP, or CLI.",
   "providerName": "Firecrawl",
   "providerUrl": "https://firecrawl.dev",
   "agentUrl": "https://docs.firecrawl.dev/",
@@ -13,9 +13,34 @@
   "tags": [
     "web-scraping",
     "crawling",
-    "data-extraction"
+    "web-search",
+    "data-extraction",
+    "document-parsing",
+    "structured-data",
+    "firecrawl-alexandria"
   ],
-  "skills": [],
+  "skills": [
+    {
+      "id": "web-search-and-scrape",
+      "name": "Search and Scrape",
+      "description": "Searches the live web and scrapes target pages into clean Markdown, HTML, links, or structured JSON over API, CLI, or hosted MCP."
+    },
+    {
+      "id": "crawl-and-map",
+      "name": "Crawl and Map",
+      "description": "Maps site URLs and crawls multi-page websites with path filters, depth controls, and clean Markdown output."
+    },
+    {
+      "id": "document-parsing",
+      "name": "Document Parsing",
+      "description": "Parses PDF, Word, spreadsheet, and HTML documents into clean Markdown, summaries, or schema-matched JSON."
+    },
+    {
+      "id": "firecrawl-alexandria",
+      "name": "Firecrawl Alexandria",
+      "description": "Queries typed, sourced records across company, finance, research, health, government, and public records data providers at https://alexandria.firecrawl.dev/."
+    }
+  ],
   "authType": "apiKey",
   "supportsStreaming": false,
   "supportsPushNotifications": false,
@@ -45,11 +70,12 @@
     "cli"
   ],
   "createdAt": "2026-03-22T09:53:05.646Z",
-  "updatedAt": "2026-11-28T15:52:16.217Z",
+  "updatedAt": "2026-12-23T11:00:00Z",
   "mcpEndpoint": "https://mcp.firecrawl.dev/v2/mcp",
   "install": {
     "type": "npm",
     "command": "npm install -g firecrawl-cli"
   },
-  "apiBaseUrl": "https://api.firecrawl.dev/v2"
+  "apiBaseUrl": "https://api.firecrawl.dev/v2",
+  "quickstartUrl": "https://docs.firecrawl.dev/quickstart"
 }
