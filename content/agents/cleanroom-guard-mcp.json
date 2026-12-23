@@ -1,0 +1,59 @@
+{
+  "id": "cleanroom-guard-mcp",
+  "name": "Cleanroom Guard MCP",
+  "slug": "cleanroom-guard-mcp",
+  "description": "Scan prompts, Git staged blobs, and Office (.xlsx/.docx/.pptx) internal XML archives offline for leaked secrets, PII, and prompt-injection payloads.",
+  "providerName": "Cleanroom Automated Studio",
+  "providerUrl": "https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/",
+  "agentUrl": "https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "dlp",
+    "secret-scanning",
+    "prompt-injection",
+    "pre-commit",
+    "office-xml",
+    "privacy",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "scan-prompt-injection",
+      "name": "Scan Prompt Injection",
+      "description": "Detects instruction-override, role-hijack, spoofed system tags, secret exfiltration, and wallet-drain coercion patterns."
+    },
+    {
+      "id": "scan-secrets-and-pii",
+      "name": "Scan Secrets and PII",
+      "description": "Finds API tokens, private PEM keys, emails, phone numbers, and custom forbidden literals with redacted output."
+    },
+    {
+      "id": "audit-office-archive",
+      "name": "Audit Office Archive",
+      "description": "Inspects XLSX, DOCX, PPTX, ODS, and ODT internal XML and relationship files for hidden PII and secret leaks."
+    },
+    {
+      "id": "audit-git-staged-index",
+      "name": "Audit Git Staged Index",
+      "description": "Runs fail-closed pre-commit scanning over every staged filename and exact Git index blob before pushing."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp#quick-start-zero-dependencies--python-310",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-23T21:35:00Z",
+  "updatedAt": "2026-12-23T21:35:00Z"
+}
