@@ -1,0 +1,59 @@
+{
+  "id": "tron-usdt-mcp",
+  "name": "Tron USDT MCP",
+  "slug": "tron-usdt-mcp",
+  "description": "Validate TRON Base58Check addresses offline and verify watch-only official USDT TRC20 payments and spoofed token risks via read-only TronGrid queries.",
+  "providerName": "TronOps Automated Studio",
+  "providerUrl": "https://yjb98hrh9b-eng.github.io/tron-usdt-mcp/",
+  "agentUrl": "https://github.com/yjb98hrh9b-eng/tron-usdt-mcp",
+  "categories": [
+    "finance",
+    "commerce-payments"
+  ],
+  "tags": [
+    "tron",
+    "trc20",
+    "usdt",
+    "payment-verification",
+    "watch-only",
+    "base58check",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "validate-tron-address",
+      "name": "Validate TRON Address",
+      "description": "Checks TRON Base58Check addresses offline using 0x41 version byte and double SHA-256 checksum verification."
+    },
+    {
+      "id": "verify-usdt-trc20-payment",
+      "name": "Verify USDT Payment",
+      "description": "Verifies a 64-hex TxID read-only via TronGrid strictly against the official Tether USD TRC20 contract."
+    },
+    {
+      "id": "list-recent-usdt-inflows",
+      "name": "List USDT Inflows",
+      "description": "Returns recent confirmed incoming official USDT TRC20 transfers for a watch-only TRON address."
+    },
+    {
+      "id": "audit-trc20-spoof-risk",
+      "name": "Audit Spoof Risk",
+      "description": "Scans recent incoming TRC20 transfers to flag fake lookalike USDT contracts and unsolicited dust tokens."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://github.com/yjb98hrh9b-eng/tron-usdt-mcp#quick-start-zero-dependencies--python-310",
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-23T21:35:00Z",
+  "updatedAt": "2026-12-23T21:35:00Z"
+}
