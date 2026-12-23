@@ -30,6 +30,10 @@
   "supportsStreaming": false,
   "supportsPushNotifications": false,
   "mcpEndpoint": "https://www.taskade.com/mcp",
+  "install": {
+    "type": "npm",
+    "command": "npx @taskade/cli plug"
+  },
   "status": "published",
   "featured": false,
   "verified": true,
@@ -41,7 +45,7 @@
     "cli"
   ],
   "createdAt": "2026-12-17T06:28:03.170Z",
-  "updatedAt": "2026-12-17T06:28:03.170Z",
+  "updatedAt": "2026-12-23T06:28:43.000Z",
   "openSource": true,
   "license": "MIT",
   "deployment": [
