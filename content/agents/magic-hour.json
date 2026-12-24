@@ -1,0 +1,70 @@
+{
+  "id": "magic-hour",
+  "name": "Magic Hour MCP and API",
+  "slug": "magic-hour",
+  "description": "Creates and edits videos, images and audio from AI agents and apps, through Magic Hour's hosted MCP server, REST API or CLI.",
+  "providerName": "Magic Hour",
+  "providerUrl": "https://magichour.ai",
+  "agentUrl": "https://magichour.ai/mcp",
+  "categories": [
+    "content-media"
+  ],
+  "tags": [
+    "video-generation",
+    "image-to-video",
+    "face-swap",
+    "lip-sync",
+    "video-translation",
+    "image-editing",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "image-to-video",
+      "name": "Image to Video",
+      "description": "Animates a still image into a video from a prompt, with a choice of model, resolution and length."
+    },
+    {
+      "id": "face-swap",
+      "name": "Face Swap",
+      "description": "Swaps a face in a video or photo, and can target one selected person when several faces appear."
+    },
+    {
+      "id": "lip-sync",
+      "name": "Lip Sync",
+      "description": "Syncs a speaker's mouth in an existing video to a new audio track and returns the finished video."
+    },
+    {
+      "id": "video-translation",
+      "name": "Video Translation",
+      "description": "Translates the speech in a video into another language and returns a dubbed version of the clip."
+    },
+    {
+      "id": "credit-estimates",
+      "name": "Credit Estimates",
+      "description": "Returns the credit cost of an image, video or audio request before anything is created or charged."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2026-12-24T19:50:02Z",
+  "updatedAt": "2026-12-24T19:50:02Z",
+  "mcpEndpoint": "https://mcp.magichour.ai/",
+  "quickstartUrl": "https://docs.magichour.ai/get-started/quick-start",
+  "apiBaseUrl": "https://api.magichour.ai",
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://magichour.ai/install.sh | sh"
+  }
+}
