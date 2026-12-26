@@ -1,0 +1,55 @@
+{
+  "id": "magentic-ui",
+  "name": "Magentic-UI",
+  "slug": "magentic-ui",
+  "description": "Run a human-in-the-loop web browsing and code-execution agent from Microsoft Research that plans, pauses for approval, and operates inside containers.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://github.com/microsoft/magentic-ui",
+  "categories": [
+    "browser-computer",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "browser-automation",
+    "computer-use",
+    "human-in-the-loop",
+    "docker",
+    "microsoft",
+    "multi-agent"
+  ],
+  "skills": [
+    {
+      "id": "browse-web-with-approval",
+      "name": "Browse Web With Approval",
+      "description": "Navigates websites, fills forms, and pauses for human confirmation before executing high-impact browser actions."
+    },
+    {
+      "id": "execute-sandboxed-tasks",
+      "name": "Execute Sandboxed Tasks",
+      "description": "Runs code and file analysis steps inside isolated Docker containers while coordinating web research subtasks."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

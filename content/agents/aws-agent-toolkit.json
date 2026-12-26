@@ -1,0 +1,49 @@
+{
+  "id": "aws-agent-toolkit",
+  "name": "AWS Agent Toolkit",
+  "slug": "aws-agent-toolkit",
+  "description": "Connect coding agents to AWS documentation, infrastructure workflows, and cloud services via official AWS-supported MCP servers, skills, and plugins.",
+  "providerName": "Amazon Web Services",
+  "providerUrl": "https://aws.amazon.com",
+  "agentUrl": "https://github.com/aws/agent-toolkit-for-aws",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "aws",
+    "mcp-server",
+    "cloud-infrastructure",
+    "coding-agent",
+    "claude-plugin",
+    "cursor-plugin"
+  ],
+  "skills": [
+    {
+      "id": "install-aws-agent-plugins",
+      "name": "Install AWS Agent Plugins",
+      "description": "Configures first-party AWS MCP servers and coding-agent plugins for cloud deployment, troubleshooting, and architecture."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

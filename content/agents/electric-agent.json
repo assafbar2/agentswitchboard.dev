@@ -1,0 +1,50 @@
+{
+  "id": "electric-agent",
+  "name": "Electric",
+  "slug": "electric-agent",
+  "description": "Sync Postgres state in real time to local-first apps and stateful AI agents with Neon open-source sync engine and agent platform.",
+  "providerName": "Neon",
+  "providerUrl": "https://neon.com",
+  "agentUrl": "https://github.com/neondatabase/electric",
+  "categories": [
+    "infrastructure",
+    "memory-state"
+  ],
+  "tags": [
+    "postgres",
+    "realtime-sync",
+    "agent-state",
+    "durable-execution",
+    "neon",
+    "local-first"
+  ],
+  "skills": [
+    {
+      "id": "stream-postgres-shapes",
+      "name": "Stream Postgres Shapes",
+      "description": "Delivers low-latency incremental updates from Postgres tables to distributed agent workers and reactive clients."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

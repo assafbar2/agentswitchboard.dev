@@ -41,11 +41,15 @@
     "cli"
   ],
   "createdAt": "2026-12-17T06:28:03.170Z",
-  "updatedAt": "2026-12-17T06:28:03.170Z",
+  "updatedAt": "2026-12-26T17:10:31.864Z",
   "openSource": true,
   "license": "MIT",
   "deployment": [
     "hosted",
     "local"
-  ]
+  ],
+  "install": {
+    "type": "npm",
+    "command": "npx @taskade/cli plug"
+  }
 }

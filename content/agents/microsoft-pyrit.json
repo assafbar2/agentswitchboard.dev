@@ -1,0 +1,55 @@
+{
+  "id": "microsoft-pyrit",
+  "name": "Microsoft PyRIT",
+  "slug": "microsoft-pyrit",
+  "description": "Automate multi-turn red-teaming and adversarial safety testing against generative AI models and agents with Microsoft Python Risk Identification Tool.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://microsoft.github.io/PyRIT/",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "red-teaming",
+    "adversarial-testing",
+    "prompt-injection",
+    "evals",
+    "safety-testing",
+    "microsoft"
+  ],
+  "skills": [
+    {
+      "id": "orchestrate-red-team-attacks",
+      "name": "Orchestrate Red Team Attacks",
+      "description": "Runs multi-turn adversarial conversations and prompt converters against target LLMs and agent endpoints."
+    },
+    {
+      "id": "score-risk-outcomes",
+      "name": "Score Risk Outcomes",
+      "description": "Classifies adversarial test responses with configurable LLM and rule-based scorers and records audit transcripts."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

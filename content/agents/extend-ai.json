@@ -5,7 +5,7 @@
   "description": "Parses, splits, classifies, and extracts structured data from complex PDFs and documents via Extend's hosted OAuth MCP server and REST API.",
   "providerName": "Extend",
   "providerUrl": "https://www.extend.ai",
-  "agentUrl": "https://www.extend.ai/mcp",
+  "agentUrl": "https://docs.extend.ai/mcp",
   "categories": [
     "data-analytics",
     "infrastructure"
@@ -38,7 +38,7 @@
     "api"
   ],
   "createdAt": "2026-12-17T06:28:03.180Z",
-  "updatedAt": "2026-12-17T06:28:03.180Z",
+  "updatedAt": "2026-12-26T17:10:33.617Z",
   "openSource": false,
   "deployment": [
     "hosted"

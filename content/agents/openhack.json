@@ -1,0 +1,48 @@
+{
+  "id": "openhack",
+  "name": "OpenHack",
+  "slug": "openhack",
+  "description": "Run autonomous open-source penetration testing against web apps, APIs, and infrastructure using a multi-step offensive security agent harness.",
+  "providerName": "OpenHack",
+  "providerUrl": "https://openhack.com/",
+  "agentUrl": "https://openhack.com/",
+  "categories": [
+    "security",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "pentest",
+    "security-scan",
+    "red-teaming",
+    "vulnerability",
+    "offensive-security",
+    "agent-harness"
+  ],
+  "skills": [
+    {
+      "id": "run-autonomous-pentest",
+      "name": "Run Autonomous Pentest",
+      "description": "Orchestrates reconnaissance, vulnerability discovery, and proof-of-concept verification against authorized targets."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

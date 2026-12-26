@@ -1,0 +1,53 @@
+{
+  "id": "mobile-agent-testers",
+  "name": "Mobile Agent Testers",
+  "slug": "mobile-agent-testers",
+  "description": "Test mobile apps in parallel across 20 virtual Android and iOS devices on GitHub Actions runners using AI testing agents that explore and replay flows.",
+  "providerName": "pierridotite",
+  "providerUrl": "https://github.com/pierridotite/mobile-agent-testers",
+  "agentUrl": "https://github.com/pierridotite/mobile-agent-testers",
+  "categories": [
+    "code-devtools",
+    "browser-computer"
+  ],
+  "tags": [
+    "mobile-testing",
+    "e2e-testing",
+    "qa-testing",
+    "android",
+    "ios",
+    "test-automation"
+  ],
+  "skills": [
+    {
+      "id": "explore-mobile-flows",
+      "name": "Explore Mobile Flows",
+      "description": "Navigates mobile application screens autonomously to discover crashes, UI regressions, and broken user journeys."
+    },
+    {
+      "id": "replay-compiled-tests",
+      "name": "Replay Compiled Tests",
+      "description": "Compiles explored agent sessions into deterministic regression suites executed across parallel CI runners."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "nvidia-noca",
+  "name": "NVIDIA NOCA",
+  "slug": "nvidia-noca",
+  "description": "Automate desktop GUI workflows and application tasks via NVIDIA Open Computer Agent, an open-source computer-use agent and CLI for real desktops.",
+  "providerName": "NVIDIA",
+  "providerUrl": "https://www.nvidia.com",
+  "agentUrl": "https://docs.nvidia.com/noca/docs/overview",
+  "categories": [
+    "browser-computer",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "computer-use",
+    "desktop-control",
+    "gui-agent",
+    "nvidia",
+    "cli",
+    "sandboxing"
+  ],
+  "skills": [
+    {
+      "id": "control-desktop-gui",
+      "name": "Control Desktop GUI",
+      "description": "Automates desktop mouse, keyboard, and shell workflows across real GUI applications from natural-language tasks."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

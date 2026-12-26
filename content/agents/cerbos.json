@@ -1,0 +1,55 @@
+{
+  "id": "cerbos",
+  "name": "Cerbos",
+  "slug": "cerbos",
+  "description": "Enforce fine-grained RBAC and ABAC authorization policies for AI agents, MCP tool calls, and A2A workflows via a stateless, low-latency policy decision point.",
+  "providerName": "Cerbos",
+  "providerUrl": "https://www.cerbos.dev",
+  "agentUrl": "https://www.cerbos.dev/ecosystem/mcp",
+  "categories": [
+    "agent-identity",
+    "security"
+  ],
+  "tags": [
+    "authorization",
+    "rbac",
+    "access-control",
+    "policy-enforcement",
+    "mcp-security",
+    "a2a"
+  ],
+  "skills": [
+    {
+      "id": "evaluate-tool-permissions",
+      "name": "Evaluate Tool Permissions",
+      "description": "Checks whether an agent principal is permitted to invoke a specific MCP tool or API action against versioned YAML policies."
+    },
+    {
+      "id": "audit-policy-decisions",
+      "name": "Audit Policy Decisions",
+      "description": "Logs structured allow and deny authorization decisions for compliance reviews and runtime agent governance."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "hosted",
+    "local"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

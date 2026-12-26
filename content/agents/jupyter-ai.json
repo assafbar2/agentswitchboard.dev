@@ -1,0 +1,49 @@
+{
+  "id": "jupyter-ai",
+  "name": "Jupyter AI",
+  "slug": "jupyter-ai",
+  "description": "Connect generative AI models and coding agents to JupyterLab notebooks via official magic commands, chat assistants, and local codebase context.",
+  "providerName": "Project Jupyter",
+  "providerUrl": "https://jupyter.org",
+  "agentUrl": "https://github.com/jupyterlab/jupyter-ai",
+  "categories": [
+    "data-analytics",
+    "code-devtools"
+  ],
+  "tags": [
+    "jupyter",
+    "notebooks",
+    "data-science",
+    "coding-assistant",
+    "python",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "generate-notebook-cells",
+      "name": "Generate Notebook Cells",
+      "description": "Creates, explains, and debugs executable Jupyter notebook code cells using configured LLM providers."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "BSD-3-Clause",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

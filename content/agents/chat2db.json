@@ -1,0 +1,53 @@
+{
+  "id": "chat2db",
+  "name": "Chat2DB",
+  "slug": "chat2db",
+  "description": "Query, inspect schemas, and generate SQL across MySQL, PostgreSQL, Oracle, and 20+ databases using Chat2DB desktop client and Apache-2.0 CLI/MCP server.",
+  "providerName": "OtterMind",
+  "providerUrl": "https://chat2db.ai/",
+  "agentUrl": "https://chat2db.ai/",
+  "categories": [
+    "data-analytics",
+    "code-devtools"
+  ],
+  "tags": [
+    "sql",
+    "database",
+    "postgres",
+    "mysql",
+    "mcp-server",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "query-sql-databases",
+      "name": "Query SQL Databases",
+      "description": "Executes SQL queries and natural-language data lookups across connected relational and analytical databases."
+    },
+    {
+      "id": "inspect-database-schemas",
+      "name": "Inspect Database Schemas",
+      "description": "Lists tables, columns, indexes, and foreign-key relationships over MCP so agents write accurate queries."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "openSource": false,
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

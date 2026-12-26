@@ -1,0 +1,48 @@
+{
+  "id": "microsoft-tokeneconomizer",
+  "name": "Microsoft TokenEconomizer",
+  "slug": "microsoft-tokeneconomizer",
+  "description": "Cut coding-agent token consumption and API spend using Microsoft experience-driven black-box cost control CLI and Claude Code plugin.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://github.com/microsoft/TokenEconomizer",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "token-cost",
+    "cost-tracking",
+    "context-compression",
+    "coding-agent",
+    "observability",
+    "microsoft"
+  ],
+  "skills": [
+    {
+      "id": "optimize-agent-tokens",
+      "name": "Optimize Agent Tokens",
+      "description": "Compresses redundant tool outputs and tunes coding-agent context windows to lower token cost without losing accuracy."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "magic-hour",
+  "name": "Magic Hour",
+  "slug": "magic-hour",
+  "description": "Generate AI videos, images, lip-sync clips, face swaps, and voiceovers programmatically using Magic Hour hosted 72-tool MCP server, REST API, and CLI.",
+  "providerName": "Magic Hour",
+  "providerUrl": "https://magichour.ai",
+  "agentUrl": "https://magichour.ai/mcp",
+  "categories": [
+    "content-media"
+  ],
+  "tags": [
+    "video-generation",
+    "image-generation",
+    "lip-sync",
+    "remote-mcp",
+    "media-api",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "generate-ai-video",
+      "name": "Generate AI Video",
+      "description": "Creates text-to-video, image-to-video, animation, and lip-sync media assets via Magic Hour MCP and REST endpoints."
+    },
+    {
+      "id": "transform-media-assets",
+      "name": "Transform Media Assets",
+      "description": "Runs upscaling, face swap, and audio-video editing jobs and polls render completion status."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "usage-based",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

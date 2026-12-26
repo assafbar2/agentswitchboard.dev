@@ -1,0 +1,54 @@
+{
+  "id": "google-colab-cli",
+  "name": "Google Colab CLI",
+  "slug": "google-colab-cli",
+  "description": "Provision Google Colab CPU, GPU, and TPU runtimes, sync remote files, and execute Python workloads directly from the terminal or coding agents.",
+  "providerName": "Google",
+  "providerUrl": "https://about.google",
+  "agentUrl": "https://github.com/googlecolab/google-colab-cli",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "google-colab",
+    "gpu-runtime",
+    "code-execution",
+    "sandbox",
+    "cli",
+    "notebooks"
+  ],
+  "skills": [
+    {
+      "id": "provision-colab-runtime",
+      "name": "Provision Colab Runtime",
+      "description": "Allocates managed Google Colab CPU, GPU, or TPU instances and runs local scripts remotely from the command line."
+    },
+    {
+      "id": "sync-runtime-files",
+      "name": "Sync Runtime Files",
+      "description": "Uploads datasets and retrieves generated artifacts between local workspaces and active Colab sessions."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

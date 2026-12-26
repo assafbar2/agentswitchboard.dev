@@ -1,0 +1,49 @@
+{
+  "id": "omega-agent",
+  "name": "Omega by Future AGI",
+  "slug": "omega-agent",
+  "description": "Build long-running, self-improving AI agents with persistent memory, automated trajectory optimization, and pluggable tool execution.",
+  "providerName": "Future AGI",
+  "providerUrl": "https://futureagi.com",
+  "agentUrl": "https://github.com/future-agi/omega",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "agent-framework",
+    "self-improving",
+    "durable-execution",
+    "multi-agent",
+    "agent-memory",
+    "evals"
+  ],
+  "skills": [
+    {
+      "id": "run-self-improving-agents",
+      "name": "Run Self-Improving Agents",
+      "description": "Executes long-horizon agent workflows that evaluate their own outputs and refine prompts and tool strategies over time."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

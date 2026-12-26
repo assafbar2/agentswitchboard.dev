@@ -1,0 +1,53 @@
+{
+  "id": "microsoft-entra-agent-id",
+  "name": "Microsoft Entra Agent ID",
+  "slug": "microsoft-entra-agent-id",
+  "description": "Manage enterprise AI agent identities, scoped OAuth 2.0 credentials, and MCP server access policies through Microsoft Entra and Microsoft Graph APIs.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://learn.microsoft.com/en-us/entra/agent-id/",
+  "categories": [
+    "agent-identity",
+    "security"
+  ],
+  "tags": [
+    "agent-identity",
+    "oauth",
+    "authorization",
+    "access-control",
+    "microsoft-entra",
+    "mcp-security"
+  ],
+  "skills": [
+    {
+      "id": "issue-agent-identities",
+      "name": "Issue Agent Identities",
+      "description": "Provisions dedicated Entra identities and scoped credentials for autonomous AI agents operating across enterprise apps."
+    },
+    {
+      "id": "enforce-mcp-oauth",
+      "name": "Enforce MCP OAuth",
+      "description": "Applies conditional access and OAuth 2.0 authorization policies to agent requests against MCP servers and Graph APIs."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "enterprise",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

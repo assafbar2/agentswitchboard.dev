@@ -25,5 +25,8 @@
   },
   "2026-10-31": {
     "intro": "Apple's Xcode MCP, Google's Android CLI and the Microsoft Copilot SDK headline the week, with Official MCP servers from Box, JFrog, New Relic and SAP."
+  },
+  "2026-12-26": {
+    "intro": "32 additions anchored by Agent Stack Layer 01 (Microsoft Entra Agent ID, Teleport, Cerbos, CyberArk, 1Password MCPs) and Layer 02 (Ragas, NVIDIA Garak, Giskard, Microsoft PyRIT, Inspect AI, OpenHack), plus NVIDIA NOCA, ClickStack, AWS Agent Toolkit, and 5 community updates."
   }
 }
