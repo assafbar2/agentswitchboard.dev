@@ -1,5 +1,29 @@
 [
   {
+    "slug": "production-agent-auth-and-evals",
+    "title": "Auth, Testing & Guardrails for Production Agents",
+    "promise": "Gate what your agents can touch with scoped identity, red-team them before launch, and evaluate every trajectory.",
+    "week": "2026-12-26",
+    "items": [
+      {
+        "slug": "teleport-mcp-access",
+        "why": "Proxy and audit every MCP server call with short-lived, identity-scoped cryptographic credentials."
+      },
+      {
+        "slug": "cerbos",
+        "why": "Enforce fine-grained RBAC and ABAC authorization policies before an agent executes sensitive actions."
+      },
+      {
+        "slug": "ragas",
+        "why": "Run automated evaluation metrics across RAG pipelines and multi-step agent trajectories before shipping."
+      },
+      {
+        "slug": "nvidia-garak",
+        "why": "Probe models and agents automatically for prompt injection, jailbreaks, and sensitive data leakage."
+      }
+    ]
+  },
+  {
     "slug": "modern-agent-communication-and-support",
     "title": "Modern Agent Communication and Support Stack",
     "promise": "Equip your agents with customer support autonomy, transactional email, B2B data, web proxies, and OTel observability.",

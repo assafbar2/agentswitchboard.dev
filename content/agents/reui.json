@@ -1,0 +1,48 @@
+{
+  "id": "reui",
+  "name": "ReUI",
+  "slug": "reui",
+  "description": "Search, preview, and install open-source React, Tailwind CSS, and Base UI components directly inside coding agents through ReUI hosted OAuth MCP server.",
+  "providerName": "KeenThemes",
+  "providerUrl": "https://reui.io",
+  "agentUrl": "https://reui.io/docs/mcp",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "react",
+    "tailwind",
+    "ui-components",
+    "frontend",
+    "remote-mcp",
+    "design-system"
+  ],
+  "skills": [
+    {
+      "id": "search-ui-components",
+      "name": "Search UI Components",
+      "description": "Searches production-ready React and Tailwind UI components, usage props, and installation recipes over MCP."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.reui.io",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

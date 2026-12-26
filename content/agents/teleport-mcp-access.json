@@ -1,0 +1,57 @@
+{
+  "id": "teleport-mcp-access",
+  "name": "Teleport",
+  "slug": "teleport-mcp-access",
+  "description": "Proxy and audit AI agent connections to MCP servers, databases, and Kubernetes clusters using short-lived, identity-scoped cryptographic certificates.",
+  "providerName": "Teleport",
+  "providerUrl": "https://goteleport.com",
+  "agentUrl": "https://goteleport.com/docs/enroll-resources/mcp-access/",
+  "categories": [
+    "agent-identity",
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "mcp-proxy",
+    "zero-trust",
+    "authorization",
+    "access-control",
+    "audit-logs",
+    "cryptographic-identity"
+  ],
+  "skills": [
+    {
+      "id": "proxy-mcp-servers",
+      "name": "Proxy MCP Servers",
+      "description": "Routes agent MCP calls through an identity-aware proxy enforcing RBAC rules and short-lived certificates."
+    },
+    {
+      "id": "record-agent-sessions",
+      "name": "Record Agent Sessions",
+      "description": "Captures tamper-evident audit logs of every tool invocation, database query, and infrastructure action executed by agents."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

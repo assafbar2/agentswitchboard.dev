@@ -1,0 +1,55 @@
+{
+  "id": "nvidia-garak",
+  "name": "NVIDIA Garak",
+  "slug": "nvidia-garak",
+  "description": "Probe LLMs and AI agents for prompt injection, jailbreaks, hallucination, and data leakage using NVIDIA automated open-source vulnerability scanning.",
+  "providerName": "NVIDIA",
+  "providerUrl": "https://www.nvidia.com",
+  "agentUrl": "https://github.com/NVIDIA/garak",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "red-teaming",
+    "prompt-injection",
+    "jailbreak",
+    "evals",
+    "vulnerability",
+    "llm-security"
+  ],
+  "skills": [
+    {
+      "id": "run-red-team-probes",
+      "name": "Run Red Team Probes",
+      "description": "Executes curated adversarial probe suites against model endpoints to detect jailbreaks, toxicity, and prompt injection."
+    },
+    {
+      "id": "report-security-findings",
+      "name": "Report Security Findings",
+      "description": "Grades model responses with automated detectors and outputs structured vulnerability reports for CI gating."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

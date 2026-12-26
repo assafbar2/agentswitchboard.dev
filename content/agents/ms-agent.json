@@ -1,0 +1,49 @@
+{
+  "id": "ms-agent",
+  "name": "MS-Agent",
+  "slug": "ms-agent",
+  "description": "Build and execute lightweight multi-step AI agents with tool calling, MCP integration, and code-execution workflows via ModelScope open-source framework.",
+  "providerName": "ModelScope",
+  "providerUrl": "https://modelscope.cn",
+  "agentUrl": "https://github.com/modelscope/ms-agent",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "agent-framework",
+    "multi-agent",
+    "mcp-client",
+    "workflow-automation",
+    "python",
+    "modelscope"
+  ],
+  "skills": [
+    {
+      "id": "orchestrate-agent-workflows",
+      "name": "Orchestrate Agent Workflows",
+      "description": "Chains reasoning steps, external MCP tools, and multi-agent handoffs from declarative YAML or Python configs."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

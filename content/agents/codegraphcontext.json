@@ -1,0 +1,53 @@
+{
+  "id": "codegraphcontext",
+  "name": "CodeGraphContext",
+  "slug": "codegraphcontext",
+  "description": "Index local code repositories into a queryable dependency and call graph exposed over MCP and CLI so coding agents navigate large codebases accurately.",
+  "providerName": "CodeGraphContext",
+  "providerUrl": "https://cgc.codes/",
+  "agentUrl": "https://cgc.codes/",
+  "categories": [
+    "code-devtools",
+    "memory-state"
+  ],
+  "tags": [
+    "codebase-context",
+    "knowledge-graph",
+    "mcp-server",
+    "code-search",
+    "ast",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "index-code-graph",
+      "name": "Index Code Graph",
+      "description": "Indexes repository symbols, call chains, and imports into a local graph database for structural code navigation."
+    },
+    {
+      "id": "query-symbol-references",
+      "name": "Query Symbol References",
+      "description": "Searches callers, callees, and symbol impact across repositories over MCP without dumping full files into context."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

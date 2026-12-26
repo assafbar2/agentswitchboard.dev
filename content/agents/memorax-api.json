@@ -1,0 +1,51 @@
+{
+  "id": "memorax-api",
+  "name": "MemoraX API",
+  "slug": "memorax-api",
+  "description": "Store, retrieve, and evolve persistent long-term user and session memory for AI agents via MemoraX low-latency REST memory infrastructure.",
+  "providerName": "MemoraX AI",
+  "providerUrl": "https://www.memoraxai.com",
+  "agentUrl": "https://www.memoraxai.com/developer/",
+  "categories": [
+    "memory-state",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-memory",
+    "long-term-memory",
+    "persistent-memory",
+    "context-management",
+    "memory-api",
+    "rag"
+  ],
+  "skills": [
+    {
+      "id": "store-agent-memories",
+      "name": "Store Agent Memories",
+      "description": "Ingests conversation turns and extracts structured long-term memories indexed per user and agent session."
+    },
+    {
+      "id": "recall-session-context",
+      "name": "Recall Session Context",
+      "description": "Retrieves relevant historical facts and preferences to ground agent responses across multi-session workflows."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "usage-based",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

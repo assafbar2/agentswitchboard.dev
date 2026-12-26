@@ -1,0 +1,48 @@
+{
+  "id": "firecrawl-alexandria",
+  "name": "Firecrawl Alexandria",
+  "slug": "firecrawl-alexandria",
+  "description": "Query 550+ structured third-party data providers—including LinkedIn, Crunchbase, and e-commerce catalogs—through one unified Firecrawl API, CLI, and MCP layer.",
+  "providerName": "Firecrawl",
+  "providerUrl": "https://www.firecrawl.dev",
+  "agentUrl": "https://alexandria.firecrawl.dev/",
+  "categories": [
+    "data-analytics",
+    "research"
+  ],
+  "tags": [
+    "data-providers",
+    "web-data",
+    "enrichment",
+    "remote-mcp",
+    "firecrawl",
+    "structured-data"
+  ],
+  "skills": [
+    {
+      "id": "query-data-providers",
+      "name": "Query Data Providers",
+      "description": "Fetches structured company, web, and marketplace records from 550+ external data APIs through one Firecrawl interface."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "usage-based",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

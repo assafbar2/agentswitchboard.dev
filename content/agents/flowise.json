@@ -49,7 +49,7 @@
   "supportsStreaming": true,
   "supportsPushNotifications": false,
   "quickstartUrl": "https://docs.flowiseai.com/api-reference",
-  "status": "published",
+  "status": "archived",
   "featured": false,
   "verified": true,
   "official": true,
@@ -59,5 +59,7 @@
     "api"
   ],
   "createdAt": "2026-04-13T21:38:25.053Z",
-  "updatedAt": "2026-11-02T07:34:56.527Z"
+  "updatedAt": "2026-12-26T17:10:38.274Z",
+  "lifecycle": "deprecated",
+  "lifecycleNote": "FlowiseAI/Flowise archived upstream (see discussion #6727) and flowiseai.com domain is offline."
 }

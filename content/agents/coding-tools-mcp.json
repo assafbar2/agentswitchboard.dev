@@ -1,0 +1,47 @@
+{
+  "id": "coding-tools-mcp",
+  "name": "Coding Tools MCP",
+  "slug": "coding-tools-mcp",
+  "description": "Give AI agents 18 workspace-confined file editing, AST symbol search, shell execution, and diff tools via a lightweight open-source local MCP server.",
+  "providerName": "xyTom",
+  "providerUrl": "https://github.com/xyTom/coding-tools-mcp",
+  "agentUrl": "https://github.com/xyTom/coding-tools-mcp",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "coding-tools",
+    "mcp-server",
+    "file-editing",
+    "code-search",
+    "workspace-sandbox",
+    "developer-tools"
+  ],
+  "skills": [
+    {
+      "id": "edit-workspace-files",
+      "name": "Edit Workspace Files",
+      "description": "Applies targeted line patches, directory reads, and regex searches confined strictly to the configured project root."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

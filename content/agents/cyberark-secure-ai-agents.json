@@ -1,0 +1,54 @@
+{
+  "id": "cyberark-secure-ai-agents",
+  "name": "CyberArk Secure AI Agents",
+  "slug": "cyberark-secure-ai-agents",
+  "description": "Secure enterprise AI agents with SPIFFE cryptographic identities, vaulted secrets, and an OAuth 2.1 Identity Broker governing MCP server tool access.",
+  "providerName": "CyberArk",
+  "providerUrl": "https://www.cyberark.com",
+  "agentUrl": "https://docs.cyberark.com/manage/latest/en/secureai/secureaimcpintro/",
+  "categories": [
+    "agent-identity",
+    "security"
+  ],
+  "tags": [
+    "agent-identity",
+    "oauth",
+    "mcp-security",
+    "secret-vault",
+    "zero-trust",
+    "authorization"
+  ],
+  "skills": [
+    {
+      "id": "broker-mcp-oauth",
+      "name": "Broker MCP OAuth",
+      "description": "Mediates OAuth 2.1 token exchange and just-in-time credential injection between AI agents and protected MCP servers."
+    },
+    {
+      "id": "govern-agent-privileges",
+      "name": "Govern Agent Privileges",
+      "description": "Discovers autonomous agent workloads and enforces least-privilege access policies across enterprise APIs and secrets."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "enterprise",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "serval-mcp",
+  "name": "Serval MCP",
+  "slug": "serval-mcp",
+  "description": "Automate enterprise IT helpdesk tickets, access approvals, and identity workflows from AI assistants via Serval hosted OAuth 2.1 Streamable HTTP MCP server.",
+  "providerName": "Serval",
+  "providerUrl": "https://www.serval.com",
+  "agentUrl": "https://docs.serval.com/sections/api-reference/mcp-server",
+  "categories": [
+    "infrastructure",
+    "orchestration"
+  ],
+  "tags": [
+    "it-automation",
+    "helpdesk",
+    "access-approvals",
+    "remote-mcp",
+    "oauth",
+    "workflow-automation"
+  ],
+  "skills": [
+    {
+      "id": "triage-it-tickets",
+      "name": "Triage IT Tickets",
+      "description": "Creates, updates, and resolves enterprise IT support requests and access approvals over Serval MCP."
+    },
+    {
+      "id": "trigger-it-workflows",
+      "name": "Trigger IT Workflows",
+      "description": "Runs governed employee onboarding, app provisioning, and escalation playbooks via OAuth-authenticated MCP tools."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://public.api.serval.com/mcp/",
+  "pricing": "enterprise",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

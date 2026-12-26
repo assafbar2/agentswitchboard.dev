@@ -1,0 +1,53 @@
+{
+  "id": "ragas",
+  "name": "Ragas",
+  "slug": "ragas",
+  "description": "Evaluate RAG pipelines and multi-step AI agent workflows with automated faithfulness, tool-call accuracy, and synthetic test-set generation metrics.",
+  "providerName": "Vibrant Labs",
+  "providerUrl": "https://www.ragas.io",
+  "agentUrl": "https://docs.ragas.io",
+  "categories": [
+    "code-devtools",
+    "data-analytics"
+  ],
+  "tags": [
+    "evals",
+    "rag-evaluation",
+    "agent-testing",
+    "benchmarks",
+    "graders",
+    "regression-testing"
+  ],
+  "skills": [
+    {
+      "id": "score-agent-trajectories",
+      "name": "Score Agent Trajectories",
+      "description": "Evaluates tool-call accuracy, goal completion, and response faithfulness across recorded agent execution traces."
+    },
+    {
+      "id": "generate-eval-datasets",
+      "name": "Generate Eval Datasets",
+      "description": "Synthesizes realistic multi-hop test cases and ground-truth questions from documentation for continuous regression testing."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "clickhouse-clickstack",
+  "name": "ClickStack",
+  "slug": "clickhouse-clickstack",
+  "description": "Ingest, query, and alert on OpenTelemetry traces, logs, metrics, and session replays at scale with ClickHouse open-source observability stack.",
+  "providerName": "ClickHouse",
+  "providerUrl": "https://clickhouse.com",
+  "agentUrl": "https://clickhouse.com/clickstack",
+  "categories": [
+    "infrastructure",
+    "data-analytics"
+  ],
+  "tags": [
+    "observability",
+    "opentelemetry",
+    "tracing",
+    "monitoring",
+    "session-replay",
+    "clickhouse"
+  ],
+  "skills": [
+    {
+      "id": "query-otel-traces",
+      "name": "Query OTel Traces",
+      "description": "Searches high-cardinality OpenTelemetry spans, structured logs, and latency metrics stored in ClickHouse."
+    },
+    {
+      "id": "diagnose-production-errors",
+      "name": "Diagnose Production Errors",
+      "description": "Correlates trace anomalies, error spikes, and session replays to isolate production incidents."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "self-hosted",
+    "hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

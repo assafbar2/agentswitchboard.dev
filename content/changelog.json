@@ -1,5 +1,252 @@
 [
   {
+    "action": "removed",
+    "slug": "flowise",
+    "name": "Flowise",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "updated",
+    "slug": "flowise",
+    "name": "Flowise",
+    "note": "lifecycleNote updated",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "updated",
+    "slug": "flowise",
+    "name": "Flowise",
+    "note": "lifecycle updated",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "updated",
+    "slug": "prest",
+    "name": "pREST",
+    "note": "providerUrl updated",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "updated",
+    "slug": "openworker",
+    "name": "OpenWorker",
+    "note": "providerUrl updated",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "updated",
+    "slug": "extend-ai",
+    "name": "Extend",
+    "note": "agentUrl updated",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "updated",
+    "slug": "firecrawl",
+    "name": "Firecrawl",
+    "note": "quickstartUrl updated",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "updated",
+    "slug": "taskade",
+    "name": "Taskade",
+    "note": "install updated",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "memorax-api",
+    "name": "MemoraX API",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "magic-hour",
+    "name": "Magic Hour",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "firecrawl-alexandria",
+    "name": "Firecrawl Alexandria",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "coding-tools-mcp",
+    "name": "Coding Tools MCP",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "reui",
+    "name": "ReUI",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "chat2db",
+    "name": "Chat2DB",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "bolna",
+    "name": "Bolna",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "serval-mcp",
+    "name": "Serval MCP",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "ms-agent",
+    "name": "MS-Agent",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "jupyter-ai",
+    "name": "Jupyter AI",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "codegraphcontext",
+    "name": "CodeGraphContext",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "omega-agent",
+    "name": "Omega by Future AGI",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "aws-agent-toolkit",
+    "name": "AWS Agent Toolkit",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "google-colab-cli",
+    "name": "Google Colab CLI",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "electric-agent",
+    "name": "Electric",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-tokeneconomizer",
+    "name": "Microsoft TokenEconomizer",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "magentic-ui",
+    "name": "Magentic-UI",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "clickhouse-clickstack",
+    "name": "ClickStack",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "nvidia-noca",
+    "name": "NVIDIA NOCA",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "inspect-ai",
+    "name": "Inspect AI",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "mobile-agent-testers",
+    "name": "Mobile Agent Testers",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-pyrit",
+    "name": "Microsoft PyRIT",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "openhack",
+    "name": "OpenHack",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "giskard",
+    "name": "Giskard",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "nvidia-garak",
+    "name": "NVIDIA Garak",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "ragas",
+    "name": "Ragas",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "1password-saas-manager-mcp",
+    "name": "1Password SaaS Manager MCP Server",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "1password-device-trust-mcp",
+    "name": "1Password Device Trust MCP Server",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "cyberark-secure-ai-agents",
+    "name": "CyberArk Secure AI Agents",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "cerbos",
+    "name": "Cerbos",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "teleport-mcp-access",
+    "name": "Teleport",
+    "date": "2026-12-26"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-entra-agent-id",
+    "name": "Microsoft Entra Agent ID",
+    "date": "2026-12-26"
+  },
+  {
     "action": "added",
     "slug": "dash0",
     "name": "Dash0",

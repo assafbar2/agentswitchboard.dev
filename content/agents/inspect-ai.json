@@ -1,0 +1,54 @@
+{
+  "id": "inspect-ai",
+  "name": "Inspect AI",
+  "slug": "inspect-ai",
+  "description": "Run reproducible agentic benchmarks, tool-use evaluations, and sandboxed safety graders with the UK AI Security Institute open-source eval framework.",
+  "providerName": "UK AI Security Institute",
+  "providerUrl": "https://inspect.aisi.org.uk/",
+  "agentUrl": "https://inspect.aisi.org.uk/",
+  "categories": [
+    "code-devtools",
+    "research"
+  ],
+  "tags": [
+    "evals",
+    "benchmarks",
+    "graders",
+    "agent-testing",
+    "sandboxing",
+    "safety-testing"
+  ],
+  "skills": [
+    {
+      "id": "run-agent-benchmarks",
+      "name": "Run Agent Benchmarks",
+      "description": "Executes multi-step agent evaluations inside isolated Docker sandboxes with deterministic tool and code graders."
+    },
+    {
+      "id": "inspect-eval-logs",
+      "name": "Inspect Eval Logs",
+      "description": "Captures complete tool transcripts, token usage, and scorer breakdowns for cross-model evaluation comparisons."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

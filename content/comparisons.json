@@ -1,6 +1,14 @@
 [
   {
     "items": [
+      "ragas",
+      "giskard",
+      "inspect-ai"
+    ],
+    "intro": "Three open-source evaluation frameworks for testing AI agents and LLM pipelines — comparing Ragas, Giskard, and UK AISI Inspect AI across auth, access methods, and documented capabilities."
+  },
+  {
+    "items": [
       "github-copilot-cli",
       "claude-code",
       "codex-cli"

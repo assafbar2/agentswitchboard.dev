@@ -1,0 +1,55 @@
+{
+  "id": "bolna",
+  "name": "Bolna",
+  "slug": "bolna",
+  "description": "Create and run inbound and outbound AI voice calling agents, place phone calls, and retrieve transcripts via Bolna hosted MCP server, REST API, and CLI.",
+  "providerName": "Bolna",
+  "providerUrl": "https://www.bolna.ai",
+  "agentUrl": "https://www.bolna.ai/mcp",
+  "categories": [
+    "voice-messaging",
+    "orchestration"
+  ],
+  "tags": [
+    "voice-agent",
+    "phone-agent",
+    "telephony",
+    "remote-mcp",
+    "outbound-calls",
+    "transcripts"
+  ],
+  "skills": [
+    {
+      "id": "place-voice-calls",
+      "name": "Place Voice Calls",
+      "description": "Initiates automated outbound phone calls and manages live voice AI agents via hosted MCP and REST endpoints."
+    },
+    {
+      "id": "read-call-transcripts",
+      "name": "Read Call Transcripts",
+      "description": "Fetches structured transcripts, call outcomes, and latency metrics from completed voice agent sessions."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.bolna.ai/api/mcp",
+  "pricing": "usage-based",
+  "openSource": false,
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}

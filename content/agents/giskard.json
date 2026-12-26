@@ -1,0 +1,54 @@
+{
+  "id": "giskard",
+  "name": "Giskard",
+  "slug": "giskard",
+  "description": "Scan and test LLM applications and RAG agents for hallucinations, prompt injection, bias, and robustness regressions via automated Python and CLI suites.",
+  "providerName": "Giskard",
+  "providerUrl": "https://www.giskard.ai",
+  "agentUrl": "https://docs.giskard.ai",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "evals",
+    "red-teaming",
+    "agent-testing",
+    "hallucination",
+    "qa-testing",
+    "regression-testing"
+  ],
+  "skills": [
+    {
+      "id": "scan-llm-vulnerabilities",
+      "name": "Scan LLM Vulnerabilities",
+      "description": "Detects prompt injection, sensitive data disclosure, stereotypes, and hallucination failures across LLM agents."
+    },
+    {
+      "id": "run-regression-tests",
+      "name": "Run Regression Tests",
+      "description": "Generates domain-specific test suites and verifies agent quality thresholds automatically in CI pipelines."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2026-12-26T17:10:00.000Z",
+  "updatedAt": "2026-12-26T17:10:00.000Z"
+}
