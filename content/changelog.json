@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "shuka-price",
+    "name": "shuka-price",
+    "date": "2026-12-29"
+  },
+  {
     "action": "removed",
     "slug": "flowise",
     "name": "Flowise",
