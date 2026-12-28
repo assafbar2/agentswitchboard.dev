@@ -1,0 +1,58 @@
+{
+  "id": "upwatchly",
+  "name": "Upwatchly",
+  "slug": "upwatchly",
+  "description": "Lets developers check website and API uptime, investigate incidents and schedule maintenance windows from an AI assistant or a deployment script.",
+  "providerName": "Upwatchly",
+  "providerUrl": "https://upwatchly.com/",
+  "agentUrl": "https://upwatchly.com/mcp/",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "uptime-monitoring",
+    "incident-response",
+    "status-pages",
+    "keyword-monitoring",
+    "maintenance-windows",
+    "cron-monitoring"
+  ],
+  "skills": [
+    {
+      "id": "monitor-history",
+      "name": "Monitor History",
+      "description": "Read recent check results and response times to find when a website or API started failing."
+    },
+    {
+      "id": "incident-review",
+      "name": "Incident Review",
+      "description": "Look up open incidents and review the affected monitors before posting an update to customers."
+    },
+    {
+      "id": "uptime-checks",
+      "name": "Uptime Checks",
+      "description": "Create an HTTP check for a website or API and choose how often the service should test it."
+    },
+    {
+      "id": "schedule-maintenance",
+      "name": "Schedule Maintenance",
+      "description": "Schedule a maintenance window so planned downtime during a deployment does not trigger unnecessary alerts."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2026-12-28T14:41:27.271Z",
+  "updatedAt": "2026-12-28T14:41:27.271Z",
+  "mcpEndpoint": "https://mcp.upwatchly.com/mcp"
+}

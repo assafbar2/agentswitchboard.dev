@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "upwatchly",
+    "name": "Upwatchly",
+    "date": "2026-12-28"
+  },
+  {
     "action": "removed",
     "slug": "flowise",
     "name": "Flowise",
