@@ -7,8 +7,20 @@ import { NextResponse, type NextRequest } from 'next/server';
  * URL before anything is drawn, so each card has one cache entry and junk
  * queries never reach the renderer.
  */
+function publicOrigin(request: NextRequest): string {
+  const host =
+    request.headers.get('x-forwarded-host')?.split(',')[0]?.trim() ||
+    request.headers.get('host')?.trim();
+  const proto =
+    request.headers.get('x-forwarded-proto')?.split(',')[0]?.trim() ||
+    request.nextUrl.protocol.replace(/:$/, '') ||
+    'https';
+  if (host) return `${proto}://${host}`;
+  return request.nextUrl.origin;
+}
+
 export function redirectToCanonicalCard(request: NextRequest, canonical: string): Response | null {
-  const target = new URL(canonical, request.url);
+  const target = new URL(canonical, publicOrigin(request));
   // Compared decoded and in order: the platform may re-encode a value (a comma
   // as %2C), which is the same card, while another key or order is not.
   const same =

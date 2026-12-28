@@ -79,6 +79,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const umamiWebsiteId = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
+  const cfBeaconToken = process.env.NEXT_PUBLIC_CF_BEACON_TOKEN;
+  const vercelAnalyticsEnabled = Boolean(process.env.VERCEL);
 
   return (
     <html
@@ -104,13 +106,20 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col antialiased">
         {/* First: React runs earlier siblings' effects first, and track() drops events sent before this sets up its queue. */}
-        <SiteAnalytics />
+        <SiteAnalytics enabled={vercelAnalyticsEnabled} />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
         <CompareTray />
         <MyStackClient />
         <WebMcp />
+        {cfBeaconToken ? (
+          <Script
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: cfBeaconToken })}
+            strategy="afterInteractive"
+          />
+        ) : null}
         {umamiWebsiteId ? (
           <Script
             src="https://cloud.umami.is/script.js"

@@ -61,12 +61,17 @@ function header(headers: HeaderSource, name: string): string | undefined {
 }
 
 /**
- * The caller's IP as Vercel reports it. Vercel overwrites x-forwarded-for
- * with the real client address, so its first entry is trustworthy there.
- * Assistant platforms (Grok, Claude, ChatGPT) call from their own servers,
- * so one IP can stand for many of their users.
+ * The caller's IP as reported by the hosting proxy. Behind Cloudflare on Cloud
+ * Run, `cf-connecting-ip` carries the true client IP (falling back to the first
+ * `x-forwarded-for` entry, which Vercel overwrites directly). Assistant
+ * platforms (Grok, Claude, ChatGPT) call from their own servers, so one IP can
+ * stand for many of their users.
  */
 export function clientIp(headers: HeaderSource): string {
+  if (process.env.K_SERVICE) {
+    const cfIp = header(headers, 'cf-connecting-ip')?.trim();
+    if (cfIp) return cfIp;
+  }
   const forwarded = header(headers, 'x-forwarded-for')?.split(',')[0]?.trim();
   return forwarded || header(headers, 'x-real-ip')?.trim() || 'unknown';
 }

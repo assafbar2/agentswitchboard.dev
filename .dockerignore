@@ -1,7 +1,12 @@
-node_modules
-.next
 .git
+.github
+.next
 .vercel
-*.log
+node_modules
+coverage
+e2e
+playwright-report
+test-results
 .env*
-tsconfig.tsbuildinfo
+*.log
+*.tsbuildinfo

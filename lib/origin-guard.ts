@@ -15,7 +15,7 @@ function allowedOriginHost(originUrl: URL, reqUrl: URL | null): boolean {
 
   const host = originUrl.hostname.toLowerCase();
   if (originUrl.protocol === 'https:' && ALLOWED_PROD_HOSTS.has(host)) return true;
-  if (!process.env.VERCEL && LOCAL_HOSTS.has(host)) return true;
+  if (!process.env.VERCEL && !process.env.K_SERVICE && LOCAL_HOSTS.has(host)) return true;
   return false;
 }
 
