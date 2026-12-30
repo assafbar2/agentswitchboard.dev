@@ -18,7 +18,6 @@
     "@mcp-b/webmcp-polyfill": "^5.0.1",
     "@modelcontextprotocol/sdk": "^1.26.0",
     "@sentry/nextjs": "^10.65.0",
-    "@vercel/analytics": "^2.0.1",
     "lucide-react": "^0.577.0",
     "mcp-handler": "^1.1.0",
     "next": "16.2.0",

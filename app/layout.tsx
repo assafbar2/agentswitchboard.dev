@@ -5,7 +5,6 @@ import { CompareTray } from '@/components/CompareTray';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { MyStackClient } from '@/components/MyStackClient';
-import { SiteAnalytics } from '@/components/SiteAnalytics';
 import { WebMcp } from '@/components/WebMcp';
 import { getAllCategories, getEveryAgent } from '@/lib/catalog';
 import { siteCard, siteCardImage } from '@/lib/share-cards';
@@ -80,7 +79,6 @@ export default function RootLayout({
 }>) {
   const umamiWebsiteId = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
   const cfBeaconToken = process.env.NEXT_PUBLIC_CF_BEACON_TOKEN;
-  const vercelAnalyticsEnabled = Boolean(process.env.VERCEL);
 
   return (
     <html
@@ -105,8 +103,6 @@ export default function RootLayout({
         <meta name="ai-agent-instructions" content={AGENT_INSTRUCTIONS} />
       </head>
       <body className="min-h-full flex flex-col antialiased">
-        {/* First: React runs earlier siblings' effects first, and track() drops events sent before this sets up its queue. */}
-        <SiteAnalytics enabled={vercelAnalyticsEnabled} />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

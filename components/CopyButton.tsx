@@ -10,8 +10,8 @@
  */
 
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { track } from '@vercel/analytics';
 import { Check, Copy } from 'lucide-react';
+import { count } from '@/lib/analytics';
 
 const CONFIRM_MS = 2000;
 
@@ -46,11 +46,7 @@ export function CopyButton({
     try {
       await navigator.clipboard.writeText(text);
       setState('copied');
-      try {
-        track(event, data);
-      } catch {
-        // The text is already copied.
-      }
+      count(event, data);
     } catch {
       setState('failed');
     }

@@ -7,24 +7,12 @@ import {
 } from 'next/experimental/testing/server';
 import {
   EDGE_LOGGED_HEADER,
-  MAX_EVENT_VALUE_LENGTH,
   bucketClient,
   logConsumer,
   surfaceFor,
   type ClientBucket,
 } from '@/lib/log';
 import { config as proxyConfig, proxy } from '@/proxy';
-
-const mocks = vi.hoisted(() => ({
-  track: vi.fn(),
-  after: vi.fn(),
-}));
-
-vi.mock('@vercel/analytics/server', () => ({ track: mocks.track }));
-vi.mock('next/server', async (importOriginal) => ({
-  ...(await importOriginal<typeof import('next/server')>()),
-  after: mocks.after,
-}));
 
 const UA = {
   claudeUser: 'Claude-User (claude-code/1.0.83; +https://support.anthropic.com/)',
@@ -110,21 +98,7 @@ describe('surfaceFor', () => {
   });
 });
 
-type AfterTask = () => Promise<unknown> | unknown;
-let afterTasks: AfterTask[] = [];
 let logSpy: MockInstance<typeof console.log>;
-
-/** Runs what after() was given, as Next does once the response is sent. */
-async function runAfterTasks(): Promise<void> {
-  const tasks = afterTasks;
-  afterTasks = [];
-  for (const task of tasks) await task();
-}
-
-/** Lets fire-and-forget promises settle and any unhandled rejection surface. */
-function flush(): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, 0));
-}
 
 function consumerLines(): Record<string, unknown>[] {
   return logSpy.mock.calls
@@ -143,13 +117,6 @@ function request(headers: Record<string, string> = {}, url = 'https://agentswitc
 }
 
 beforeEach(() => {
-  afterTasks = [];
-  vi.stubEnv('VERCEL_URL', 'agentswitchboard-test.vercel.app');
-  vi.stubEnv('VERCEL_WEB_ANALYTICS_ENDPOINT', '');
-  mocks.track.mockReset().mockResolvedValue(undefined);
-  mocks.after.mockReset().mockImplementation((task: AfterTask) => {
-    afterTasks.push(task);
-  });
   logSpy = vi.spyOn(console, 'log').mockImplementation(() => {});
 });
 
@@ -183,136 +150,40 @@ describe('logConsumer', () => {
     ]);
   });
 
-  it('sends agent_call from after(), with the request headers but no cookies', async () => {
-    logConsumer(
-      '/api/mcp',
-      request({
-        'user-agent': UA.cursor,
-        'x-forwarded-for': '203.0.113.7',
-        cookie: 'session=secret',
-        authorization: 'Bearer secret',
-      }),
-      { method: 'tools/call', tool: 'search_agents' }
-    );
-
-    // Nothing is sent before the response.
-    expect(mocks.after).toHaveBeenCalledTimes(1);
-    expect(mocks.track).not.toHaveBeenCalled();
-
-    await runAfterTasks();
-
-    expect(mocks.track).toHaveBeenCalledTimes(1);
-    expect(mocks.track).toHaveBeenCalledWith(
-      'agent_call',
-      { client: 'cursor', call: 'search_agents' },
-      { headers: { 'user-agent': UA.cursor, 'x-forwarded-for': '203.0.113.7' } }
-    );
-  });
-
-  it('sends MCP events for tool calls only, and the route for REST calls', async () => {
+  it('logs MCP session methods and REST calls as structured JSON lines', () => {
     logConsumer('/api/mcp', request({ 'user-agent': UA.node }), { method: 'initialize' });
     logConsumer('/api/mcp', request({ 'user-agent': UA.node }), { method: 'notifications/initialized' });
     logConsumer('/api/mcp', request({ 'user-agent': UA.node }), { method: 'tools/list' });
     logConsumer('/api/agents', request({ 'user-agent': UA.curl }), { q: 'postgres' });
-    await runAfterTasks();
 
-    // Every request is still logged; only the tool-less MCP plumbing skips the event.
     expect(consumerLines()).toHaveLength(4);
-    expect(mocks.track.mock.calls.map(([, props]) => props)).toEqual([{ client: 'curl', call: '/api/agents' }]);
   });
 
-  it('logs rate-limited calls but sends no event for them', async () => {
+  it('logs rate-limited calls', () => {
     logConsumer('/api/mcp', request({ 'user-agent': UA.node }), { method: 'rate_limited' });
-    await runAfterTasks();
     expect(consumerLines()).toMatchObject([{ route: '/api/mcp', method: 'rate_limited' }]);
-    expect(mocks.track).not.toHaveBeenCalled();
   });
 
-  it('logs crawler reads but sends no event for them', async () => {
+  it('logs crawler reads with client "crawler"', () => {
     logConsumer('/api/agents', request({ 'user-agent': UA.claudeBot }));
-    await runAfterTasks();
     expect(consumerLines()).toMatchObject([{ route: '/api/agents', client: 'crawler' }]);
-    expect(mocks.track).not.toHaveBeenCalled();
   });
 
-  it('marks our own test traffic in the log and sends no event for it', async () => {
+  it('marks our own test traffic in the log', () => {
     logConsumer('/api/mcp', request({ 'user-agent': 'Mozilla/5.0 asb-e2e (live smoke tests)' }), { method: 'tools/list' });
     logConsumer('/api/agents', request({ 'user-agent': UA.curl, 'x-asb-e2e': '1' }));
-    await runAfterTasks();
     expect(consumerLines()).toMatchObject([{ test: true }, { test: true }]);
-    expect(mocks.track).not.toHaveBeenCalled();
   });
 
-  it('keeps every event value within the 255-character limit, with at most 2 properties', async () => {
-    logConsumer('/api/mcp/' + 'r'.repeat(400), request({ 'user-agent': 'x'.repeat(1000) }), {
-      method: 'tools/call',
-      tool: 'm'.repeat(1000),
-    });
-    await runAfterTasks();
-
-    const [, props] = mocks.track.mock.calls[0] as [string, Record<string, unknown>];
-    expect(Object.keys(props).length).toBeLessThanOrEqual(2);
-    for (const value of Object.values(props)) {
-      expect(typeof value).toBe('string');
-      expect((value as string).length).toBeLessThanOrEqual(MAX_EVENT_VALUE_LENGTH);
-    }
-    expect(props.call).toBe('m'.repeat(MAX_EVENT_VALUE_LENGTH));
-  });
-
-  it('never throws or rejects when track() rejects', async () => {
-    mocks.track.mockRejectedValue(new Error('analytics down'));
-    expect(() => logConsumer('/api/agents', request({ 'user-agent': UA.curl }))).not.toThrow();
-    await expect(runAfterTasks()).resolves.toBeUndefined();
-    expect(mocks.track).toHaveBeenCalledTimes(1);
-  });
-
-  it('never throws or rejects when track() throws synchronously', async () => {
-    mocks.track.mockImplementation(() => {
-      throw new Error('bad input');
-    });
-    expect(() => logConsumer('/api/agents', request({ 'user-agent': UA.curl }))).not.toThrow();
-    await expect(runAfterTasks()).resolves.toBeUndefined();
-  });
-
-  it('falls back to fire-and-forget when after() is unavailable, and swallows a rejection there', async () => {
-    const unhandled = vi.fn();
-    process.on('unhandledRejection', unhandled);
-    try {
-      mocks.after.mockImplementation(() => {
-        throw new Error('`after` was called outside a request scope.');
-      });
-      mocks.track.mockRejectedValue(new Error('analytics down'));
-
-      expect(() => logConsumer('/api/agents', request({ 'user-agent': UA.httpx }))).not.toThrow();
-      await flush();
-
-      expect(mocks.track).toHaveBeenCalledTimes(1);
-      expect(unhandled).not.toHaveBeenCalled();
-    } finally {
-      process.off('unhandledRejection', unhandled);
-    }
-  });
-
-  it('never throws when the extra fields cannot be serialized', async () => {
+  it('never throws when the extra fields cannot be serialized', () => {
     expect(() =>
       logConsumer('/api/agents', request({ 'user-agent': UA.curl }), { big: BigInt(1) })
     ).not.toThrow();
-    await runAfterTasks();
-    expect(mocks.track).toHaveBeenCalledTimes(1);
-  });
-
-  it('still logs, but skips the event, when no analytics endpoint is configured', () => {
-    vi.stubEnv('VERCEL_URL', '');
-    logConsumer('/api/agents', request({ 'user-agent': UA.curl }));
-    expect(consumerLines()).toHaveLength(1);
-    expect(mocks.after).not.toHaveBeenCalled();
-    expect(mocks.track).not.toHaveBeenCalled();
   });
 
   it('does not count a doc request the proxy already counted', () => {
     logConsumer('/agents.json', request({ 'user-agent': UA.curl, [EDGE_LOGGED_HEADER]: '1' }));
     expect(consumerLines()).toHaveLength(0);
-    expect(mocks.after).not.toHaveBeenCalled();
   });
 
   it('ignores the proxy marker on API routes, so it cannot hide API or MCP calls', () => {
@@ -327,7 +198,6 @@ describe('logConsumer', () => {
     logConsumer('/api/agents/[slug]', request(prefetch), { slug: 'agentmail' });
     logConsumer('/api/categories', request({ 'user-agent': UA.chrome, rsc: '1' }));
     expect(consumerLines()).toHaveLength(0);
-    expect(mocks.after).not.toHaveBeenCalled();
 
     // The browser then loads a target that is not a page normally: that request counts.
     logConsumer('/api/categories', request({ 'user-agent': UA.chrome }));
@@ -398,7 +268,7 @@ describe('proxy', () => {
     }
   );
 
-  it('rewrites / to /index.md for Accept: text/markdown, sets Vary, and counts it', async () => {
+  it('rewrites / to /index.md for Accept: text/markdown, sets Vary, and counts it', () => {
     const res = proxy(
       proxyRequest('/', { headers: { accept: 'text/markdown', 'user-agent': UA.claudeUser } })
     );
@@ -407,13 +277,6 @@ describe('proxy', () => {
     expect(getRewrittenUrl(res)).toBe('https://agentswitchboard.dev/index.md');
     expect(res.headers.get('vary')).toBe('Accept, Accept-Encoding');
     expect(consumerLines()).toMatchObject([{ route: '/', client: 'claude' }]);
-
-    await runAfterTasks();
-    expect(mocks.track).toHaveBeenCalledWith(
-      'agent_call',
-      { client: 'claude', call: '/' },
-      expect.anything()
-    );
   });
 
   it('passes HTML requests for / straight through with Vary and does not count them', () => {
@@ -425,10 +288,9 @@ describe('proxy', () => {
     expect(res.headers.get('x-middleware-next')).toBe('1');
     expect(res.headers.get('vary')).toBe('Accept, Accept-Encoding');
     expect(consumerLines()).toHaveLength(0);
-    expect(mocks.after).not.toHaveBeenCalled();
   });
 
-  it('counts a machine doc read and leaves the response untouched apart from the upstream marker', async () => {
+  it('counts a machine doc read and leaves the response untouched apart from the upstream marker', () => {
     const res = proxy(proxyRequest('/llms.txt', { headers: { 'user-agent': UA.httpx } }));
 
     expect(isRewrite(res)).toBe(false);
@@ -436,13 +298,6 @@ describe('proxy', () => {
     expect(res.headers.get('vary')).toBeNull();
     expect(res.headers.get(`x-middleware-request-${EDGE_LOGGED_HEADER}`)).toBe('1');
     expect(consumerLines()).toMatchObject([{ route: '/llms.txt', client: 'python' }]);
-
-    await runAfterTasks();
-    expect(mocks.track).toHaveBeenCalledWith(
-      'agent_call',
-      { client: 'python', call: '/llms.txt' },
-      { headers: { 'user-agent': UA.httpx } }
-    );
   });
 
   it('counts every catalog page under one route', () => {
@@ -455,7 +310,6 @@ describe('proxy', () => {
     proxy(proxyRequest('/skill.md', { method: 'OPTIONS' }));
     proxy(proxyRequest('/agents.json', { method: 'HEAD' }));
     expect(consumerLines()).toHaveLength(0);
-    expect(mocks.after).not.toHaveBeenCalled();
   });
 
   it("does not count the site's own router prefetch of a machine doc it links to", () => {
@@ -466,6 +320,5 @@ describe('proxy', () => {
     );
     expect(res.headers.get('x-middleware-next')).toBe('1');
     expect(consumerLines()).toHaveLength(0);
-    expect(mocks.after).not.toHaveBeenCalled();
   });
 });
