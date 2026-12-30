@@ -84,9 +84,10 @@ jobs:
             --min-instances=0 \
             --max-instances=5 \
             --memory=1Gi \
-            --cpu=1 \
-            --concurrency=20 \
+            --cpu=2 \
+            --concurrency=10 \
             --cpu-throttling \
             --update-env-vars="NEXT_PUBLIC_APP_URL=https://agentswitchboard.dev" \
+            --update-secrets="CF_ORIGIN_SECRET=cf-origin-secret:latest" \
             --labels="managed-by=antigravity" \
             --quiet

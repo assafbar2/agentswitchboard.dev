@@ -177,7 +177,7 @@ describe('Accept: text/markdown content negotiation', () => {
     expect(prefersMarkdown(accept)).toBe(expected);
   });
 
-  it('matches /agents/<slug> and /tasks/<slug> in proxy matcher only when Accept includes text/markdown', () => {
+  it('negotiates /agents/<slug> and /tasks/<slug> to .md only when Accept prefers text/markdown', () => {
     const mdHeaders = { accept: 'text/markdown' };
     const upperMdHeaders = { accept: 'TEXT/MARKDOWN, text/plain;q=0.5' };
     const browserHeaders = { accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' };
@@ -186,17 +186,21 @@ describe('Accept: text/markdown content negotiation', () => {
     expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/agents/playwright-mcp', headers: upperMdHeaders })).toBe(true);
     expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/tasks/query-a-database', headers: mdHeaders })).toBe(true);
 
-    // Regular browser requests do not even invoke proxy.ts.
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/agents/playwright-mcp', headers: browserHeaders })).toBe(false);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/tasks/query-a-database', headers: browserHeaders })).toBe(false);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/agents/playwright-mcp' })).toBe(false);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/tasks/query-a-database' })).toBe(false);
-
-    // Already-.md, card.png, and nested subroutes are never matched for negotiation.
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/agents/playwright-mcp.md', headers: mdHeaders })).toBe(false);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/tasks/query-a-database.md', headers: mdHeaders })).toBe(false);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/tasks/card.png', headers: mdHeaders })).toBe(false);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/agents/playwright-mcp/alternatives', headers: mdHeaders })).toBe(false);
+    // Regular browser requests pass straight through proxy.ts untouched (origin-secret check only).
+    for (const [url, headers] of [
+      ['/agents/playwright-mcp', browserHeaders],
+      ['/tasks/query-a-database', browserHeaders],
+      ['/agents/playwright-mcp', undefined],
+      ['/tasks/query-a-database', undefined],
+      ['/agents/playwright-mcp.md', mdHeaders],
+      ['/tasks/query-a-database.md', mdHeaders],
+      ['/tasks/card.png', mdHeaders],
+      ['/agents/playwright-mcp/alternatives', mdHeaders],
+    ] as const) {
+      const res = proxy(new NextRequest(new URL(url, 'https://agentswitchboard.dev'), { headers }));
+      expect(isRewrite(res), url).toBe(false);
+      expect(res.headers.get('x-middleware-next'), url).toBe('1');
+    }
   });
 
   function proxyReq(pathname: string, accept?: string, method = 'GET') {

@@ -732,6 +732,8 @@ async function loggedHandler(req: Request): Promise<Response> {
   return withCors(await limitedHandler(req));
 }
 
+const MAX_MCP_BATCH_SIZE = 10;
+
 async function limitedHandler(req: Request): Promise<Response> {
   // [transport] catches every /api/<x> without its own route. Only /api/mcp is
   // served; anything else (scanners probing /api/graphql, the disabled SSE
@@ -740,17 +742,9 @@ async function limitedHandler(req: Request): Promise<Response> {
     return jsonRpcError(404, -32601, 'Not found. The MCP endpoint is /api/mcp.');
   }
 
-  const ip = clientIp(req.headers);
-  const limited = (isAssistantPlatformIp(ip) ? platformLimiter : requestLimiter).take(ip);
-  if (!limited.ok) {
-    logConsumer('/api/mcp', req, { method: 'rate_limited' });
-    return jsonRpcError(429, -32000, 'Rate limit exceeded. Slow down and retry.', {
-      'Retry-After': String(limited.retryAfterSeconds),
-    });
-  }
-
   let method: string | undefined;
   let tool: string | undefined;
+  let batchSize = 1;
   if (req.method === 'POST') {
     if (Number(req.headers.get('content-length') ?? 0) > MAX_BODY_BYTES) {
       return jsonRpcError(413, -32600, `Request body over ${MAX_BODY_BYTES} bytes.`);
@@ -765,21 +759,48 @@ async function limitedHandler(req: Request): Promise<Response> {
     }
     try {
       const body = JSON.parse(text);
-      if (body === null || (typeof body !== 'object' && !Array.isArray(body))) {
+      if (body === null || typeof body !== 'object') {
         logConsumer('/api/mcp', req, { method: 'invalid_request' });
         return jsonRpcError(400, -32600, 'Invalid Request: JSON-RPC payload must be an object or array.');
       }
-      method = !Array.isArray(body) ? body?.method : undefined;
-      if (method === 'tools/call') {
-        const name = body?.params?.name;
-        tool = typeof name === 'string' && MCP_TOOL_NAMES.has(name) ? name : 'unknown_tool';
+      if (Array.isArray(body)) {
+        if (body.length === 0) {
+          logConsumer('/api/mcp', req, { method: 'invalid_request' });
+          return jsonRpcError(400, -32600, 'Invalid Request: JSON-RPC batch array must not be empty.');
+        }
+        if (body.length > MAX_MCP_BATCH_SIZE) {
+          logConsumer('/api/mcp', req, { method: 'batch_too_large', batchSize: body.length });
+          return jsonRpcError(
+            400,
+            -32600,
+            `Invalid Request: JSON-RPC batch size (${body.length}) exceeds maximum of ${MAX_MCP_BATCH_SIZE}.`
+          );
+        }
+        batchSize = body.length;
+        method = 'batch';
+      } else {
+        method = body?.method;
+        if (method === 'tools/call') {
+          const name = body?.params?.name;
+          tool = typeof name === 'string' && MCP_TOOL_NAMES.has(name) ? name : 'unknown_tool';
+        }
       }
     } catch {
       logConsumer('/api/mcp', req, { method: 'parse_error' });
       return jsonRpcError(400, -32700, 'Parse error: request body must be valid JSON.');
     }
   }
-  logConsumer('/api/mcp', req, { method, tool });
+
+  const ip = clientIp(req.headers);
+  const limited = (isAssistantPlatformIp(ip) ? platformLimiter : requestLimiter).take(ip, undefined, batchSize);
+  if (!limited.ok) {
+    logConsumer('/api/mcp', req, { method: 'rate_limited', ...(batchSize > 1 ? { batchSize } : {}) });
+    return jsonRpcError(429, -32000, 'Rate limit exceeded. Slow down and retry.', {
+      'Retry-After': String(limited.retryAfterSeconds),
+    });
+  }
+
+  logConsumer('/api/mcp', req, { method, tool, ...(batchSize > 1 ? { batchSize } : {}) });
   return handler(req);
 }
 
