@@ -3,6 +3,9 @@ import { withSentryConfig } from "@sentry/nextjs";
 
 const nextConfig: NextConfig = {
   ...(process.env.NEXT_STANDALONE === "1" ? { output: "standalone" as const } : {}),
+  experimental: {
+    validateRSCRequestHeaders: true,
+  },
   // The catalog is pre-compiled into generated/catalog.compiled.json by
   // scripts/compile-catalog.ts (via `prebuild`) so serverless functions trace
   // and read one artifact instead of 1,260+ content/agents/*.json files.
