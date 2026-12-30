@@ -26,6 +26,13 @@ describe('fixedWindowLimiter', () => {
     expect(limiter.take('a', 1).ok).toBe(true);
     expect(limiter.take('c', 1).ok).toBe(false);
   });
+
+  it('charges multi-item batch costs accurately against the window limit', () => {
+    const limiter = fixedWindowLimiter({ limit: 10, windowMs: 60_000 });
+    expect(limiter.take('batch', 0, 6)).toEqual({ ok: true, remaining: 4 });
+    expect(limiter.take('batch', 1_000, 5)).toEqual({ ok: false, retryAfterSeconds: 59 });
+    expect(limiter.take('batch', 2_000, 4)).toEqual({ ok: true, remaining: 0 });
+  });
 });
 
 describe('clientIp', () => {

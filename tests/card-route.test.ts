@@ -33,4 +33,16 @@ describe('redirectToCanonicalCard', () => {
     expect(res?.status).toBe(307);
     expect(res!.headers.get('location')).toBe(`https://agentswitchboard.dev${CANONICAL}`);
   });
+
+  it('ignores forged x-forwarded-host headers and redirects to the canonical production origin', () => {
+    const forgedReq = new NextRequest('http://0.0.0.0:8080/stack/card.png?items=agentmail,claude-code&title=My%20stack', {
+      headers: {
+        'x-forwarded-host': 'evil.example.com',
+        'x-forwarded-proto': 'https',
+      },
+    });
+    const res = redirectToCanonicalCard(forgedReq, CANONICAL);
+    expect(res?.status).toBe(307);
+    expect(res!.headers.get('location')).toBe(`https://agentswitchboard.dev${CANONICAL}`);
+  });
 });

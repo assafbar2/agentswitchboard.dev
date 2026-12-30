@@ -13,7 +13,7 @@ export type RateLimitResult =
   | { ok: false; retryAfterSeconds: number };
 
 export interface RateLimiter {
-  take(key: string, now?: number): RateLimitResult;
+  take(key: string, now?: number, cost?: number): RateLimitResult;
 }
 
 interface Window {
@@ -31,7 +31,8 @@ export function fixedWindowLimiter(options: {
   const windows = new Map<string, Window>();
 
   return {
-    take(key, now = Date.now()) {
+    take(key, now = Date.now(), cost = 1) {
+      const n = Math.max(1, Math.floor(cost));
       let w = windows.get(key);
       if (!w || now - w.start >= windowMs) {
         windows.delete(key);
@@ -43,10 +44,10 @@ export function fixedWindowLimiter(options: {
           windows.delete(oldest);
         }
       }
-      if (w.count >= limit) {
+      if (w.count + n > limit) {
         return { ok: false, retryAfterSeconds: Math.max(1, Math.ceil((w.start + windowMs - now) / 1000)) };
       }
-      w.count += 1;
+      w.count += n;
       return { ok: true, remaining: limit - w.count };
     },
   };

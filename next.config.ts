@@ -30,7 +30,7 @@ const nextConfig: NextConfig = {
         source: "/:path*",
         has: [{ type: "host", value: "www.agentswitchboard.dev" }],
         destination: "https://agentswitchboard.dev/:path*",
-        statusCode: 301,
+        permanent: true,
       },
       { source: "/tos", destination: "/terms", permanent: true },
       { source: "/TOS", destination: "/terms", permanent: true },

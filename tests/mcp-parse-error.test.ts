@@ -39,4 +39,24 @@ describe('POST /api/mcp malformed JSON handling', () => {
     const json = await res.json();
     expect(json.error.code).toBe(-32600);
   });
+
+  it('returns 400 JSON-RPC -32600 for an empty JSON-RPC batch array', async () => {
+    const res = await POST(mcpPost('[]'));
+    expect(res.status).toBe(400);
+    const json = await res.json();
+    expect(json.error.code).toBe(-32600);
+  });
+
+  it('rejects oversized JSON-RPC batches above 10 items with 400 -32600', async () => {
+    const batch = Array.from({ length: 11 }, (_, i) => ({
+      jsonrpc: '2.0',
+      id: i + 1,
+      method: 'tools/list',
+    }));
+    const res = await POST(mcpPost(JSON.stringify(batch)));
+    expect(res.status).toBe(400);
+    const json = await res.json();
+    expect(json.error.code).toBe(-32600);
+    expect(json.error.message).toContain('exceeds maximum of 10');
+  });
 });

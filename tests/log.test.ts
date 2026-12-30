@@ -254,19 +254,26 @@ describe('proxy', () => {
     }
   );
 
-  it('does not run for /compare (now pure static) or /.well-known paths that do not exist', () => {
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare' })).toBe(false);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare?a=stripe&b=paypal' })).toBe(false);
+  it('passes non-machine-doc routes straight through without counting them', () => {
+    for (const url of ['/compare', '/compare?a=stripe&b=paypal', '/.well-known/does-not-exist.json', '/agents/cursor', '/api/agents', '/api/mcp', '/privacy']) {
+      const res = proxy(proxyRequest(url, { headers: { 'user-agent': UA.chrome } }));
+      expect(isRewrite(res), url).toBe(false);
+      expect(res.headers.get('x-middleware-next'), url).toBe('1');
+    }
+    expect(consumerLines()).toHaveLength(0);
     expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/compare/stripe-vs-paypal' })).toBe(true);
-    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/.well-known/does-not-exist.json' })).toBe(false);
+    expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url: '/_next/static/chunk.js' })).toBe(false);
   });
 
-  it.each(['/agents/cursor', '/api/agents', '/api/mcp', '/privacy'])(
-    'does not run for %s',
-    (url) => {
-      expect(unstable_doesMiddlewareMatch({ config: proxyConfig, url })).toBe(false);
+  it('rejects requests without matching x-asb-origin-secret when CF_ORIGIN_SECRET is set', () => {
+    vi.stubEnv('CF_ORIGIN_SECRET', 'super-secret-value');
+    for (const url of ['/', '/api/mcp', '/api/agents', '/agents/cursor', '/llms.txt']) {
+      expect(proxy(proxyRequest(url)).status, `missing ${url}`).toBe(403);
+      expect(proxy(proxyRequest(url, { headers: { 'x-asb-origin-secret': 'wrong' } })).status, `wrong ${url}`).toBe(403);
+      const ok = proxy(proxyRequest(url, { headers: { 'x-asb-origin-secret': 'super-secret-value' } }));
+      expect(ok.status, `valid ${url}`).not.toBe(403);
     }
-  );
+  });
 
   it('rewrites / to /index.md for Accept: text/markdown, sets Vary, and counts it', () => {
     const res = proxy(
