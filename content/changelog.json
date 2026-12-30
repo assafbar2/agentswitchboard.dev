@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "botfirm",
+    "name": "Botfirm",
+    "date": "2026-12-30"
+  },
+  {
     "action": "removed",
     "slug": "flowise",
     "name": "Flowise",
