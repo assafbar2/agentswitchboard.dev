@@ -26,6 +26,12 @@ const nextConfig: NextConfig = {
   // Vercel's own cache is safe because proxy.ts runs before it.
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.agentswitchboard.dev" }],
+        destination: "https://agentswitchboard.dev/:path*",
+        statusCode: 301,
+      },
       { source: "/tos", destination: "/terms", permanent: true },
       { source: "/TOS", destination: "/terms", permanent: true },
       // The site card's URL before per-page share cards (lib/share-cards.ts).

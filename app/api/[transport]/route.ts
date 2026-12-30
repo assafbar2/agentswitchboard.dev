@@ -759,15 +759,24 @@ async function limitedHandler(req: Request): Promise<Response> {
     if (new TextEncoder().encode(text).length > MAX_BODY_BYTES) {
       return jsonRpcError(413, -32600, `Request body over ${MAX_BODY_BYTES} bytes.`);
     }
+    if (!text.trim()) {
+      logConsumer('/api/mcp', req, { method: 'parse_error' });
+      return jsonRpcError(400, -32700, 'Parse error: request body must be valid JSON.');
+    }
     try {
       const body = JSON.parse(text);
-      method = body?.method;
+      if (body === null || (typeof body !== 'object' && !Array.isArray(body))) {
+        logConsumer('/api/mcp', req, { method: 'invalid_request' });
+        return jsonRpcError(400, -32600, 'Invalid Request: JSON-RPC payload must be an object or array.');
+      }
+      method = !Array.isArray(body) ? body?.method : undefined;
       if (method === 'tools/call') {
         const name = body?.params?.name;
         tool = typeof name === 'string' && MCP_TOOL_NAMES.has(name) ? name : 'unknown_tool';
       }
     } catch {
-      // non-JSON body — log without method detail
+      logConsumer('/api/mcp', req, { method: 'parse_error' });
+      return jsonRpcError(400, -32700, 'Parse error: request body must be valid JSON.');
     }
   }
   logConsumer('/api/mcp', req, { method, tool });

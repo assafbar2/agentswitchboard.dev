@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: write
 
 jobs:
   check-and-rebuild:
@@ -50,20 +51,14 @@ jobs:
           }
           '
 
-      - name: Trigger Vercel deploy hook
+      - name: Trigger Cloud Run rebuild
         if: steps.expiry.outputs.expired_count != '0'
         env:
-          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+          GH_TOKEN: ${{ github.token }}
           YESTERDAY: ${{ steps.expiry.outputs.yesterday }}
           EXPIRED_LIST: ${{ steps.expiry.outputs.expired_list }}
         run: |
-          if [ -z "$VERCEL_DEPLOY_HOOK_URL" ]; then
-            msg="Placements expired on ${YESTERDAY} UTC (${EXPIRED_LIST}), but VERCEL_DEPLOY_HOOK_URL secret is not configured. Skipping rebuild."
-            echo "$msg"
-            echo "$msg" >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL" > /dev/null
-          msg="Triggered Vercel rebuild for expired placements on ${YESTERDAY} UTC: ${EXPIRED_LIST}"
+          gh workflow run deploy-cloud-run.yml --ref main
+          msg="Triggered Deploy to Cloud Run rebuild for expired placements on ${YESTERDAY} UTC: ${EXPIRED_LIST}"
           echo "$msg"
           echo "$msg" >> "$GITHUB_STEP_SUMMARY"
