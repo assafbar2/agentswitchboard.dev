@@ -1,22 +1,11 @@
-declare global {
-  interface Window {
-    umami?: { track?: (event: string, data?: Record<string, string | number | boolean>) => void };
-  }
-}
-
 /**
- * Counts a lightweight client analytics event when Umami is loaded; otherwise a
- * safe no-op. Fire and forget: analytics never fails or delays what the visitor
- * did. Never pass search text; counts and slugs only.
+ * Client-side analytics hook (currently a no-op; site page analytics run via
+ * Cloudflare Web Analytics and machine-consumer calls via Cloud Logging).
+ * Never pass search text; counts and slugs only.
  */
-export function count(event: string, data?: Record<string, string | number | boolean>): void {
-  try {
-    if (typeof window !== 'undefined' && typeof window.umami?.track === 'function') {
-      window.umami.track(event, data);
-    }
-  } catch {
-    // Analytics is optional.
-  }
+export function count(_event: string, _data?: Record<string, string | number | boolean>): void {
+  void _event;
+  void _data;
 }
 
 /** URL parameters that carry words people typed: searches and requests, and stack titles. */
