@@ -17,7 +17,7 @@
  * forget: analytics can never fail or delay a tool.
  */
 
-import { track } from '@vercel/analytics';
+import { count } from '@/lib/analytics';
 import { VERIFIED_DEFINITION } from '@/components/VerifiedBadge';
 import { COMPARE_QUERY_KEYS, compareQuery } from '@/lib/compare-link';
 import {
@@ -110,11 +110,7 @@ async function decide(name: string, path: string): Promise<ToolResult> {
 }
 
 function countCall(tool: string): void {
-  try {
-    track('webmcp_call', { tool });
-  } catch {
-    // Analytics must never break or block a tool call.
-  }
+  count('webmcp_call', { tool });
 }
 
 /** Counts the call, then runs the tool; a failed request becomes an error result. */

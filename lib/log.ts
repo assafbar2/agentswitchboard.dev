@@ -1,21 +1,13 @@
 /**
  * Structured request logging for machine-consumer endpoints.
- * One JSON line per request → queryable in Vercel's log explorer
- * (filter on `asb_consumer`) to see who consumes the catalog, how often,
- * and which MCP tools they call.
- *
- * That log line is the always-on record. Each call also sends an
- * `agent_call` custom event to Vercel Analytics ({ client, call }), scheduled
- * with after() so it never delays the response. Events are billed on Pro, so
- * rate-limited requests and our own test traffic get the log line only.
+ * One JSON line per request → ingested directly into Google Cloud Logging
+ * (`jsonPayload.asb_consumer = true`) to see who consumes the catalog, how
+ * often, and which MCP tools they call.
  *
  * Machine docs that are served statically (llms.txt, index.md, openapi.json,
  * /.well-known/*, …) never run route code per request, so proxy.ts counts
- * those at the edge with logEdgeDoc().
+ * those with logEdgeDoc().
  */
-
-import { after } from 'next/server';
-import { track } from '@vercel/analytics/server';
 
 export type Surface = 'mcp' | 'rest' | 'doc';
 
@@ -33,9 +25,6 @@ export type ClientBucket =
   | 'curl'
   | 'browser'
   | 'other';
-
-/** Vercel Analytics rejects custom-event property values longer than this. */
-export const MAX_EVENT_VALUE_LENGTH = 255;
 
 /**
  * Request header proxy.ts sets on a machine-doc request it has already
@@ -95,70 +84,12 @@ export function surfaceFor(route: string): Surface {
   return 'doc';
 }
 
-function clip(value: string): string {
-  return value.length > MAX_EVENT_VALUE_LENGTH ? value.slice(0, MAX_EVENT_VALUE_LENGTH) : value;
-}
-
-function nonEmptyString(value: unknown): string | undefined {
-  return typeof value === 'string' && value !== '' ? value : undefined;
-}
-
-/** The JSON-RPC tool name for tools/call, else the JSON-RPC method, else ''. */
-function toolFor(extra: Record<string, unknown>): string {
-  return nonEmptyString(extra.tool) ?? nonEmptyString(extra.method) ?? '';
-}
-
-/**
- * The request headers track() reads to attribute an event (user-agent,
- * client IP, referer). Cookies and credentials are deliberately not passed.
- */
-function sessionHeaders(req: Request): Record<string, string> {
-  const headers: Record<string, string> = {};
-  for (const name of ['user-agent', 'x-forwarded-for', 'referer']) {
-    const value = req.headers.get(name);
-    if (value) headers[name] = value;
-  }
-  return headers;
-}
-
-/** track() only has somewhere to send events on Vercel; elsewhere it just logs noise. */
-function analyticsEndpointConfigured(): boolean {
-  return Boolean(process.env.VERCEL_WEB_ANALYTICS_ENDPOINT || process.env.VERCEL_URL);
-}
-
 /**
  * Our own checks (the e2e suite in e2e/ and audit scripts) tag their requests.
- * They are logged with `test: true` but never sent as billed analytics events.
+ * They are logged with `test: true` so weekly reporting excludes them.
  */
 export function isOwnTestTraffic(req: Request): boolean {
   return req.headers.has('x-asb-e2e') || /\basb-(?:e2e|audit|verify)\b/i.test(req.headers.get('user-agent') ?? '');
-}
-
-/**
- * Sends the agent_call event after the response. Never throws, never rejects.
- * Two properties only, because Pro keeps two per custom event: the client and
- * what it called (the MCP tool or JSON-RPC method, else the route).
- */
-function scheduleTrack(
-  properties: { client: ClientBucket; call: string },
-  headers: Record<string, string>
-): void {
-  if (!analyticsEndpointConfigured()) return;
-
-  const send = async (): Promise<void> => {
-    try {
-      await track('agent_call', properties, { headers });
-    } catch {
-      // analytics must never break the request
-    }
-  };
-
-  try {
-    after(send);
-  } catch {
-    // after() throws outside a request scope: send without it, fire-and-forget.
-    send().catch(() => {});
-  }
 }
 
 function record(
@@ -185,15 +116,6 @@ function record(
   } catch {
     // logging must never break the request
   }
-
-  // The log line above is the full record. Rejected (rate-limited) requests,
-  // our own test traffic and MCP session plumbing (initialize, notifications,
-  // tools/list: most of the MCP traffic) are not worth a billed event each.
-  if (test || extra.method === 'rate_limited') return;
-  // Crawlers re-read the machine docs constantly; the log line counts them.
-  if (client === 'crawler') return;
-  if (surfaceFor(route) === 'mcp' && extra.method !== 'tools/call') return;
-  scheduleTrack({ client, call: clip(toolFor(extra) || route) }, sessionHeaders(req));
 }
 
 /**

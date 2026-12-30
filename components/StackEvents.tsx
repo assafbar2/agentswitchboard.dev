@@ -9,14 +9,10 @@
  */
 
 import { useEffect, type MouseEvent, type ReactNode } from 'react';
-import { track } from '@vercel/analytics';
+import { count } from '@/lib/analytics';
 
 function send(event: string, data: Record<string, string>) {
-  try {
-    track(event, data);
-  } catch {
-    // Analytics is optional.
-  }
+  count(event, data);
 }
 
 export function StackEvents({ stack, children }: { stack: string; children: ReactNode }) {

@@ -21,7 +21,7 @@ export default function PrivacyPage() {
     <div className="container-wide section">
       <div className="max-w-2xl mx-auto py-12">
         <h1 className="text-3xl font-bold tracking-tight mb-2">Privacy</h1>
-        <p className="text-sm text-[var(--text-muted)] mono mb-10">Last updated: November 2026</p>
+        <p className="text-sm text-[var(--text-muted)] mono mb-10">Last updated: December 2026</p>
 
         <div className="space-y-8 text-[var(--text-secondary)] leading-relaxed">
           <section>
@@ -40,10 +40,11 @@ export default function PrivacyPage() {
               What is collected
             </h2>
             <p>
-              Aggregate traffic analytics only. The site uses Vercel Analytics and Umami to count
-              page views and understand which listings people look for. Neither uses cookies. They
-              record technical details such as page path, referrer, approximate region, and device
-              type. They are used to decide what to build next, and nothing is sold.
+              Aggregate traffic analytics only. The site uses Cloudflare Web Analytics (and
+              optionally Umami) to count page views and understand which listings people look for.
+              Neither uses cookies. They record technical details such as page path, referrer,
+              approximate region, and device type. They are used to decide what to build next, and
+              nothing is sold.
             </p>
             <p className="mt-3">
               Requests to the API, the MCP server, and the machine-readable docs (such as{' '}
@@ -51,8 +52,7 @@ export default function PrivacyPage() {
               and <span className="mono">/index.md</span>) are counted on the server. Each request
               is logged with its route, the MCP tool called or the search terms used, the
               user-agent string, and a coarse client type derived from it, such as Claude, Cursor,
-              or curl. The route, tool name, and client type may also be recorded as a Vercel
-              Analytics event. No cookies are set or read.
+              or curl. No cookies are set or read.
             </p>
             <p className="mt-3">
               When a search on <span className="mono">/browse</span>, the API, or the MCP server finds
@@ -65,9 +65,9 @@ export default function PrivacyPage() {
             </p>
             <p className="mt-3">
               The caller&apos;s IP address is used in memory to apply rate limits and is processed
-              by Vercel as part of serving the request; Agent Switchboard does not store it in its
-              own logs. Server errors are reported to Sentry with the request details needed to fix
-              them.
+              by Cloudflare and Google Cloud as part of delivering and protecting the request; Agent
+              Switchboard does not store it in its own application logs. Server errors are reported
+              to Sentry with the request details needed to fix them.
             </p>
           </section>
 
@@ -102,9 +102,9 @@ export default function PrivacyPage() {
               How long it is kept
             </h2>
             <ul className="list-disc pl-5 space-y-1">
-              <li>Server request logs: as long as Vercel keeps runtime logs for the project, at most 30 days.</li>
+              <li>Server request logs: as long as Google Cloud Logging retains default logs for the project, at most 30 days.</li>
               <li>Error reports in Sentry: at most 90 days.</li>
-              <li>Aggregate analytics (counts by page, tool, and client type): kept in Vercel Analytics and Umami; they contain no names, email addresses, or stored IP addresses.</li>
+              <li>Aggregate analytics (counts by page, tool, and client type): kept in Cloudflare Web Analytics (and Umami when enabled); they contain no names, email addresses, or stored IP addresses.</li>
               <li>Submission issues on GitHub: public until the maintainer deletes them, which we do on request.</li>
               <li>A submitter&apos;s email address: kept in the maintainer&apos;s inbox only while it is needed to follow up, and deleted on request.</li>
               <li>Rate-limit counters: in memory, cleared within an hour.</li>
@@ -135,8 +135,9 @@ export default function PrivacyPage() {
               Hosting and third parties
             </h2>
             <p>
-              The only recipients are the service providers that run the site: Vercel (hosting,
-              request logs, and Vercel Analytics), Umami (cookieless page analytics), Sentry (error
+              The only recipients are the service providers that run the site: Google Cloud
+              (Cloud Run hosting and Cloud Logging), Cloudflare (DNS, CDN, DDoS/WAF protection, and
+              cookieless Web Analytics), Umami (optional cookieless page analytics), Sentry (error
               reports), GitHub (submission issues, which are public), and AgentMail (the
               maintainer&apos;s inbox, which receives a submitter&apos;s email address). Listings
               link out to third-party products; once you follow a link, that site&apos;s own privacy
