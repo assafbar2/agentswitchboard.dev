@@ -80,11 +80,12 @@ jobs:
             --project="$PROJECT_ID" \
             --platform=managed \
             --allow-unauthenticated \
+            --no-default-url \
             --min-instances=0 \
-            --max-instances=3 \
-            --memory=512Mi \
+            --max-instances=5 \
+            --memory=1Gi \
             --cpu=1 \
-            --concurrency=80 \
+            --concurrency=20 \
             --cpu-throttling \
             --update-env-vars="NEXT_PUBLIC_APP_URL=https://agentswitchboard.dev" \
             --labels="managed-by=antigravity" \
