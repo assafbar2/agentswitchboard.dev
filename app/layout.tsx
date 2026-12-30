@@ -77,7 +77,6 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const umamiWebsiteId = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
   const cfBeaconToken = process.env.NEXT_PUBLIC_CF_BEACON_TOKEN;
 
   return (
@@ -113,13 +112,6 @@ export default function RootLayout({
           <Script
             src="https://static.cloudflareinsights.com/beacon.min.js"
             data-cf-beacon={JSON.stringify({ token: cfBeaconToken })}
-            strategy="afterInteractive"
-          />
-        ) : null}
-        {umamiWebsiteId ? (
-          <Script
-            src="https://cloud.umami.is/script.js"
-            data-website-id={umamiWebsiteId}
             strategy="afterInteractive"
           />
         ) : null}

@@ -40,11 +40,10 @@ export default function PrivacyPage() {
               What is collected
             </h2>
             <p>
-              Aggregate traffic analytics only. The site uses Cloudflare Web Analytics (and
-              optionally Umami) to count page views and understand which listings people look for.
-              Neither uses cookies. They record technical details such as page path, referrer,
-              approximate region, and device type. They are used to decide what to build next, and
-              nothing is sold.
+              Aggregate traffic analytics only. The site uses Cloudflare Web Analytics to count page
+              views and understand which listings people look for. It does not use cookies. It
+              records technical details such as page path, referrer, approximate region, and device
+              type. It is used to decide what to build next, and nothing is sold.
             </p>
             <p className="mt-3">
               Requests to the API, the MCP server, and the machine-readable docs (such as{' '}
@@ -104,7 +103,7 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-5 space-y-1">
               <li>Server request logs: as long as Google Cloud Logging retains default logs for the project, at most 30 days.</li>
               <li>Error reports in Sentry: at most 90 days.</li>
-              <li>Aggregate analytics (counts by page, tool, and client type): kept in Cloudflare Web Analytics (and Umami when enabled); they contain no names, email addresses, or stored IP addresses.</li>
+              <li>Aggregate analytics (counts by page, tool, and client type): kept in Cloudflare Web Analytics; they contain no names, email addresses, or stored IP addresses.</li>
               <li>Submission issues on GitHub: public until the maintainer deletes them, which we do on request.</li>
               <li>A submitter&apos;s email address: kept in the maintainer&apos;s inbox only while it is needed to follow up, and deleted on request.</li>
               <li>Rate-limit counters: in memory, cleared within an hour.</li>
@@ -137,11 +136,10 @@ export default function PrivacyPage() {
             <p>
               The only recipients are the service providers that run the site: Google Cloud
               (Cloud Run hosting and Cloud Logging), Cloudflare (DNS, CDN, DDoS/WAF protection, and
-              cookieless Web Analytics), Umami (optional cookieless page analytics), Sentry (error
-              reports), GitHub (submission issues, which are public), and AgentMail (the
-              maintainer&apos;s inbox, which receives a submitter&apos;s email address). Listings
-              link out to third-party products; once you follow a link, that site&apos;s own privacy
-              policy applies.
+              cookieless Web Analytics), Sentry (error reports), GitHub (submission issues, which
+              are public), and AgentMail (the maintainer&apos;s inbox, which receives a
+              submitter&apos;s email address). Listings link out to third-party products; once you
+              follow a link, that site&apos;s own privacy policy applies.
             </p>
           </section>
 
