@@ -38,7 +38,7 @@ export function isAuthorizedTestRateLimit(req: Request): boolean {
     const provided = req.headers.get('x-asb-e2e-token')?.trim() ?? '';
     return provided.length > 0 && constantTimeMatch(provided, configuredToken);
   }
-  if (process.env.VERCEL === '1' || Boolean(process.env.VERCEL_ENV)) {
+  if (process.env.VERCEL === '1' || Boolean(process.env.VERCEL_ENV) || Boolean(process.env.K_SERVICE)) {
     return false;
   }
   return isLocalRequest(req) && isOwnTestTraffic(req);

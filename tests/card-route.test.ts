@@ -21,4 +21,16 @@ describe('redirectToCanonicalCard', () => {
     expect(res?.status).toBe(307);
     expect(new URL(res!.headers.get('location')!).search).toBe(new URL(CANONICAL, 'https://x').search);
   });
+
+  it('uses x-forwarded-host and x-forwarded-proto instead of internal 0.0.0.0:8080 bind address', () => {
+    const internalReq = new NextRequest('http://0.0.0.0:8080/stack/card.png?items=agentmail,claude-code&title=My%20stack', {
+      headers: {
+        'x-forwarded-host': 'agentswitchboard.dev',
+        'x-forwarded-proto': 'https',
+      },
+    });
+    const res = redirectToCanonicalCard(internalReq, CANONICAL);
+    expect(res?.status).toBe(307);
+    expect(res!.headers.get('location')).toBe(`https://agentswitchboard.dev${CANONICAL}`);
+  });
 });
