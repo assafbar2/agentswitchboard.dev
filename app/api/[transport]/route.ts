@@ -822,8 +822,26 @@ function withCors(res: Response): Response {
   return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
 }
 
+function headHandler(req: Request): Response {
+  if (new URL(req.url).pathname !== '/api/mcp') {
+    return withCors(new Response(null, { status: 404 }));
+  }
+  return withCors(
+    new Response(null, {
+      status: 405,
+      headers: { Allow: 'POST, OPTIONS' },
+    })
+  );
+}
+
 function preflight(): Response {
   return new Response(null, { status: 204, headers: CORS });
 }
 
-export { loggedHandler as GET, loggedHandler as POST, loggedHandler as DELETE, preflight as OPTIONS };
+export {
+  loggedHandler as GET,
+  loggedHandler as POST,
+  loggedHandler as DELETE,
+  headHandler as HEAD,
+  preflight as OPTIONS,
+};

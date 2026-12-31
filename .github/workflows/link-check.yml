@@ -12,7 +12,7 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
+  actions: write
   issues: write
 
 concurrency:
@@ -25,6 +25,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -63,63 +65,37 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Commit updated content/health.json and open/update PR
+      - name: Commit updated content/health.json to main and trigger Cloud Run deploy
         if: steps.diff.outputs.changed == 'true'
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const { execFileSync } = require('child_process');
-            const fs = require('fs');
-            const today = new Date().toISOString().slice(0, 10);
-            const branch = 'chore/health-check';
-            const base = context.payload.repository?.default_branch || 'main';
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TODAY=$(date -u +%Y-%m-%d)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-            execFileSync('git', ['config', 'user.name', 'github-actions[bot]']);
-            execFileSync('git', ['config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com']);
-            execFileSync('git', ['checkout', '-B', branch]);
-            execFileSync('git', ['add', 'content/health.json']);
-            execFileSync('git', ['commit', '-m', `chore: update endpoint health check (${today})`]);
-            execFileSync('git', ['push', '--force', 'origin', branch]);
+          git add -- content/health.json
+          git commit -m "chore: update endpoint health check (${TODAY})"
 
-            const report = fs.readFileSync('report.md', 'utf8');
-            const title = `chore: weekly endpoint health check (${today})`;
-            const body = [
-              'Automated weekly protocol-level endpoint health refresh (`content/health.json`).',
-              '',
-              'Editorial `updatedAt` timestamps in `content/agents/*.json` are untouched.',
-              '',
-              report,
-            ].join('\n');
+          PUSHED=false
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              PUSHED=true
+              break
+            fi
+            echo "Push attempt ${attempt} failed; rebasing onto latest origin/main..."
+            git fetch origin main
+            git rebase origin/main
+          done
 
-            try {
-              const { data: existing } = await github.rest.pulls.list({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                state: 'open',
-                head: `${context.repo.owner}:${branch}`,
-                base,
-              });
-              if (existing.length > 0) {
-                await github.rest.pulls.update({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  pull_number: existing[0].number,
-                  title,
-                  body,
-                });
-              } else {
-                await github.rest.pulls.create({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  title,
-                  head: branch,
-                  base,
-                  body,
-                });
-              }
-            } catch (err) {
-              core.warning(`Updated branch ${branch}, but could not open/update PR: ${err.message}`);
-            }
+          if [ "$PUSHED" != "true" ]; then
+            echo "Failed to push content/health.json to main after 3 attempts."
+            exit 1
+          fi
+
+          gh workflow run deploy-cloud-run.yml --ref main
+          echo "Committed content/health.json to main and triggered deploy-cloud-run.yml (${TODAY})." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Open issue if dead endpoints found
         if: steps.check.outputs.exit_code == '1'
