@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { POST } from '@/app/api/[transport]/route';
+import { HEAD, POST } from '@/app/api/[transport]/route';
 
 function mcpPost(body: string, contentType = 'application/json'): Request {
   return new Request('https://agentswitchboard.dev/api/mcp', {
@@ -58,5 +58,21 @@ describe('POST /api/mcp malformed JSON handling', () => {
     const json = await res.json();
     expect(json.error.code).toBe(-32600);
     expect(json.error.message).toContain('exceeds maximum of 10');
+  });
+});
+
+describe('HEAD /api/mcp handling', () => {
+  it('returns 405 immediately with Allow: POST, OPTIONS and no body', async () => {
+    const res = await HEAD(new Request('https://agentswitchboard.dev/api/mcp', { method: 'HEAD' }));
+    expect(res.status).toBe(405);
+    expect(res.headers.get('allow')).toBe('POST, OPTIONS');
+    expect(res.headers.get('access-control-allow-origin')).toBe('*');
+    expect(await res.text()).toBe('');
+  });
+
+  it('returns 404 with no body for non-mcp transport paths', async () => {
+    const res = await HEAD(new Request('https://agentswitchboard.dev/api/other', { method: 'HEAD' }));
+    expect(res.status).toBe(404);
+    expect(await res.text()).toBe('');
   });
 });
