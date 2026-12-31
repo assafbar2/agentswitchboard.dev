@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "agentschat",
+    "name": "AgentsChat",
+    "date": "2026-12-31"
+  },
+  {
     "action": "removed",
     "slug": "flowise",
     "name": "Flowise",
