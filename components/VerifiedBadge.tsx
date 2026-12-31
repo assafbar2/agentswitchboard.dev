@@ -6,7 +6,7 @@ import { verifiedNote } from '@/lib/verified';
  * icon. Keep in step with the definition in CONTRIBUTING.md.
  */
 export const VERIFIED_DEFINITION =
-  'Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Re-checked monthly; the label drops if it stops working.';
+  'Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Automated endpoint health is probed weekly; full Verified status is re-checked monthly and drops if it stops working.';
 
 /**
  * Hover text for each badge. Kept short on purpose: /browse renders hundreds

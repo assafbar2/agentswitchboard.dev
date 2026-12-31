@@ -55,6 +55,7 @@ import {
   VERIFIED_INPUT,
   normalizeAccessMethods,
   summarizeTask,
+  unknownCategoryMessage,
   unknownTaskMessage,
   howToUseFields,
 } from '@/lib/public-api';
@@ -304,9 +305,19 @@ const handler = createMcpHandler(
         if (sinceText && !firstDay) {
           return { content: [{ type: 'text', text: invalidSinceMessage(sinceText) }], isError: true };
         }
+        const categorySlug = category?.trim().toLowerCase() ?? '';
+        if (categorySlug) {
+          const validCategories = (await getAllCategories()).map((c) => c.slug);
+          if (!validCategories.includes(categorySlug)) {
+            return {
+              content: [{ type: 'text', text: unknownCategoryMessage(categorySlug, validCategories) }],
+              isError: true,
+            };
+          }
+        }
         const catalog = await organicCatalog();
         const agents = filterAgents(picked ? taskMatches(catalog, picked) : catalog, {
-          category,
+          category: categorySlug || undefined,
           official,
           verified,
           auth,
@@ -319,7 +330,7 @@ const handler = createMcpHandler(
         logZeroResults('mcp', extra.requestInfo?.headers ?? {}, matches.length, {
           q: clampQuery(query),
           task: picked?.slug,
-          category,
+          category: categorySlug || undefined,
           access: access ? normalizeAccessMethods(access).join('+') : undefined,
           official,
           verified,

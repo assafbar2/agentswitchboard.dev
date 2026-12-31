@@ -33,7 +33,7 @@
  * site and the MCP server, so results always match the web directory.
  */
 
-import { getEveryAgent } from '@/lib/catalog';
+import { getAllCategories, getEveryAgent } from '@/lib/catalog';
 import { organicOrder, wantsOrganic } from '@/lib/organic';
 import {
   clampQuery,
@@ -57,6 +57,7 @@ import {
   normalizeAccessMethods,
   normalizeAuthTypes,
   summarizeAgent,
+  unknownCategoryMessage,
   unknownRoleMessage,
   unknownTaskMessage,
   clampInt,
@@ -84,7 +85,7 @@ export async function GET(req: Request): Promise<Response> {
   const q = clampQuery(searchParams.get('q'));
   const taskSlug = (searchParams.get('task') ?? '').trim().toLowerCase();
   const roleSlug = (searchParams.get('role') ?? '').trim().toLowerCase();
-  const category = (searchParams.get('category') ?? '').trim();
+  const category = (searchParams.get('category') ?? '').trim().toLowerCase();
   const official = parseFlag(searchParams.get('official'));
   // Known access methods only (aliases such as `extension` mapped to their
   // canonical value); anything else is ignored rather than a 400.
@@ -120,6 +121,12 @@ export async function GET(req: Request): Promise<Response> {
   const role = roleSlug ? getRole(roleSlug) : null;
   if (roleSlug && !role) {
     return jsonResponse({ error: 'unknown_role', message: unknownRoleMessage(roleSlug) }, 400);
+  }
+  if (category) {
+    const validCategories = (await getAllCategories()).map((c) => c.slug);
+    if (!validCategories.includes(category)) {
+      return jsonResponse({ error: 'unknown_category', message: unknownCategoryMessage(category, validCategories) }, 400);
+    }
   }
   if (sinceRaw && !since) {
     return jsonResponse({ error: 'invalid_since', message: invalidSinceMessage(sinceRaw) }, 400);

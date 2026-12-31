@@ -41,6 +41,7 @@ const nextConfig: NextConfig = {
       { source: "/opengraph-image", destination: "/card.png", permanent: true },
       // Pro Access was a placeholder; paid placement is a Sponsored slot.
       { source: "/pro", destination: "/advertise", permanent: true },
+      { source: "/pricing", destination: "/advertise", permanent: true },
     ];
   },
   async rewrites() {

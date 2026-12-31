@@ -10,6 +10,7 @@ import { OPERATOR_ALTERNATIVES } from '@/lib/operator';
 import { MIN_ALTERNATIVES } from '@/lib/related';
 import { OPERATOR_EXAMPLES, PARTS_MAX } from '@/lib/request-parts';
 import { MY_STACK_MAX } from '@/lib/stack-link';
+import { SPONSOR_EMAIL, SPONSOR_PACKAGES } from '@/lib/sponsor-packages';
 import { getStacks, stackOfTheWeek } from '@/lib/stacks';
 import { getTasks } from '@/lib/tasks';
 
@@ -149,6 +150,13 @@ instead of scraping the DOM. No setup: they self-register on page load.
 ## Categories (${categories.length} total)
 
 ${categoryLines}
+
+## Sponsoring & pricing (website-only placements)
+
+- Sponsor page: https://agentswitchboard.dev/advertise (also https://agentswitchboard.dev/pricing)
+- Packages: ${SPONSOR_PACKAGES.map((p) => `${p.name} — ${p.price} (${p.includes.join('; ')})`).join(' | ')}
+- Policy: Paid placements appear only on the website (labeled Sponsored) and never appear in or alter MCP, WebMCP, or organic REST results.
+- Contact: ${SPONSOR_EMAIL}
 
 ## Legal
 

@@ -14,6 +14,7 @@ import { alternativeWhy, getAlternatives, MIN_ALTERNATIVES } from './related';
 import { taskMatches } from './search';
 import { compareHref } from './compare-link';
 import { COMPARE_MAX } from './compare-link';
+import { SPONSOR_EMAIL, SPONSOR_PACKAGES } from './sponsor-packages';
 import { stackEntries, stacksInOrder, type Stack } from './stacks';
 import { taskTitle, type Task } from './tasks';
 import { tryThis } from './try-this';
@@ -304,6 +305,13 @@ ${stackBlocks.join('\n\n')}
 ## Official MCP Servers with Copy-Ready Configs (${officialReadyMcps.length})
 
 ${officialReadyMcps.join('\n')}
+
+## Sponsoring & Pricing (Website-Only Placements)
+
+- Sponsor page: ${BASE_URL}/advertise (also ${BASE_URL}/pricing)
+- Packages: ${SPONSOR_PACKAGES.map((p) => `${p.name} — ${p.price} (${p.includes.join('; ')})`).join(' | ')}
+- Policy: Paid placements appear only on the website (clearly labeled Sponsored) and never appear in or alter MCP, WebMCP, or organic REST results.
+- Contact: ${SPONSOR_EMAIL}
 
 ## License & Contact
 

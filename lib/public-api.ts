@@ -88,7 +88,8 @@ export function normalizeAuthTypes(values: readonly string[]): string[] {
 // Shared by the MCP server and WebMCP. public/openapi.json and the
 // /.well-known manifests are static, so they repeat it.
 
-export const VERIFIED_INPUT = 'Only Verified listings: checked to work, re-checked monthly';
+export const VERIFIED_INPUT =
+  'Only Verified listings: checked to work; endpoint health is probed weekly and full Verified status is re-checked monthly';
 
 export const AUTH_INPUT =
   'Only listings with one of these auth types: none (no key or sign-in needed), apiKey, oauth2, bearer. A listing has one auth type, so several mean any of them';
@@ -107,6 +108,10 @@ export const SINCE_INPUT =
 
 export function unknownTaskMessage(slug: string): string {
   return `No task with slug "${slug}". GET /api/tasks lists every task.`;
+}
+
+export function unknownCategoryMessage(slug: string, validSlugs: readonly string[]): string {
+  return `No category with slug "${slug}". Valid category slugs: ${validSlugs.join(', ')}. GET /api/categories lists every category.`;
 }
 
 // ── Decision tools ──────────────────────────────────────────────────
