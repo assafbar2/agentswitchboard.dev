@@ -125,8 +125,9 @@ are declined under the same principle.)
 Vendors submitting their own product: set `"verified": false` — maintainers
 check it before it ships and set it to `true` when it passes. **Verified** means we checked it works: your URLs
 load, you declare an access method, and any linked GitHub repo is live (not
-archived, pushed within 12 months). It's re-checked monthly and drops if the
-product stops meeting that bar. `featured` is maintainer-only.
+archived, pushed within 12 months). Automated endpoint health is probed weekly,
+and full Verified status is re-checked monthly and drops if the product stops
+meeting that bar. `featured` is maintainer-only.
 
 `"sponsored": true` (optionally paired with `"sponsoredUntil": "YYYY-MM-DD"`)
 marks a **paid placement** and is maintainer-only, set after the maintainer

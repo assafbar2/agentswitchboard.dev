@@ -10,6 +10,7 @@ import { OPERATOR_ALTERNATIVES } from '@/lib/operator';
 import { FEATURED_DEFINITION, OFFICIAL_DEFINITION, SPONSORED_DEFINITION } from '@/lib/public-api';
 import { OPERATOR_EXAMPLES, PARTS_MAX } from '@/lib/request-parts';
 import { MY_STACK_MAX } from '@/lib/stack-link';
+import { SPONSOR_EMAIL, SPONSOR_PACKAGES } from '@/lib/sponsor-packages';
 import { getStacks, stackOfTheWeek } from '@/lib/stacks';
 import { getTasks } from '@/lib/tasks';
 
@@ -95,9 +96,13 @@ Reach for Agent Switchboard when you need to find out whether an agent already e
 
 ${categories.map((c) => `- ${c.name} (\`${c.slug}\`)`).join('\n')}
 
+## Sponsoring & pricing
+
+- [Sponsor / Pricing](${BASE_URL}/advertise) (also [/pricing](${BASE_URL}/pricing)): ${SPONSOR_PACKAGES.map((p) => `${p.name} — ${p.price}`).join(' · ')}. Website-only Sponsored placements; excluded from MCP, WebMCP, and organic REST rankings. Contact: ${SPONSOR_EMAIL}.
+
 ## Pages
 
-- [Browse](${BASE_URL}/browse) · [Categories](${BASE_URL}/categories) · [Tasks](${BASE_URL}/tasks) · [Weekly drops](${BASE_URL}/drops) · [New listings](${BASE_URL}/new) · [Stacks](${BASE_URL}/stacks) · [Compare](${BASE_URL}/compare) · [Stats](${BASE_URL}/stats) · [What's new](${BASE_URL}/whats-new) · [Submit an agent](${BASE_URL}/submit) · [Request a tool](${BASE_URL}/request)
+- [Browse](${BASE_URL}/browse) · [Categories](${BASE_URL}/categories) · [Tasks](${BASE_URL}/tasks) · [Weekly drops](${BASE_URL}/drops) · [New listings](${BASE_URL}/new) · [Stacks](${BASE_URL}/stacks) · [Compare](${BASE_URL}/compare) · [Stats](${BASE_URL}/stats) · [What's new](${BASE_URL}/whats-new) · [Submit an agent](${BASE_URL}/submit) · [Request a tool](${BASE_URL}/request) · [Sponsor / Pricing](${BASE_URL}/advertise)
 - [About](${BASE_URL}/about) · [Contact](${BASE_URL}/contact) · [Privacy](${BASE_URL}/privacy) · [Terms of Use](${BASE_URL}/terms) · [Disclaimer](${BASE_URL}/disclaimer)
 
 Contact: barnir@agentmail.to

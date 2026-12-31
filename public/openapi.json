@@ -79,7 +79,7 @@
             "name": "verified",
             "in": "query",
             "required": false,
-            "description": "`true` (or `1`, `yes`) returns only Verified listings: checked to work, re-checked monthly. Any other value applies no filter.",
+            "description": "`true` (or `1`, `yes`) returns only Verified listings: checked to work; endpoint health is probed weekly and full Verified status is re-checked monthly. Any other value applies no filter.",
             "schema": { "type": "boolean", "examples": [true] }
           },
           {
@@ -169,7 +169,7 @@
             }
           },
           "400": {
-            "description": "`task` is not a task slug from GET /api/tasks (`error: \"unknown_task\"`), `role` is not a role slug from GET /api/roles (`error: \"unknown_role\"`), or `since` is neither a date nor a number of days (`error: \"invalid_since\"`).",
+            "description": "`task` is not a task slug from GET /api/tasks (`error: \"unknown_task\"`), `role` is not a role slug from GET /api/roles (`error: \"unknown_role\"`), `category` is not a category slug from GET /api/categories (`error: \"unknown_category\"`), or `since` is neither a date nor a number of days (`error: \"invalid_since\"`).",
             "content": {
               "application/json": {
                 "schema": { "$ref": "#/components/schemas/Error" }
@@ -766,7 +766,7 @@
             },
             "description": "How the listed product can be reached."
           },
-          "verified": { "type": "boolean", "description": "Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Re-checked monthly; the label drops if it stops working." },
+          "verified": { "type": "boolean", "description": "Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Automated endpoint health is probed weekly; full Verified status is re-checked monthly and drops if it stops working." },
           "official": { "type": "boolean", "description": "First-party listing from a major vendor (publicly traded, frontier AI lab, or ~$1B+), published under the vendor's official domain or GitHub org. Factual, not paid; separate from verified and featured." }
         }
       },
@@ -813,7 +813,7 @@
             },
             "description": "How the listed product can be reached."
           },
-          "verified": { "type": "boolean", "description": "Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Re-checked monthly; the label drops if it stops working." },
+          "verified": { "type": "boolean", "description": "Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Automated endpoint health is probed weekly; full Verified status is re-checked monthly and drops if it stops working." },
           "official": { "type": "boolean", "description": "First-party listing from a major vendor (publicly traded, frontier AI lab, or ~$1B+), published under the vendor's official domain or GitHub org. Factual, not paid; separate from verified and featured." },
           "featured": { "type": "boolean", "description": "Featured: set only by the maintainer. With no search text, results list featured listings first, then A→Z; with search text, results are ranked by relevance and equal scores keep that featured-first order. On the website, a live featured listing that does a task also comes first, labeled, in that task's answers. The MCP server, WebMCP, recommend and the task endpoints ignore it." },
           "sponsored": { "type": "boolean", "description": "Sponsored: a paid placement, approved by the maintainer. It shows a Sponsored label and a spot in the Sponsored slot on the homepage and the latest drop page, and on the website the listing comes first, labeled, among the tools for each task it does: the homepage answer, the task page and Browse by task. It never changes keyword search results or their order, alternatives, compare or the Operator, never changes or appears in what AI assistants get (the MCP server, WebMCP, decision endpoints and /api/tasks/{slug}), and is separate from Featured, Official and Verified." }
@@ -1295,7 +1295,7 @@
             "description": "How the listed product authenticates. `none` needs no key or sign-in, as the site's No auth needed filter and `auth=none` keep."
           },
           "tags": { "type": "array", "items": { "type": "string" } },
-          "verified": { "type": "boolean", "description": "Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Re-checked monthly; the label drops if it stops working." },
+          "verified": { "type": "boolean", "description": "Verified: we checked it works — its URLs load and its declared access (API, MCP, CLI or extension) responds. Automated endpoint health is probed weekly; full Verified status is re-checked monthly and drops if it stops working." },
           "official": { "type": "boolean", "description": "First-party listing from a major vendor (publicly traded, frontier AI lab, or ~$1B+), published under the vendor's official domain or GitHub org. Factual, not paid; separate from verified and featured." },
           "officialVendor": { "type": ["string", "null"] },
           "featured": { "type": "boolean", "description": "Featured: set only by the maintainer. With no search text, results list featured listings first, then A→Z; with search text, results are ranked by relevance and equal scores keep that featured-first order. On the website, a live featured listing that does a task also comes first, labeled, in that task's answers. The MCP server, WebMCP, recommend and the task endpoints ignore it." },
