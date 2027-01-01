@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "the-jobs-api",
+    "name": "The Jobs API",
+    "date": "2027-01-01"
+  },
+  {
     "action": "removed",
     "slug": "unquant",
     "name": "Unquant",
