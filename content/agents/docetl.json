@@ -1,0 +1,57 @@
+{
+  "id": "docetl",
+  "name": "DocETL",
+  "slug": "docetl",
+  "description": "Processes unstructured document collections through declarative map-reduce LLM pipelines with automatic agentic query rewriting.",
+  "providerName": "UC Berkeley EPIC Lab",
+  "providerUrl": "https://github.com/ucbepic",
+  "agentUrl": "https://www.docetl.org/",
+  "categories": [
+    "data-analytics",
+    "orchestration"
+  ],
+  "tags": [
+    "document-etl",
+    "map-reduce",
+    "unstructured-data",
+    "query-optimization",
+    "python",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "run-semantic-etl",
+      "name": "Run Semantic Map-Reduce ETL",
+      "description": "Executes parallel map, reduce, and filter LLM operators over JSON and unstructured documents into typed output tables."
+    },
+    {
+      "id": "optimize-document-pipelines",
+      "name": "Optimize Document Pipelines",
+      "description": "Rewrites prompts, decomposes complex operations, swaps models, and substitutes code automatically to raise accuracy and cut cost."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install docetl"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.765Z",
+  "updatedAt": "2027-01-01T00:38:40.765Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

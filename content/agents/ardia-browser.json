@@ -1,0 +1,49 @@
+{
+  "id": "ardia-browser",
+  "name": "Ardia",
+  "slug": "ardia-browser",
+  "description": "Browses and automates web sessions in an open-source Chromium browser built with Rust, vertical tabs, uBlock Origin, and an agent CLI.",
+  "providerName": "Ardia",
+  "providerUrl": "https://github.com/ardia-browser",
+  "agentUrl": "https://ardia.dev/",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "chromium",
+    "browser-automation",
+    "agent-cli",
+    "rust",
+    "ublock-origin",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "drive-browser-cli",
+      "name": "Drive Browser via CLI",
+      "description": "Launches isolated browser profiles and automates tabs, pages, and sessions through Ardia's built-in agent CLI."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.677Z",
+  "updatedAt": "2027-01-01T00:38:40.677Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Ships as GPL-3.0 with macOS 14+, Windows, and Linux desktop installers; building from source requires pinned Rust and Node 24"
+  ]
+}

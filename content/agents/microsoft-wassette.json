@@ -1,0 +1,61 @@
+{
+  "id": "microsoft-wassette",
+  "name": "Microsoft Wassette",
+  "slug": "microsoft-wassette",
+  "description": "Executes WebAssembly Components inside a Wasmtime capability sandbox and serves them to AI clients over MCP.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://microsoft.github.io/wassette/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "webassembly",
+    "wasmtime",
+    "mcp-server",
+    "sandbox",
+    "oci-artifacts",
+    "capability-security"
+  ],
+  "skills": [
+    {
+      "id": "oci-wasm-component-loading",
+      "name": "OCI Wasm Component Loading",
+      "description": "Pulls reusable WebAssembly Components from OCI registries on demand so MCP clients gain new tools mid-session."
+    },
+    {
+      "id": "wasmtime-sandbox-execution",
+      "name": "Wasmtime Sandbox Execution",
+      "description": "Isolates untrusted tool execution inside Wasmtime with browser-grade sandboxing and explicit capability permissions."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://raw.githubusercontent.com/microsoft/wassette/main/scripts/install.sh | bash"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.377Z",
+  "updatedAt": "2027-01-01T00:38:40.377Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Early development preview; not production ready and APIs may change significantly."
+  ]
+}

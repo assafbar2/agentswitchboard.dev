@@ -1,0 +1,62 @@
+{
+  "id": "memsearch",
+  "name": "memsearch",
+  "slug": "memsearch",
+  "description": "Persists and searches semantic agent memory across Claude Code, Codex, OpenClaw, and other coding agents using plain Markdown files and Milvus.",
+  "providerName": "Zilliz",
+  "providerUrl": "https://github.com/zilliztech",
+  "agentUrl": "https://zilliztech.github.io/memsearch/",
+  "categories": [
+    "memory-state",
+    "vector-databases"
+  ],
+  "tags": [
+    "semantic-memory",
+    "markdown-memory",
+    "milvus",
+    "coding-agents",
+    "hybrid-search",
+    "rag"
+  ],
+  "skills": [
+    {
+      "id": "capture-agent-memories",
+      "name": "Capture Agent Memories",
+      "description": "Saves cross-session notes and decisions into plain Markdown files indexed by Milvus for coding agent plugins."
+    },
+    {
+      "id": "recall-semantic-context",
+      "name": "Recall Semantic Context",
+      "description": "Retrieves relevant prior session memories progressively across Claude Code, Codex, Cursor, Pi, and Antigravity."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install memsearch"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.941Z",
+  "updatedAt": "2027-01-01T00:38:40.941Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Python 3.10 or newer and a configured embedding provider (or local ONNX/Ollama extras)."
+  ]
+}

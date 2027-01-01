@@ -1,0 +1,59 @@
+{
+  "id": "sandboxd",
+  "name": "sandboxd",
+  "slug": "sandboxd",
+  "description": "Runs self-hosted autonomous agents and an AI app builder inside isolated Docker sandboxes with live preview URLs, schedules, and Telegram alerts.",
+  "providerName": "Tasty Effect",
+  "providerUrl": "https://github.com/tastyeffectco",
+  "agentUrl": "https://sandboxd.io/",
+  "categories": [
+    "infrastructure",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "app-builder",
+    "docker-sandbox",
+    "preview-environments",
+    "self-hosted",
+    "scheduled-jobs",
+    "telegram"
+  ],
+  "skills": [
+    {
+      "id": "build-sandboxed-apps",
+      "name": "Build and preview web apps in sandboxes",
+      "description": "Delegates plain-language app requests to coding agents inside isolated Docker sandboxes and serves each working app at a live preview URL."
+    },
+    {
+      "id": "schedule-background-agents",
+      "name": "Schedule recurring background agent jobs",
+      "description": "Runs persistent agents that browse the web on schedules, retain user memory, and send status updates over Telegram."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": true,
+  "quickstartUrl": "https://sandboxd.io/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.351Z",
+  "updatedAt": "2027-01-01T00:38:41.351Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted",
+    "hosted"
+  ],
+  "limitations": [
+    "Self-hosted deployment runs on Docker."
+  ]
+}

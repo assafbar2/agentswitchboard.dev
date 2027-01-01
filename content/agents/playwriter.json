@@ -1,0 +1,65 @@
+{
+  "id": "playwriter",
+  "name": "Playwriter",
+  "slug": "playwriter",
+  "description": "Controls a user's running Chrome browser with stateful Playwright scripts, existing logins, and accessibility snapshots via CLI, MCP, and extension.",
+  "providerName": "remorses",
+  "providerUrl": "https://github.com/remorses",
+  "agentUrl": "https://playwriter.dev/",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "playwright",
+    "chrome-extension",
+    "browser-automation",
+    "local-mcp",
+    "stateful-sandbox",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "execute-playwright-snippets",
+      "name": "Execute Stateful Playwright Scripts",
+      "description": "Runs Playwright JavaScript snippets inside isolated stateful sessions against tabs in the user's logged-in Chrome browser."
+    },
+    {
+      "id": "capture-accessibility-snapshots",
+      "name": "Capture Accessibility Snapshots",
+      "description": "Extracts compact ARIA accessibility trees and visual labels so agents can locate and click page elements reliably."
+    },
+    {
+      "id": "manage-browser-tab-groups",
+      "name": "Manage Browser Tab Groups",
+      "description": "Organizes agent-opened tabs into isolated Chrome tab groups and resets or lists active browser sessions."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm i -g playwriter"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp",
+    "browser-extension"
+  ],
+  "createdAt": "2027-01-01T00:38:40.785Z",
+  "updatedAt": "2027-01-01T00:38:40.785Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires installing the Playwriter Chrome extension and clicking its icon on a tab to grant agent control"
+  ]
+}

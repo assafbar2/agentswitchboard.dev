@@ -1,0 +1,60 @@
+{
+  "id": "zenml",
+  "name": "ZenML",
+  "slug": "zenml",
+  "description": "Orchestrates ML pipelines and agentic workflows across pluggable cloud stacks with lineage tracking via Python SDK, CLI, and API.",
+  "providerName": "ZenML",
+  "providerUrl": "https://github.com/zenml-io",
+  "agentUrl": "https://zenml.io/",
+  "categories": [
+    "orchestration",
+    "infrastructure"
+  ],
+  "tags": [
+    "mlops",
+    "pipelines",
+    "workflow-orchestration",
+    "lineage-tracking",
+    "python",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "orchestrate-agent-pipelines",
+      "name": "Orchestrate Agent Pipelines",
+      "description": "Containerizes and executes Python ML and agentic workflows across local or cloud orchestrators without rewriting logic."
+    },
+    {
+      "id": "track-runs-and-artifacts",
+      "name": "Track Runs and Artifacts",
+      "description": "Records versioned pipeline runs, logs, metrics, and artifact lineage with integrations for LangGraph, Langfuse, and MLflow."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install zenml"
+  },
+  "quickstartUrl": "https://docs.zenml.io/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.688Z",
+  "updatedAt": "2027-01-01T00:38:40.688Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted",
+    "hosted"
+  ]
+}

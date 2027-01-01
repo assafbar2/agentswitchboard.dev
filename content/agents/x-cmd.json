@@ -1,0 +1,57 @@
+{
+  "id": "x-cmd",
+  "name": "X-CMD",
+  "slug": "x-cmd",
+  "description": "Equips POSIX shells and AI agents with 300+ lightweight shell/awk modules, 600+ on-demand CLI packages, and terminal model wrappers.",
+  "providerName": "X-CMD",
+  "providerUrl": "https://github.com/x-cmd",
+  "agentUrl": "https://www.x-cmd.com/",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "posix-shell",
+    "bash",
+    "zsh",
+    "cli-toolkit",
+    "package-manager",
+    "terminal"
+  ],
+  "skills": [
+    {
+      "id": "run-shell-modules",
+      "name": "Run POSIX Shell Modules",
+      "description": "Executes 300+ lightweight shell and awk modules across bash, zsh, dash, and BusyBox without root privileges."
+    },
+    {
+      "id": "load-ondemand-cli-packages",
+      "name": "Load On-Demand CLI Packages",
+      "description": "Fetches and runs 600+ curated CLI utilities such as jq, fzf, fd, and ripgrep on demand without system pollution."
+    },
+    {
+      "id": "stream-llm-in-shell",
+      "name": "Stream LLM Queries in Shell",
+      "description": "Invokes OpenAI, Gemini, DeepSeek, Zhipu, and MiniMax APIs directly from POSIX shell pipelines with AWK streaming."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.715Z",
+  "updatedAt": "2027-01-01T00:38:40.715Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

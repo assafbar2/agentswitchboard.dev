@@ -1,0 +1,60 @@
+{
+  "id": "alibaba-loongsuite-pilot",
+  "name": "Alibaba LoongSuite Pilot",
+  "slug": "alibaba-loongsuite-pilot",
+  "description": "Collects and normalizes local OpenTelemetry traces, token usage, costs, and security audits across AI coding agents.",
+  "providerName": "Alibaba",
+  "providerUrl": "https://www.alibabacloud.com",
+  "agentUrl": "https://github.com/alibaba/loongsuite-pilot",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "opentelemetry",
+    "telemetry-collector",
+    "cost-tracking",
+    "local-first",
+    "coding-agents",
+    "secret-masking"
+  ],
+  "skills": [
+    {
+      "id": "coding-agent-discovery",
+      "name": "Coding Agent Discovery",
+      "description": "Detects installed coding agents locally, installs collection hooks or plugins, and normalizes events to GenAI schemas."
+    },
+    {
+      "id": "masked-telemetry-export",
+      "name": "Masked Telemetry Export",
+      "description": "Masks sensitive prompts and secrets before exporting traces, token usage, and costs to JSONL, HTTP, SLS, or OTLP."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://loongcollector-community-edition.oss-cn-shanghai.aliyuncs.com/loongsuite-pilot/installer.sh -o /tmp/loongsuite-pilot-installer.sh && bash /tmp/loongsuite-pilot-installer.sh install"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.475Z",
+  "updatedAt": "2027-01-01T00:38:40.475Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 22.13 or newer to run locally."
+  ]
+}

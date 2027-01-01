@@ -1,0 +1,67 @@
+{
+  "id": "agent-hud",
+  "name": "Agent HUD",
+  "slug": "agent-hud",
+  "description": "Monitors quotas, token burn rates, and active sessions across 27 coding agents in a desktop HUD with built-in MCP messaging and mobile approvals.",
+  "providerName": "jazzenchen",
+  "providerUrl": "https://github.com/jazzenchen",
+  "agentUrl": "https://agenthud.app/",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "agent-hud",
+    "quota-monitoring",
+    "coding-agents",
+    "session-orchestration",
+    "local-mcp",
+    "tauri"
+  ],
+  "skills": [
+    {
+      "id": "monitor-agent-quotas",
+      "name": "Monitor Agent Quotas",
+      "description": "Tracks live token usage, burn rates, reset timers, and busy status across Claude Code, Codex, and 25+ agents."
+    },
+    {
+      "id": "dispatch-mcp-messages",
+      "name": "Dispatch MCP Messages",
+      "description": "Routes inter-agent messages, delivery receipts, and tool approval requests through the built-in MCP server."
+    },
+    {
+      "id": "customize-hud-panels",
+      "name": "Customize HUD Panels",
+      "description": "Configures desktop HUD layouts, widgets, and usage views through MCP tools with live preview before saving changes."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install --cask jazzenchen/tap/agent-hud"
+  },
+  "quickstartUrl": "https://agenthud.app/docs/en/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "browser-extension"
+  ],
+  "createdAt": "2027-01-01T00:38:41.035Z",
+  "updatedAt": "2027-01-01T00:38:41.035Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Primary desktop release targets macOS 14+; Windows, Linux, and Android apps are in preview/beta."
+  ]
+}

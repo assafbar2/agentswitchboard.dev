@@ -1,0 +1,65 @@
+{
+  "id": "baguette",
+  "name": "Baguette",
+  "slug": "baguette",
+  "description": "Drives iOS simulators, cabled iPhones, Android emulators, and Mac displays headlessly from one Swift CLI and 60 fps web device farm.",
+  "providerName": "TDDWorks",
+  "providerUrl": "https://github.com/tddworks",
+  "agentUrl": "https://baguette.tddworks.com/",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "ios-simulator",
+    "android-emulator",
+    "mobile-testing",
+    "device-farm",
+    "swift-cli",
+    "headless-control"
+  ],
+  "skills": [
+    {
+      "id": "control-mobile-devices",
+      "name": "Control Mobile Devices",
+      "description": "Boots simulators and sends taps, swipes, and multi-finger gestures to iOS simulators, iPhones, and Android emulators."
+    },
+    {
+      "id": "inspect-device-ui",
+      "name": "Inspect Device UI",
+      "description": "Inspects live mobile screen hierarchies and element coordinates in device points for automated testing and agent loops."
+    },
+    {
+      "id": "stream-device-farm",
+      "name": "Stream Device Farm",
+      "description": "Streams a local 60 fps web dashboard displaying multiple booted simulators, cabled phones, and Mac screens side by side."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install baguette"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.051Z",
+  "updatedAt": "2027-01-01T00:38:41.051Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires macOS 15+, Apple Silicon, and Xcode 26 for iOS simulator control.",
+    "Android emulators require Android SDK adb/emulator; physical iPhones require Xcode pairing and Developer Mode."
+  ]
+}

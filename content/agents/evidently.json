@@ -1,0 +1,67 @@
+{
+  "id": "evidently",
+  "name": "Evidently",
+  "slug": "evidently",
+  "description": "Evaluates, tests, and monitors LLM outputs, RAG pipelines, and ML data quality with 100+ metrics via Python SDK and self-hosted UI.",
+  "providerName": "Evidently AI",
+  "providerUrl": "https://github.com/evidentlyai",
+  "agentUrl": "https://github.com/evidentlyai/evidently",
+  "categories": [
+    "code-devtools",
+    "data-analytics"
+  ],
+  "tags": [
+    "llm-evals",
+    "data-drift",
+    "observability",
+    "testing",
+    "python",
+    "rag-evaluation"
+  ],
+  "skills": [
+    {
+      "id": "generate-eval-reports",
+      "name": "Generate Evaluation Reports",
+      "description": "Computes over 100 built-in data drift, text quality, and LLM-as-a-judge metrics exported as JSON, HTML, or dicts."
+    },
+    {
+      "id": "run-regression-test-suites",
+      "name": "Run Regression Test Suites",
+      "description": "Executes pass-or-fail quality assertions over evaluation datasets for automated CI/CD regression checks."
+    },
+    {
+      "id": "monitor-production-metrics",
+      "name": "Monitor Production Metrics",
+      "description": "Tracks evaluation scores and data quality trends over time through the self-hosted or cloud monitoring dashboard."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install evidently"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.656Z",
+  "updatedAt": "2027-01-01T00:38:40.656Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted",
+    "hosted"
+  ],
+  "limitations": [
+    "Alerting, team user management, and no-code evaluation workflows require Evidently Cloud rather than the open-source core"
+  ]
+}

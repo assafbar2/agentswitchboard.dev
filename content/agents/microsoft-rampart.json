@@ -1,0 +1,58 @@
+{
+  "id": "microsoft-rampart",
+  "name": "Microsoft RAMPART",
+  "slug": "microsoft-rampart",
+  "description": "Tests AI agents for adversarial attacks, benign failures, and harm categories with a pytest-native red-teaming framework.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://microsoft.github.io/RAMPART/",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "red-teaming",
+    "pytest",
+    "ai-safety",
+    "adversarial-testing",
+    "xpia",
+    "security-testing"
+  ],
+  "skills": [
+    {
+      "id": "pytest-red-teaming",
+      "name": "Pytest Red-Teaming Suites",
+      "description": "Runs adversarial XPIA attacks, behavioral probes, and harm evaluations with pytest markers, fixtures, and CI reports."
+    },
+    {
+      "id": "guided-onboarding-skill",
+      "name": "Guided RAMPARTner Onboarding",
+      "description": "Generates code-grounded safety tests and adversarial payloads inside coding assistants via the bundled RAMPARTner skill."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://microsoft.github.io/RAMPART/getting-started/onboarding-skill/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.443Z",
+  "updatedAt": "2027-01-01T00:38:40.443Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Alpha release; APIs may change before 1.0."
+  ]
+}

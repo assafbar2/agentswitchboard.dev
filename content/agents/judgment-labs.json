@@ -1,0 +1,60 @@
+{
+  "id": "judgment-labs",
+  "name": "Judgment Labs (Judgeval)",
+  "slug": "judgment-labs",
+  "description": "Traces production AI agents with OpenTelemetry, scores behavior using Agent judges, and exposes trace and eval tools over a hosted MCP server.",
+  "providerName": "Judgment Labs",
+  "providerUrl": "https://www.judgmentlabs.ai",
+  "agentUrl": "https://www.judgmentlabs.ai/",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-evaluation",
+    "observability",
+    "opentelemetry",
+    "tracing",
+    "llm-judges",
+    "mcp-server"
+  ],
+  "skills": [
+    {
+      "id": "trace-agent-runs",
+      "name": "Trace agent spans via OpenTelemetry",
+      "description": "Instruments LLM calls, tool invocations, and token usage with @Tracer.observe() across OpenAI, Anthropic, Google GenAI, and LangGraph."
+    },
+    {
+      "id": "score-with-agent-judges",
+      "name": "Evaluate traces with Agent judges",
+      "description": "Scores live production traffic or replays historical traces with prompt and code judges to detect regressions and trigger Slack alerts."
+    },
+    {
+      "id": "query-telemetry-via-mcp",
+      "name": "Query traces and evals over MCP",
+      "description": "Connects coding agents to Judgment's Streamable HTTP MCP server to run SQL queries on traces, inspect judge scores, and compare baselines."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.judgmentlabs.ai",
+  "quickstartUrl": "https://docs.judgmentlabs.ai/documentation",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.323Z",
+  "updatedAt": "2027-01-01T00:38:41.323Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted"
+  ]
+}

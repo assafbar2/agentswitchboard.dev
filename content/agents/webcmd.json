@@ -1,0 +1,66 @@
+{
+  "id": "webcmd",
+  "name": "Webcmd",
+  "slug": "webcmd",
+  "description": "Caches website navigational context into local sitemap memory as agents browse, compiling repeatable web workflows to cut browser token spend.",
+  "providerName": "AgentR",
+  "providerUrl": "https://github.com/agentrhq",
+  "agentUrl": "https://webcmd.dev/",
+  "categories": [
+    "browser-computer",
+    "memory-state"
+  ],
+  "tags": [
+    "browser-automation",
+    "playwright",
+    "sitemap-memory",
+    "web-scraping",
+    "coding-agents",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "control-live-browser",
+      "name": "Control Live Browser",
+      "description": "Inspects pages, clicks elements, types text, extracts data, and captures network calls in a real browser."
+    },
+    {
+      "id": "cache-sitemap-memory",
+      "name": "Cache Sitemap Memory",
+      "description": "Records observed website pages, states, actions, and APIs into local memory to avoid rediscovering known sites."
+    },
+    {
+      "id": "execute-compiled-web-commands",
+      "name": "Execute Web Commands",
+      "description": "Runs learned site workflows as fast structured CLI commands returning JSON output with reduced token usage."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @agentrhq/webcmd"
+  },
+  "quickstartUrl": "https://webcmd.dev/docs",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.004Z",
+  "updatedAt": "2027-01-01T00:38:41.004Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 20.6 or newer to install and run the CLI."
+  ]
+}

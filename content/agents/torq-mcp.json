@@ -1,0 +1,50 @@
+{
+  "id": "torq-mcp",
+  "name": "Torq MCP Server",
+  "slug": "torq-mcp",
+  "description": "Connects AI agents to Torq's AI SOC and security hyperautomation platform via remote OAuth 2.1 MCP and REST APIs for triage and case response.",
+  "providerName": "Torq",
+  "providerUrl": "https://torq.io",
+  "agentUrl": "https://kb.torq.io/en/",
+  "categories": [
+    "security",
+    "orchestration"
+  ],
+  "tags": [
+    "ai-soc",
+    "soar",
+    "security-hyperautomation",
+    "incident-response",
+    "remote-mcp",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "automate-soc-workflows",
+      "name": "Trigger security automation workflows",
+      "description": "Integrates across security stack tools to automate alert triage, verdict classification, and remediation workflows via Torq APIs and MCP."
+    },
+    {
+      "id": "investigate-security-cases",
+      "name": "Investigate and manage SOC cases",
+      "description": "Coordinates incident investigations, webhook event ingestion, and case management actions across enterprise security operations."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.393Z",
+  "updatedAt": "2027-01-01T00:38:41.393Z",
+  "deployment": [
+    "hosted"
+  ]
+}

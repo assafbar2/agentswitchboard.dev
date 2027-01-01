@@ -1,0 +1,67 @@
+{
+  "id": "qwen-audio-agent",
+  "name": "Qwen Audio Agent",
+  "slug": "qwen-audio-agent",
+  "description": "Runs a full-duplex real-time voice runtime that keeps AI agents speaking and listening while background tools and ACP or A2A tasks execute.",
+  "providerName": "QwenAudio",
+  "providerUrl": "https://github.com/QwenAudio",
+  "agentUrl": "https://qwenaudio.github.io/qwen-audio-agent/",
+  "categories": [
+    "voice-messaging",
+    "orchestration"
+  ],
+  "tags": [
+    "voice-runtime",
+    "full-duplex",
+    "speech-recognition",
+    "text-to-speech",
+    "acp",
+    "a2a"
+  ],
+  "skills": [
+    {
+      "id": "stream-voice-conversations",
+      "name": "Stream Voice Conversations",
+      "description": "Streams continuous real-time voice dialogue while background tools and delegated tasks run without blocking speech."
+    },
+    {
+      "id": "delegate-backend-tasks",
+      "name": "Delegate Backend Tasks",
+      "description": "Routes background work to ACP and A2A backend agents and reports results back into the live voice conversation."
+    },
+    {
+      "id": "control-desktop-by-voice",
+      "name": "Control Desktop Voice",
+      "description": "Controls macOS desktop applications, annotates screens, and updates running instructions mid-task through Skydive."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g qwen-audio-agent"
+  },
+  "quickstartUrl": "https://qwenaudio.github.io/qwen-audio-agent/getting-started/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.878Z",
+  "updatedAt": "2027-01-01T00:38:40.878Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Node.js 22.22.2+ for CLI installation; Skydive desktop control targets macOS."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "agentfield",
+  "name": "AgentField",
+  "slug": "agentfield",
+  "description": "Builds, deploys, and scales Python, Go, and TypeScript AI agents as signed microservices and REST APIs with a self-hosted control plane.",
+  "providerName": "AgentField",
+  "providerUrl": "https://github.com/Agent-Field",
+  "agentUrl": "https://agentfield.ai/",
+  "categories": [
+    "orchestration",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-runtime",
+    "microservices",
+    "control-plane",
+    "python-sdk",
+    "go-sdk",
+    "typescript-sdk"
+  ],
+  "skills": [
+    {
+      "id": "serve-agents-as-apis",
+      "name": "Serve Agents As APIs",
+      "description": "Deploys Python, Go, and TypeScript agent workers behind signed REST endpoints managed by the AgentField control plane."
+    },
+    {
+      "id": "orchestrate-subagent-fanout",
+      "name": "Orchestrate Subagent Fanout",
+      "description": "Fans out multi-step agent calls across models or coding harnesses with human approval pauses for low-confidence tasks."
+    },
+    {
+      "id": "run-control-plane",
+      "name": "Run Control Plane",
+      "description": "Deploys the open-source control plane locally or in Kubernetes to scale digital workers on your own infrastructure."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "docker",
+    "command": "docker run -p 8080:8080 agentfield/control-plane:latest"
+  },
+  "quickstartUrl": "https://agentfield.ai/docs/learn/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.020Z",
+  "updatedAt": "2027-01-01T00:38:41.020Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ]
+}

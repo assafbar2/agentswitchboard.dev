@@ -1,0 +1,59 @@
+{
+  "id": "open-ontologies",
+  "name": "Open Ontologies",
+  "slug": "open-ontologies",
+  "description": "Builds provenance-backed knowledge graphs and auditable production ontologies from documents with blast-radius proofs via Rust CLI and MCP.",
+  "providerName": "Tesseract Semantics",
+  "providerUrl": "https://github.com/fabio-rovai",
+  "agentUrl": "https://tesseractsemantics.com/",
+  "categories": [
+    "memory-state",
+    "data-analytics"
+  ],
+  "tags": [
+    "ontologies",
+    "knowledge-graph",
+    "owl",
+    "shacl",
+    "sparql",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "extract-provenance-graph",
+      "name": "Extract Provenance Knowledge Graphs",
+      "description": "Ingests PDFs, Word files, Markdown, and web pages into sentence-cited knowledge graphs that surface conflicting facts."
+    },
+    {
+      "id": "plan-and-verify-ontology-changes",
+      "name": "Plan and Verify Ontology Changes",
+      "description": "Plans, applies, and rolls back production OWL/SHACL ontology updates with blast-radius reports and auditable proofs."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install open-ontologies-lite"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.857Z",
+  "updatedAt": "2027-01-01T00:38:40.857Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted",
+    "hosted"
+  ]
+}

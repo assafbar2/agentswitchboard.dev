@@ -1,0 +1,54 @@
+{
+  "id": "agentconnect",
+  "name": "AgentConnect",
+  "slug": "agentconnect",
+  "description": "Coordinates multiple AI agents alongside human teams by @-mentioning agents across Slack, Teams, Discord, GitHub, GitLab, and webhooks.",
+  "providerName": "AgentConnect",
+  "providerUrl": "https://github.com/agentconnect-md",
+  "agentUrl": "https://www.agentconnect.md/",
+  "categories": [
+    "communication",
+    "orchestration"
+  ],
+  "tags": [
+    "multi-agent",
+    "slack",
+    "github",
+    "team-collaboration",
+    "agent-client-protocol",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "mention-agents-in-chat",
+      "name": "Invoke agents via @-mentions",
+      "description": "Triggers connected coding and task agents directly from Slack, Microsoft Teams, Google Chat, Discord, Telegram, GitHub, or GitLab threads."
+    },
+    {
+      "id": "coordinate-multi-agent-work",
+      "name": "Coordinate multi-agent workspaces",
+      "description": "Routes tasks across multiple agent runtimes and sandboxes so agents collaborate with teammates and each other inside shared channels."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.200Z",
+  "updatedAt": "2027-01-01T00:38:41.200Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted"
+  ]
+}

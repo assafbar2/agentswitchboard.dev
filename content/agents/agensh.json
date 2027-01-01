@@ -1,0 +1,56 @@
+{
+  "id": "agensh",
+  "name": "Agensh",
+  "slug": "agensh",
+  "description": "Coordinates decentralized teams of peer coding agents from a general-purpose harness and cross-agent skill.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://github.com/microsoft/Agensh",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "multi-agent",
+    "decentralized",
+    "agent-harness",
+    "claude-code",
+    "codex",
+    "copilot-cli"
+  ],
+  "skills": [
+    {
+      "id": "peer-team-launch",
+      "name": "Peer Team Launch",
+      "description": "Spawns cooperating teams of peer agents from Claude Code, Codex, Copilot CLI, or Pi using a single /agensh command."
+    },
+    {
+      "id": "decentralized-work-merging",
+      "name": "Decentralized Work Merging",
+      "description": "Splits complex writing or coding tasks across independent worker lanes that cross-check and merge deliverables."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.346Z",
+  "updatedAt": "2027-01-01T00:38:40.346Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Quickstart skill installer targets Linux systems and requires a supported coding-agent backend."
+  ]
+}

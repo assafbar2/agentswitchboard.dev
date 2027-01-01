@@ -1,0 +1,65 @@
+{
+  "id": "vexa",
+  "name": "Vexa",
+  "slug": "vexa",
+  "description": "Dispatches meeting bots to Google Meet, Microsoft Teams, and Zoom and streams real-time speaker-attributed transcripts over REST, WebSocket, and MCP.",
+  "providerName": "Vexa",
+  "providerUrl": "https://github.com/Vexa-ai",
+  "agentUrl": "https://vexa.ai/",
+  "categories": [
+    "voice-messaging",
+    "communication"
+  ],
+  "tags": [
+    "meeting-bot",
+    "transcription",
+    "speech-to-text",
+    "google-meet",
+    "microsoft-teams",
+    "mcp"
+  ],
+  "skills": [
+    {
+      "id": "dispatch-meeting-bots",
+      "name": "Dispatch Meeting Bots",
+      "description": "Sends automated bots into Google Meet, Microsoft Teams, and Zoom calls through the Vexa REST API or MCP server."
+    },
+    {
+      "id": "stream-live-transcripts",
+      "name": "Stream Live Transcripts",
+      "description": "Streams real-time multilingual, speaker-attributed meeting transcripts over WebSockets while calls are active."
+    },
+    {
+      "id": "retrieve-meeting-recordings",
+      "name": "Retrieve Meeting Recordings",
+      "description": "Lists recorded calls and fetches stored transcripts from hosted Vexa or self-hosted Postgres and object storage."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://docs.vexa.ai/vexa-mcp",
+  "apiBaseUrl": "https://api.cloud.vexa.ai",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.948Z",
+  "updatedAt": "2027-01-01T00:38:40.948Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Zoom bot audio and transcripts are not yet shown in this release; Jitsi tested with synthetic speakers only.",
+    "Self-hosting requires Docker Engine v26+ and either a Vexa token or a self-hosted speech transcription service."
+  ]
+}

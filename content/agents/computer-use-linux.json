@@ -1,0 +1,60 @@
+{
+  "id": "computer-use-linux",
+  "name": "computer-use-linux",
+  "slug": "computer-use-linux",
+  "description": "Controls native Linux desktops over MCP and CLI using semantic AT-SPI accessibility trees, screenshots, and window targeting on Wayland and X11.",
+  "providerName": "agent-sh",
+  "providerUrl": "https://github.com/agent-sh",
+  "agentUrl": "https://github.com/agent-sh/computer-use-linux",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "linux-desktop",
+    "wayland",
+    "x11",
+    "at-spi",
+    "mcp-server",
+    "computer-use",
+    "rust"
+  ],
+  "skills": [
+    {
+      "id": "inspect-linux-accessibility",
+      "name": "Inspect AT-SPI desktop trees",
+      "description": "Reads semantic AT-SPI accessibility trees and bounded screenshots across GNOME, KDE, Hyprland, Sway, niri, COSMIC, and X11 desktops."
+    },
+    {
+      "id": "synthesize-desktop-input",
+      "name": "Target windows and synthesize input",
+      "description": "Targets compositor windows, sends Wayland or X11 keyboard and pointer input, and returns single-round-trip post-action verification."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @avifen/computer-use-linux"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.273Z",
+  "updatedAt": "2027-01-01T00:38:41.273Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Targets Linux desktops only across Wayland compositors (GNOME, KDE, Hyprland, Sway, niri, COSMIC) and X11."
+  ]
+}

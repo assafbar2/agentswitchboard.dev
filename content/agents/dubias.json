@@ -1,0 +1,68 @@
+{
+  "id": "dubias",
+  "name": "Dubias",
+  "slug": "dubias",
+  "description": "Detects which underlying language model serves an API endpoint by scoring integer distribution fingerprints via CLI, SDKs, and web.",
+  "providerName": "Ikaleio",
+  "providerUrl": "https://github.com/Ikaleio",
+  "agentUrl": "https://lm.ikale.io/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "model-fingerprinting",
+    "llm-verification",
+    "api-auditing",
+    "tokenizer-probe",
+    "cli",
+    "sdk"
+  ],
+  "skills": [
+    {
+      "id": "fingerprint-api-model",
+      "name": "Fingerprint API Model",
+      "description": "Samples integer generation distributions from OpenAI or Anthropic-compatible endpoints and ranks closest reference models."
+    },
+    {
+      "id": "probe-model-tokenizer",
+      "name": "Probe Model Tokenizer",
+      "description": "Sends short diagnostic prompts to compare returned token usage counts against the expected tokenizer for a claimed model."
+    },
+    {
+      "id": "enroll-reference-samples",
+      "name": "Enroll Reference Samples",
+      "description": "Collects model reply samples, enrolls new entries into the local reference library, and retrains the classifier offline."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install lmfpd"
+  },
+  "quickstartUrl": "https://lm.ikale.io/docs/en",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.651Z",
+  "updatedAt": "2027-01-01T00:38:40.651Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "hosted",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Ranks only models enrolled in its reference library; unlisted models will still produce a top match from known models"
+  ]
+}

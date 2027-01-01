@@ -1,0 +1,66 @@
+{
+  "id": "jcodemunch-mcp",
+  "name": "jCodeMunch MCP",
+  "slug": "jcodemunch-mcp",
+  "description": "Retrieves exact source code symbols, outlines, and blast radius locally via tree-sitter AST indexing over MCP to cut agent token usage.",
+  "providerName": "jgravelle",
+  "providerUrl": "https://github.com/jgravelle",
+  "agentUrl": "https://jcodemunch.com/",
+  "categories": [
+    "code-devtools",
+    "memory-state"
+  ],
+  "tags": [
+    "tree-sitter",
+    "ast-search",
+    "symbol-retrieval",
+    "code-intelligence",
+    "token-optimization",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "retrieve-code-symbols",
+      "name": "Retrieve Code Symbols",
+      "description": "Fetches exact functions, classes, methods, and constants by byte offset from a local tree-sitter AST index."
+    },
+    {
+      "id": "inspect-module-outlines",
+      "name": "Inspect Module Outlines",
+      "description": "Inspects repository outlines, symbol trees, and tightly scoped context bundles without reading entire source files."
+    },
+    {
+      "id": "calculate-blast-radius",
+      "name": "Calculate Blast Radius",
+      "description": "Identifies dependent symbols and callers affected by a proposed code change through get_blast_radius."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx jcodemunch-mcp",
+  "install": {
+    "type": "pip",
+    "command": "pip install jcodemunch-mcp"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.988Z",
+  "updatedAt": "2027-01-01T00:38:40.988Z",
+  "pricing": "freemium",
+  "openSource": false,
+  "license": "Dual-Use",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Non-OSI Dual-Use License: free for personal and non-commercial use; commercial use requires a paid license."
+  ]
+}

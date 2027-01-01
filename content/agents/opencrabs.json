@@ -1,0 +1,55 @@
+{
+  "id": "opencrabs",
+  "name": "OpenCrabs",
+  "slug": "opencrabs",
+  "description": "Runs a single-binary Rust autonomous AI agent with TUI, CLI, daemon, and desktop modes for coding, research, scheduling, and messaging.",
+  "providerName": "OpenCrabs",
+  "providerUrl": "https://github.com/opencrabs",
+  "agentUrl": "https://opencrabs.com/",
+  "categories": [
+    "autonomous-agents"
+  ],
+  "tags": [
+    "rust",
+    "tui",
+    "daemon",
+    "multi-channel",
+    "self-improving",
+    "local-stt"
+  ],
+  "skills": [
+    {
+      "id": "run-autonomous-daemon",
+      "name": "Run autonomous CLI and daemon tasks",
+      "description": "Executes coding, file management, deep research, and scheduled jobs from a zero-telemetry single Rust binary with optional TUI."
+    },
+    {
+      "id": "connect-messaging-channels",
+      "name": "Bridge Telegram, Discord, Slack, and voice",
+      "description": "Connects to Telegram, WhatsApp, Discord, Slack, Trello, and on-device whisper.cpp speech-to-text for multi-channel agent operation."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install opencrabs"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.328Z",
+  "updatedAt": "2027-01-01T00:38:41.328Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

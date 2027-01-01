@@ -1,0 +1,64 @@
+{
+  "id": "acpx",
+  "name": "acpx",
+  "slug": "acpx",
+  "description": "Runs headless Agent Client Protocol (ACP) sessions from the command line so coding agents and orchestrators exchange structured prompts and outputs.",
+  "providerName": "OpenClaw",
+  "providerUrl": "https://github.com/openclaw",
+  "agentUrl": "https://acpx.sh/",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "acp",
+    "agent-client-protocol",
+    "coding-agents",
+    "headless-cli",
+    "session-management",
+    "nodejs"
+  ],
+  "skills": [
+    {
+      "id": "manage-acp-sessions",
+      "name": "Manage ACP Sessions",
+      "description": "Creates and persists repository-scoped ACP sessions across CLI invocations for Codex, Claude Code, OpenClaw, and Pi."
+    },
+    {
+      "id": "prompt-coding-agents",
+      "name": "Prompt Coding Agents",
+      "description": "Sends structured prompts and one-shot tasks to ACP-compatible coding agents with machine-readable JSON output."
+    },
+    {
+      "id": "control-agent-permissions",
+      "name": "Control Agent Permissions",
+      "description": "Configures per-session permission policies, output formats, and runtime lifecycle controls without PTY scraping."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g acpx@latest"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.867Z",
+  "updatedAt": "2027-01-01T00:38:40.867Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Pre-1.0 release with evolving CLI and runtime interfaces; requires Node.js 22.13 or newer."
+  ]
+}

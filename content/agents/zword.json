@@ -1,0 +1,58 @@
+{
+  "id": "zword",
+  "name": "Zword",
+  "slug": "zword",
+  "description": "Decompiles executables, libraries, firmware, and mobile packages into typed C with byte-level evidence via Rust CLI and MCP.",
+  "providerName": "sai2fast",
+  "providerUrl": "https://github.com/sai2fast",
+  "agentUrl": "https://zword.to/",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "reverse-engineering",
+    "decompiler",
+    "binary-analysis",
+    "rust",
+    "local-mcp",
+    "firmware"
+  ],
+  "skills": [
+    {
+      "id": "decompile-functions",
+      "name": "Decompile Binary Functions",
+      "description": "Decompiles machine code from executables, IPSWs, APKs, and firmware into typed C pseudocode citing exact addresses and bytes."
+    },
+    {
+      "id": "trace-callers-and-strings",
+      "name": "Trace Callers and Strings",
+      "description": "Locates functions, cross-references, imports, globals, and strings across large binaries in paged agent-friendly responses."
+    },
+    {
+      "id": "diff-binary-versions",
+      "name": "Diff Binary Versions",
+      "description": "Compares functions and recovered structures across binary revisions over a shared multi-agent MCP server."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.667Z",
+  "updatedAt": "2027-01-01T00:38:40.667Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

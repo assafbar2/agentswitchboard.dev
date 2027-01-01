@@ -1,0 +1,61 @@
+{
+  "id": "nvidia-oo-agents",
+  "name": "NVIDIA OO-Agents",
+  "slug": "nvidia-oo-agents",
+  "description": "Models agent state, prompts, tools, and typed interfaces inside single Python classes with a CLI and trace viewer.",
+  "providerName": "NVIDIA",
+  "providerUrl": "https://www.nvidia.com",
+  "agentUrl": "https://github.com/NVIDIA-NeMo/labs-OO-Agents",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "python-framework",
+    "object-oriented",
+    "trace-viewer",
+    "model-agnostic",
+    "evaluation",
+    "nemo"
+  ],
+  "skills": [
+    {
+      "id": "class-based-agent-modeling",
+      "name": "Class-Based Agent Modeling",
+      "description": "Encapsulates prompts, tools, state, and typed interfaces within single model-agnostic Python agent classes."
+    },
+    {
+      "id": "trace-viewer-inspection",
+      "name": "Trace Viewer Inspection",
+      "description": "Launches a local development trace viewer and evaluation runner via the nooa CLI to inspect agent execution."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "uv add nooa-cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.341Z",
+  "updatedAt": "2027-01-01T00:38:40.341Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Native Windows is unsupported; Windows users must run inside WSL 2."
+  ]
+}

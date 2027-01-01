@@ -1,0 +1,53 @@
+{
+  "id": "opensky",
+  "name": "Opensky",
+  "slug": "opensky",
+  "description": "Automates desktop apps across macOS, Windows, and Linux by voice or text using vision, a headless CLI, and cloud or Ollama models.",
+  "providerName": "saadkamal",
+  "providerUrl": "https://github.com/saadkamal",
+  "agentUrl": "https://saadkamal.github.io/opensky/",
+  "categories": [
+    "browser-computer",
+    "autonomous-agents",
+    "voice-messaging"
+  ],
+  "tags": [
+    "desktop-control",
+    "computer-use",
+    "voice-control",
+    "cross-platform",
+    "ollama",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "automate-desktop-ui",
+      "name": "Automate Desktop UI",
+      "description": "Reads screen contents, opens applications, points to buttons, and performs clicks, scrolls, and typing across windows."
+    },
+    {
+      "id": "control-desktop-by-voice",
+      "name": "Control Desktop by Voice",
+      "description": "Accepts spoken commands in 74 languages and asks for confirmation before executing sensitive messaging or checkout steps."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.642Z",
+  "updatedAt": "2027-01-01T00:38:40.642Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

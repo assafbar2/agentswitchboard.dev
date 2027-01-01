@@ -1,0 +1,62 @@
+{
+  "id": "bub-agent",
+  "name": "Bub",
+  "slug": "bub-agent",
+  "description": "Embeds a composable Python agent kernel and plugin runtime into custom apps, FastAPI services, CLIs, and messaging channels.",
+  "providerName": "Bub",
+  "providerUrl": "https://github.com/bubbuild",
+  "agentUrl": "https://bub.build/",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "python-sdk",
+    "agent-runtime",
+    "plugins",
+    "context-engineering",
+    "fastapi",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "embed-python-agent",
+      "name": "Embed Python agent kernel",
+      "description": "Configures models, custom tools, instructions, and tape-based conversation storage inside Python applications via bub.core.Agent."
+    },
+    {
+      "id": "extend-with-plugins",
+      "name": "Extend workflows with plugins and channels",
+      "description": "Loads reusable plugins, skills, and messaging channel integrations into the Bub CLI or an embedded FastAPI HTTP service."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://bub.build/install.sh | bash"
+  },
+  "quickstartUrl": "https://bub.build/docs/getting-started/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.177Z",
+  "updatedAt": "2027-01-01T00:38:41.177Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Python 3.12 or newer."
+  ]
+}

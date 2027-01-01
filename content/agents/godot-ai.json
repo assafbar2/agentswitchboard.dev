@@ -1,0 +1,55 @@
+{
+  "id": "godot-ai",
+  "name": "Godot AI",
+  "slug": "godot-ai",
+  "description": "Connects MCP coding agents directly to a running Godot 4.7+ editor to build scenes, edit GDScript, wire signals, and run game tests.",
+  "providerName": "hi-godot",
+  "providerUrl": "https://github.com/hi-godot",
+  "agentUrl": "https://github.com/hi-godot/godot-ai",
+  "categories": [
+    "code-devtools",
+    "content-media"
+  ],
+  "tags": [
+    "godot",
+    "game-development",
+    "local-mcp",
+    "scene-editing",
+    "gdscript",
+    "editor-plugin"
+  ],
+  "skills": [
+    {
+      "id": "inspect-and-build-scenes",
+      "name": "Inspect and Build Scenes",
+      "description": "Reads the live Godot scene tree, creates and modifies nodes, and connects signals directly inside the running editor."
+    },
+    {
+      "id": "edit-scripts-and-test",
+      "name": "Edit Scripts and Run Tests",
+      "description": "Modifies Godot project scripts and executes automated project checks from Claude Code, Codex, or Cursor over MCP."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.733Z",
+  "updatedAt": "2027-01-01T00:38:40.733Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Godot 4.7 or later in the 4.x series and the Godot AI editor plugin; v4 does not support Cherry Studio"
+  ]
+}

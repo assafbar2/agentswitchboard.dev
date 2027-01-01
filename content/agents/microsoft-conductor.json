@@ -1,0 +1,65 @@
+{
+  "id": "microsoft-conductor",
+  "name": "Microsoft Conductor",
+  "slug": "microsoft-conductor",
+  "description": "Runs repeatable, version-controlled multi-agent YAML workflows with deterministic Jinja2 routing, scripts, and MCP steps.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://github.com/microsoft/conductor",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "yaml-workflows",
+    "deterministic-routing",
+    "multi-agent",
+    "github-copilot",
+    "claude",
+    "ci-pipelines"
+  ],
+  "skills": [
+    {
+      "id": "deterministic-yaml-orchestration",
+      "name": "Deterministic YAML Orchestration",
+      "description": "Executes version-controlled multi-agent pipelines using Jinja2 conditional routing without spending tokens on routing."
+    },
+    {
+      "id": "parallel-and-subworkflows",
+      "name": "Parallel and Sub-Workflow Runs",
+      "description": "Fans out concurrent agent groups with static or dynamic for-each steps and composes reusable sub-workflows."
+    },
+    {
+      "id": "direct-script-and-mcp-steps",
+      "name": "Direct Script and MCP Steps",
+      "description": "Invokes shell scripts and MCP server tools deterministically inside workflows and routes on exit codes or JSON output."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install git+https://github.com/microsoft/conductor.git"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.428Z",
+  "updatedAt": "2027-01-01T00:38:40.428Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.12+ and configured provider credentials for Copilot, Claude, or other backends."
+  ]
+}

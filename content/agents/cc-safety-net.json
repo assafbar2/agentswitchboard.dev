@@ -1,0 +1,66 @@
+{
+  "id": "cc-safety-net",
+  "name": "CC Safety Net",
+  "slug": "cc-safety-net",
+  "description": "Blocks destructive Git, filesystem, and secret-access commands before execution across 18+ AI coding agent CLIs via pre-execution hooks.",
+  "providerName": "kenryu42",
+  "providerUrl": "https://github.com/kenryu42",
+  "agentUrl": "https://ccsafetynet.com/",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "guardrails",
+    "command-safety",
+    "git-safety",
+    "coding-agents",
+    "pre-execution-hook",
+    "secret-protection"
+  ],
+  "skills": [
+    {
+      "id": "block-destructive-commands",
+      "name": "Block Destructive Commands",
+      "description": "Parses shell tool calls before execution to block destructive Git, filesystem, and wrapped commands across 18+ CLIs."
+    },
+    {
+      "id": "protect-sensitive-files",
+      "name": "Protect Sensitive Files",
+      "description": "Checks coding agent tool calls before execution to stop reads or exfiltration of SSH keys, .env files, and secrets."
+    },
+    {
+      "id": "tune-safety-policies",
+      "name": "Tune Safety Policies",
+      "description": "Configures Standard, Strict, or Paranoid rule presets and verifies installed hooks via a local GUI and doctor CLI."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx -y cc-safety-net@latest install"
+  },
+  "quickstartUrl": "https://ccsafetynet.com/docs",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.056Z",
+  "updatedAt": "2027-01-01T00:38:41.056Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Pre-execution hook rather than an OS sandbox; does not isolate processes, filesystem permissions, or network egress.",
+    "Requires Node.js 22 or newer on macOS, Linux, or Windows."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "openappa",
+  "name": "OpenAPPA",
+  "slug": "openappa",
+  "description": "Enforces deterministic data-flow and tool-call policies between AI agents and their tools using declarative TOML contracts and event logs.",
+  "providerName": "Archestra AI",
+  "providerUrl": "https://github.com/archestra-ai",
+  "agentUrl": "https://www.openappa.com/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "guardrails",
+    "policy-engine",
+    "data-flow",
+    "tool-security",
+    "toml",
+    "sidecar"
+  ],
+  "skills": [
+    {
+      "id": "evaluate-tool-policies",
+      "name": "Evaluate tool-call policies deterministically",
+      "description": "Tracks sensitivity and trust across read data and checks every tool call against declarative TOML policy rules before execution."
+    },
+    {
+      "id": "run-policy-sidecar",
+      "name": "Run offline policy engine or sidecar",
+      "description": "Evaluates agent event logs in-process or via a local sidecar with zero network or file calls for repeatable allow or deny decisions."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://openappa.com/install.sh | sh"
+  },
+  "quickstartUrl": "https://openappa.com/how-it-works",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.182Z",
+  "updatedAt": "2027-01-01T00:38:41.182Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

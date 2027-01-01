@@ -1,0 +1,58 @@
+{
+  "id": "mcp-framework",
+  "name": "MCP Framework",
+  "slug": "mcp-framework",
+  "description": "Scaffolds and serves TypeScript Model Context Protocol servers with directory-based auto-discovery, Zod validation, and built-in OAuth 2.1 auth.",
+  "providerName": "QuantGeekDev",
+  "providerUrl": "https://github.com/QuantGeekDev",
+  "agentUrl": "https://www.mcp-framework.com/",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "mcp-framework",
+    "typescript",
+    "zod",
+    "oauth2",
+    "sse",
+    "streamable-http"
+  ],
+  "skills": [
+    {
+      "id": "scaffold-mcp-servers",
+      "name": "Scaffold TypeScript MCP servers",
+      "description": "Generates new MCP server projects and tool files via CLI with automatic directory discovery for tools, resources, and prompts."
+    },
+    {
+      "id": "serve-authenticated-transports",
+      "name": "Serve stdio, SSE, and HTTP Stream transports",
+      "description": "Validates Zod tool schemas at build time and serves MCP endpoints with built-in OAuth 2.1, JWT, or API key authentication."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g mcp-framework"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.357Z",
+  "updatedAt": "2027-01-01T00:38:41.357Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

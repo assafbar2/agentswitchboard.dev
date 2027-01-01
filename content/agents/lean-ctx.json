@@ -1,0 +1,63 @@
+{
+  "id": "lean-ctx",
+  "name": "LeanCTX",
+  "slug": "lean-ctx",
+  "description": "Filters task-relevant code context and enforces access controls between AI coding tools and local files via Rust CLI, MCP, hooks, and proxy.",
+  "providerName": "yvgude",
+  "providerUrl": "https://github.com/yvgude",
+  "agentUrl": "https://leanctx.com/",
+  "categories": [
+    "memory-state",
+    "security"
+  ],
+  "tags": [
+    "context-gateway",
+    "context-engineering",
+    "access-control",
+    "rust",
+    "local-mcp",
+    "audit-trail"
+  ],
+  "skills": [
+    {
+      "id": "select-task-context",
+      "name": "Select Task-Relevant Context",
+      "description": "Returns file outlines and targeted code slices instead of full files to cut token consumption for coding agents."
+    },
+    {
+      "id": "enforce-context-controls",
+      "name": "Enforce Access and Governance",
+      "description": "Applies local access and content rules across wrapped agents while recording auditable evidence of delivered context."
+    },
+    {
+      "id": "wrap-coding-agents",
+      "name": "Wrap Coding Agents",
+      "description": "Wires context filtering and local cockpit telemetry into Claude Code, Cursor, Codex, Windsurf, Cline, and Copilot."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://leanctx.com/install.sh | sh"
+  },
+  "quickstartUrl": "https://leanctx.com/docs/getting-started",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.814Z",
+  "updatedAt": "2027-01-01T00:38:40.814Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

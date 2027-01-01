@@ -1,0 +1,61 @@
+{
+  "id": "biomni",
+  "name": "Biomni",
+  "slug": "biomni",
+  "description": "Executes autonomous biomedical research tasks by combining LLM reasoning, retrieval-augmented planning, and code execution from Stanford SNAP.",
+  "providerName": "Stanford SNAP Lab",
+  "providerUrl": "https://github.com/snap-stanford",
+  "agentUrl": "https://biomni.stanford.edu/",
+  "categories": [
+    "research",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "biomedicine",
+    "scientific-research",
+    "hypothesis-generation",
+    "stanford",
+    "python",
+    "rag"
+  ],
+  "skills": [
+    {
+      "id": "execute-biomedical-workflows",
+      "name": "Execute Biomedical Workflows",
+      "description": "Plans and runs multi-step bioinformatics and biomedical analyses using retrieval-augmented reasoning and Python execution."
+    },
+    {
+      "id": "attach-external-mcp-tools",
+      "name": "Attach External MCP Tools",
+      "description": "Extends the biomedical research agent with external tool servers configured through YAML MCP definitions."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install biomni --upgrade"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.804Z",
+  "updatedAt": "2027-01-01T00:38:40.804Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "limitations": [
+    "Requires a large dedicated conda environment (biomni_e1) and external LLM provider API keys such as Anthropic or OpenAI"
+  ]
+}

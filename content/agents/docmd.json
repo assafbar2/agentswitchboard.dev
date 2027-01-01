@@ -1,0 +1,67 @@
+{
+  "id": "docmd",
+  "name": "docmd",
+  "slug": "docmd",
+  "description": "Compiles Markdown directories into zero-framework static documentation sites, offline vector search, llms.txt files, and an IDE MCP server.",
+  "providerName": "docmd",
+  "providerUrl": "https://github.com/docmd-io",
+  "agentUrl": "https://docmd.io/",
+  "categories": [
+    "code-devtools",
+    "language"
+  ],
+  "tags": [
+    "documentation",
+    "markdown-compiler",
+    "llms-txt",
+    "offline-search",
+    "static-site",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "compile-markdown-docs",
+      "name": "Compile Markdown Docs",
+      "description": "Generates zero-framework static HTML documentation sites with automatic routes and navigation from Markdown folders."
+    },
+    {
+      "id": "generate-agent-context",
+      "name": "Generate Agent Context",
+      "description": "Builds llms.txt, OKF knowledge graphs, offline Int8 vector search indexes, and an IDE MCP server from one source."
+    },
+    {
+      "id": "serve-offline-docs",
+      "name": "Serve Offline Docs",
+      "description": "Builds air-gapped documentation bundles runnable over file:// URLs or containerized static servers."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @docmd/core"
+  },
+  "quickstartUrl": "https://docs.docmd.io",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.025Z",
+  "updatedAt": "2027-01-01T00:38:41.025Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Node.js 20 or newer to run the local dev server and build static docs."
+  ]
+}

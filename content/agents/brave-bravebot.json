@@ -1,0 +1,60 @@
+{
+  "id": "brave-bravebot",
+  "name": "Brave bravebot",
+  "slug": "brave-bravebot",
+  "description": "Runs a terminal and ACP coding agent engineered with structural quarantine against indirect prompt injection.",
+  "providerName": "Brave",
+  "providerUrl": "https://brave.com",
+  "agentUrl": "https://github.com/brave/bravebot",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "prompt-injection",
+    "coding-agent",
+    "acp",
+    "terminal-agent",
+    "security-quarantine",
+    "brave"
+  ],
+  "skills": [
+    {
+      "id": "quarantined-prompt-defense",
+      "name": "Quarantined Prompt-Injection Defense",
+      "description": "Screens untrusted web pages, files, and emails so external data cannot redirect agent execution."
+    },
+    {
+      "id": "acp-and-session-migration",
+      "name": "ACP and Session Migration",
+      "description": "Imports Claude Code sessions and connects to Zed via Agent Client Protocol using AGENTS.md and .claude/skills."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @brave/bravebot"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.561Z",
+  "updatedAt": "2027-01-01T00:38:40.561Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MPL-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Early testing release; not yet an officially released or supported Brave product."
+  ]
+}

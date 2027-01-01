@@ -1,0 +1,61 @@
+{
+  "id": "freefall",
+  "name": "Freefall",
+  "slug": "freefall",
+  "description": "Controls desktop applications through real-time voice and screen streaming with a local MCP server and headless CLI.",
+  "providerName": "walidboulanouar",
+  "providerUrl": "https://github.com/walidboulanouar",
+  "agentUrl": "https://freefall.run/",
+  "categories": [
+    "browser-computer",
+    "voice-messaging",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "desktop-control",
+    "computer-use",
+    "voice-control",
+    "screen-streaming",
+    "local-mcp",
+    "macos"
+  ],
+  "skills": [
+    {
+      "id": "voice-screen-control",
+      "name": "Voice and Screen Control",
+      "description": "Streams desktop video and microphone audio to click, type, and navigate apps while you speak."
+    },
+    {
+      "id": "expose-desktop-mcp",
+      "name": "Desktop Automation via MCP",
+      "description": "Connects external coding agents such as Cursor to live desktop observation and GUI actions over local MCP."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.616Z",
+  "updatedAt": "2027-01-01T00:38:40.616Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Full support targets macOS 14+; Windows and Linux builds are currently in preview"
+  ]
+}

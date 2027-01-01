@@ -1,0 +1,66 @@
+{
+  "id": "cozyclay",
+  "name": "CozyClay",
+  "slug": "cozyclay",
+  "description": "Edits Three.js 3D scenes with coding agents over a built-in MCP server and CLI while preserving manual camera, pose, and timeline adjustments.",
+  "providerName": "CozyClay",
+  "providerUrl": "https://github.com/HaD0Yun",
+  "agentUrl": "https://cozyclay.org/",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "threejs",
+    "3d-editor",
+    "mcp-server",
+    "previsualization",
+    "storyboard",
+    "webgl",
+    "animation"
+  ],
+  "skills": [
+    {
+      "id": "author-threejs-scenes",
+      "name": "Author Three.js 3D scenes",
+      "description": "Writes and updates a single Three.js scene file over MCP or CLI while live-reloading changes in the browser 3D Studio editor."
+    },
+    {
+      "id": "stage-shots-and-cameras",
+      "name": "Stage shots and camera paths",
+      "description": "Positions 3D objects, sets camera paths and cuts, and keeps manual scene adjustments intact across subsequent agent rewrites."
+    },
+    {
+      "id": "export-reference-videos",
+      "name": "Export reference video passes",
+      "description": "Renders the 3D timeline into MP4 video, depth, blur, and mosaic reference passes for downstream video generation models."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx cozyclay@4"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.146Z",
+  "updatedAt": "2027-01-01T00:38:41.146Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Open-source AGPL-3.0 repo is the 3D Studio; CozyClay Desktop (Mac app) is a separate product."
+  ]
+}

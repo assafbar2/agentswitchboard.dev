@@ -1,0 +1,57 @@
+{
+  "id": "manimgx",
+  "name": "ManimGX",
+  "slug": "manimgx",
+  "description": "Renders GPU-accelerated 3D and mathematical animations for AI agents using a Rust wgpu engine with a Manim CE-compatible Python and browser API.",
+  "providerName": "Academa Labs",
+  "providerUrl": "https://github.com/academa-labs",
+  "agentUrl": "https://manimgx.academa.ai/",
+  "categories": [
+    "content-media"
+  ],
+  "tags": [
+    "animation",
+    "math-visualization",
+    "3d-rendering",
+    "manim",
+    "rust-wgpu",
+    "video-generation"
+  ],
+  "skills": [
+    {
+      "id": "render-math-animations",
+      "name": "Render Math Animations",
+      "description": "Compiles Manim-compatible Python scene scripts into GPU-accelerated 2D and 3D MP4 animations via Rust and wgpu."
+    },
+    {
+      "id": "run-browser-animations",
+      "name": "Run Browser Animations",
+      "description": "Executes Python animation scenes directly in web browsers via Pyodide and the ManimGX npm package."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install manimgx"
+  },
+  "quickstartUrl": "https://manimgx.academa.ai/user-guide/quickstart/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.936Z",
+  "updatedAt": "2027-01-01T00:38:40.936Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

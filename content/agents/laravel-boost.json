@@ -1,0 +1,48 @@
+{
+  "id": "laravel-boost",
+  "name": "Laravel Boost",
+  "slug": "laravel-boost",
+  "description": "Equips AI coding assistants with Laravel framework context, schema inspection, and structured local MCP tools for PHP development.",
+  "providerName": "Laravel",
+  "providerUrl": "https://laravel.com",
+  "agentUrl": "https://laravel.com/php/docs/13.x/boost",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "laravel",
+    "php",
+    "local-mcp",
+    "framework-context",
+    "coding-assistant",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "inspect-laravel-context",
+      "name": "Inspect Laravel App Context",
+      "description": "Retrieves Laravel-specific conventions, application structure, and database schema context for local MCP coding clients."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://laravel.com/php/docs/13.x/boost",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.852Z",
+  "updatedAt": "2027-01-01T00:38:40.852Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

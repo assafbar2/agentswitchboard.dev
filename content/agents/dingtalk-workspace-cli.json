@@ -1,0 +1,60 @@
+{
+  "id": "dingtalk-workspace-cli",
+  "name": "DingTalk Workspace CLI",
+  "slug": "dingtalk-workspace-cli",
+  "description": "Connects humans and AI agents to DingTalk enterprise workspace services through an OAuth-scoped, audit-logged Go CLI (dws).",
+  "providerName": "DingTalk",
+  "providerUrl": "https://github.com/DingTalk-Real-AI",
+  "agentUrl": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
+  "categories": [
+    "communication",
+    "productivity"
+  ],
+  "tags": [
+    "dingtalk",
+    "enterprise-cli",
+    "oauth2",
+    "workspace",
+    "audit-logging",
+    "golang"
+  ],
+  "skills": [
+    {
+      "id": "query-dingtalk-workspace",
+      "name": "Query DingTalk Workspace",
+      "description": "Invokes DingTalk enterprise workspace services from the command line with structured JSON, table, and dry-run modes."
+    },
+    {
+      "id": "authenticate-device-oauth",
+      "name": "Authenticate via Device OAuth",
+      "description": "Authenticates agent sessions using OAuth device-flow, domain allowlisting, and least-privilege enterprise scopes."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g dingtalk-workspace-cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.743Z",
+  "updatedAt": "2027-01-01T00:38:40.743Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires DingTalk enterprise administrator authorization for enterprise data access",
+    "Linux prebuilt binaries require glibc 2.17+; musl-based distributions such as Alpine are not supported"
+  ]
+}

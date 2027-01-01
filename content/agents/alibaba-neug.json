@@ -1,0 +1,54 @@
+{
+  "id": "alibaba-neug",
+  "name": "Alibaba NeuG",
+  "slug": "alibaba-neug",
+  "description": "Indexes graph structure, HNSW vectors, and BM25 full-text in an embedded or service transactional database for agents.",
+  "providerName": "Alibaba",
+  "providerUrl": "https://www.alibabacloud.com",
+  "agentUrl": "https://github.com/alibaba/neug",
+  "categories": [
+    "memory-state",
+    "data-analytics"
+  ],
+  "tags": [
+    "graph-database",
+    "cypher",
+    "hybrid-search",
+    "hnsw",
+    "bm25",
+    "knowledge-graph"
+  ],
+  "skills": [
+    {
+      "id": "transactional-cypher-graph",
+      "name": "Transactional Cypher Queries",
+      "description": "Executes ACID Cypher graph queries and in-place graph analytics either embedded in-process or behind a database service."
+    },
+    {
+      "id": "hybrid-vector-and-fts",
+      "name": "Hybrid Vector and Full-Text Search",
+      "description": "Combines HNSW vector similarity, BM25 keyword search, and graph traversal over a single unified agentic data index."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.513Z",
+  "updatedAt": "2027-01-01T00:38:40.513Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

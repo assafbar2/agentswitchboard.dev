@@ -1,0 +1,58 @@
+{
+  "id": "0security",
+  "name": "0security",
+  "slug": "0security",
+  "description": "Tests, scans, and remediates vulnerabilities in codebases and AI applications with automated security reviews, branch fixes, and prompt evals.",
+  "providerName": "0security",
+  "providerUrl": "https://github.com/0sec-labs",
+  "agentUrl": "https://0.security/docs",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "application-security",
+    "vulnerability-scanner",
+    "code-security",
+    "prompt-evals",
+    "prompt-optimization",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "scan-and-fix-code",
+      "name": "Scan Fix Code",
+      "description": "Reviews code changes for security vulnerabilities, proposes patches on a branch, and runs your project test suite."
+    },
+    {
+      "id": "evaluate-ai-prompts",
+      "name": "Evaluate AI Prompts",
+      "description": "Compares prompts, models, and assertions across evaluation datasets and scores production traces in CI pipelines."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g 0security"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.098Z",
+  "updatedAt": "2027-01-01T00:38:41.098Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

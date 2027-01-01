@@ -1,0 +1,64 @@
+{
+  "id": "strands-shell",
+  "name": "Strands Shell",
+  "slug": "strands-shell",
+  "description": "Executes 50+ Bourne shell commands in-process with sub-millisecond startup, virtual filesystem isolation, and MCP tools.",
+  "providerName": "AWS",
+  "providerUrl": "https://aws.amazon.com",
+  "agentUrl": "https://github.com/strands-agents/shell",
+  "categories": [
+    "infrastructure",
+    "security"
+  ],
+  "tags": [
+    "sandboxed-shell",
+    "virtual-filesystem",
+    "mcp-server",
+    "strands-agents",
+    "credential-injection",
+    "in-process"
+  ],
+  "skills": [
+    {
+      "id": "in-process-shell-mcp",
+      "name": "In-Process Shell MCP Tools",
+      "description": "Runs shell and file MCP tools in-process with sub-millisecond startup and no Docker daemon."
+    },
+    {
+      "id": "kernel-network-and-secrets",
+      "name": "Kernel Network and Secret Isolation",
+      "description": "Checks URL allowlists and injects API credentials inside the kernel so agents cannot read raw secret values."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx strands-shell --mcp",
+  "install": {
+    "type": "pip",
+    "command": "pip install strands-shell"
+  },
+  "quickstartUrl": "https://strandsagents.com/docs/user-guide/shell/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.470Z",
+  "updatedAt": "2027-01-01T00:38:40.470Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Supports macOS, Linux, and WASM via an in-process virtual filesystem; native Windows is not listed."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "openosint",
+  "name": "OpenOSINT",
+  "slug": "openosint",
+  "description": "Investigates domains, companies, emails, and handles using 22 passive public-source OSINT checks behind a CLI, web board, and MCP server.",
+  "providerName": "OpenOSINT",
+  "providerUrl": "https://github.com/OpenOSINT",
+  "agentUrl": "https://openosint.tech/",
+  "categories": [
+    "research",
+    "security"
+  ],
+  "tags": [
+    "osint",
+    "passive-recon",
+    "threat-intelligence",
+    "domain-security",
+    "investigation",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "run-passive-recon",
+      "name": "Run Passive Recon",
+      "description": "Investigates domains, companies, emails, and handles using 22 public-source tools with sourced check verdicts."
+    },
+    {
+      "id": "check-domain-exposure",
+      "name": "Check Domain Exposure",
+      "description": "Audits DMARC, registration, TLS, and HTTP security headers and grades exposure with detailed check statuses."
+    },
+    {
+      "id": "serve-osint-mcp",
+      "name": "Serve OSINT MCP",
+      "description": "Runs OpenOSINT as a local stdio MCP server for Claude Desktop, Claude Code, Cursor, and custom investigation agents."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx --from openosint openosint-mcp",
+  "install": {
+    "type": "pip",
+    "command": "pip install openosint"
+  },
+  "quickstartUrl": "https://openosint.tech/docs/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.088Z",
+  "updatedAt": "2027-01-01T00:38:41.088Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "limitations": [
+    "Passive public-source checks by default; active domain checks require --allow-active.",
+    "Live Google search tools require optional Bright Data setup; local CLI needs Python 3.10+ or uv."
+  ]
+}

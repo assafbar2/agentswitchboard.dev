@@ -1,0 +1,59 @@
+{
+  "id": "autocontext",
+  "name": "autocontext",
+  "slug": "autocontext",
+  "description": "Evaluates agent runs recursively, distills lessons into reusable playbooks and datasets, and exposes improvement tools over CLI and MCP.",
+  "providerName": "Greyhaven AI",
+  "providerUrl": "https://github.com/greyhaven-ai",
+  "agentUrl": "https://github.com/greyhaven-ai/autocontext",
+  "categories": [
+    "orchestration",
+    "memory-state"
+  ],
+  "tags": [
+    "self-improvement",
+    "agent-harness",
+    "playbooks",
+    "evaluation",
+    "mcp-server",
+    "traces"
+  ],
+  "skills": [
+    {
+      "id": "evaluate-and-distill-runs",
+      "name": "Evaluate runs and distill playbooks",
+      "description": "Executes tasks against evaluation criteria, discards failed paths, and saves reusable lessons, traces, reports, and playbooks for future runs."
+    },
+    {
+      "id": "serve-autocontext-mcp",
+      "name": "Serve improvement tools over MCP",
+      "description": "Launches a local MCP server via autoctx serve mcp so Claude Code, Cursor, and other clients query playbooks and run evaluations."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "bunx autoctx serve mcp",
+  "install": {
+    "type": "pip",
+    "command": "uv pip install autocontext==0.19.1"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.225Z",
+  "updatedAt": "2027-01-01T00:38:41.225Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

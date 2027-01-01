@@ -1,0 +1,65 @@
+{
+  "id": "chorus-aidlc",
+  "name": "Chorus",
+  "slug": "chorus-aidlc",
+  "description": "Orchestrates teams of coding agents and human verification gates across specs, task DAGs, execution, and code review in one pipeline.",
+  "providerName": "Chorus-AIDLC",
+  "providerUrl": "https://github.com/Chorus-AIDLC",
+  "agentUrl": "https://chorus-ai.dev/",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "agent-harness",
+    "multi-agent",
+    "human-in-the-loop",
+    "task-dag",
+    "sdlc",
+    "kanban"
+  ],
+  "skills": [
+    {
+      "id": "plan-proposal-dags",
+      "name": "Draft PRDs and task DAGs",
+      "description": "Transforms product ideas through structured Q&A elaboration into reviewed proposals and dependency-validated task graphs."
+    },
+    {
+      "id": "enforce-agent-permissions",
+      "name": "Enforce per-stage actor permissions",
+      "description": "Assigns fine-grained write, review, and admin permissions across human reviewers and specialized agent teams per project."
+    },
+    {
+      "id": "manage-isolated-reviews",
+      "name": "Run isolated agent review sessions",
+      "description": "Executes verification reviews in clean sessions separate from development memory while tracking session lifecycle and recovery."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @chorus-aidlc/chorus@0.21.0"
+  },
+  "quickstartUrl": "https://doc.chorus-ai.dev",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.248Z",
+  "updatedAt": "2027-01-01T00:38:41.248Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ]
+}

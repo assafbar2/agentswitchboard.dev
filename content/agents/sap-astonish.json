@@ -1,0 +1,62 @@
+{
+  "id": "sap-astonish",
+  "name": "SAP Astonish",
+  "slug": "sap-astonish",
+  "description": "Operates a multi-tenant Go AI agent platform with CLI, three-tier team memory, reusable flows, and sandboxes.",
+  "providerName": "SAP",
+  "providerUrl": "https://www.sap.com",
+  "agentUrl": "https://github.com/SAP/astonish",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "multi-tenant",
+    "team-memory",
+    "golang",
+    "reusable-flows",
+    "generative-ui",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "three-tier-team-memory",
+      "name": "Three-Tier Team Memory",
+      "description": "Compounds solved problems across personal, team, and organization memory scopes backed by SQLite or PostgreSQL."
+    },
+    {
+      "id": "flow-distillation-and-ui",
+      "name": "Flow Distillation and Generative UI",
+      "description": "Distills successful tool-use sessions into reusable flows and builds interactive apps or decks from plain English."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install SAP/astonish/astonish"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.566Z",
+  "updatedAt": "2027-01-01T00:38:40.566Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Multi-tenant platform mode requires PostgreSQL; personal standalone mode uses SQLite."
+  ]
+}

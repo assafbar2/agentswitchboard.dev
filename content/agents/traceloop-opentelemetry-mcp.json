@@ -1,0 +1,62 @@
+{
+  "id": "traceloop-opentelemetry-mcp",
+  "name": "Traceloop OpenTelemetry MCP Server",
+  "slug": "traceloop-opentelemetry-mcp",
+  "description": "Queries distributed OpenTelemetry and OpenLLMetry traces across Jaeger, Tempo, and Traceloop via a local MCP server.",
+  "providerName": "Traceloop",
+  "providerUrl": "https://www.traceloop.com",
+  "agentUrl": "https://github.com/traceloop/opentelemetry-mcp-server",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "opentelemetry",
+    "openllmetry",
+    "jaeger",
+    "tempo",
+    "mcp-server",
+    "distributed-tracing"
+  ],
+  "skills": [
+    {
+      "id": "multi-backend-trace-query",
+      "name": "Multi-Backend Trace Querying",
+      "description": "Searches OpenTelemetry traces across Jaeger, Grafana Tempo, and Traceloop from MCP clients to debug production errors."
+    },
+    {
+      "id": "llm-token-and-cost-analysis",
+      "name": "LLM Token and Cost Analysis",
+      "description": "Inspects OpenLLMetry semantic spans to identify slow calls, compare model performance, and track token spend from IDEs."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx opentelemetry-mcp",
+  "install": {
+    "type": "pip",
+    "command": "pip install opentelemetry-mcp"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.508Z",
+  "updatedAt": "2027-01-01T00:38:40.508Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.11+ and a reachable Jaeger, Tempo, or Traceloop backend (Traceloop Cloud needs an API key)."
+  ]
+}

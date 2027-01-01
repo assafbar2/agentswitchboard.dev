@@ -1,0 +1,59 @@
+{
+  "id": "openlit",
+  "name": "OpenLIT",
+  "slug": "openlit",
+  "description": "Traces, evaluates, and guards AI agents and LLM applications with OpenTelemetry-native observability, prompt management, and cost monitoring.",
+  "providerName": "OpenLIT",
+  "providerUrl": "https://github.com/openlit",
+  "agentUrl": "https://openlit.io/",
+  "categories": [
+    "infrastructure",
+    "security"
+  ],
+  "tags": [
+    "opentelemetry",
+    "llm-observability",
+    "evals",
+    "guardrails",
+    "cost-tracking",
+    "gpu-monitoring"
+  ],
+  "skills": [
+    {
+      "id": "trace-agent-runs",
+      "name": "Trace Agent Runs",
+      "description": "Captures OpenTelemetry traces across LLM calls, tool calls, MCP requests, and retrievals for 70+ agent frameworks."
+    },
+    {
+      "id": "evaluate-agent-quality",
+      "name": "Evaluate Agent Quality",
+      "description": "Scores production traces with LLM-as-a-judge, programmatic checks, human feedback, and automated CI quality gates."
+    },
+    {
+      "id": "guard-agent-runtime",
+      "name": "Guard Agent Runtime",
+      "description": "Detects prompt injection, sensitive topics, and policy violations at runtime while tracking token spend and GPU usage."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://docs.openlit.io/latest/overview",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.931Z",
+  "updatedAt": "2027-01-01T00:38:40.931Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "simbox",
+  "name": "simbox",
+  "slug": "simbox",
+  "description": "Reproduces bugs, injects HTTP faults, diffs SQLite/JSON/plist state, and drives iOS, Android, and macOS simulators via CLI and stdio MCP.",
+  "providerName": "anshpay",
+  "providerUrl": "https://github.com/anshpay",
+  "agentUrl": "https://github.com/anshpay/simbox",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "mobile-testing",
+    "fault-injection",
+    "ios-simulator",
+    "android-emulator",
+    "local-mcp",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "inject-and-replay-faults",
+      "name": "Inject and Replay HTTP Faults",
+      "description": "Arms deterministic HTTP faults, advances virtual clocks, and replays recorded failure traces to reproduce bugs reliably."
+    },
+    {
+      "id": "snapshot-and-diff-app-state",
+      "name": "Snapshot and Diff App State",
+      "description": "Captures, forks, restores, and diffs SQLite, JSON, and plist application state across simulator runs."
+    },
+    {
+      "id": "bisect-and-verify-fixes",
+      "name": "Shrink and Bisect Failures",
+      "description": "Shrinks minimal failing event sequences, checks behavioral equivalence, and verifies bug fixes across 19 MCP tools."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "uv tool install simbox==0.5.0"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.842Z",
+  "updatedAt": "2027-01-01T00:38:40.842Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.12+; native Rust verification engine and MCP server wheels ship for Linux x86-64/ARM64 and macOS",
+    "Cross-platform iPhone parity probes and full dual-OS save replay remain experimental or in progress"
+  ]
+}

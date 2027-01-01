@@ -1,0 +1,57 @@
+{
+  "id": "drata-mcp",
+  "name": "Drata MCP Server",
+  "slug": "drata-mcp",
+  "description": "Connects AI clients to Drata compliance controls, monitoring tests, risks, policies, and audit evidence via hosted OAuth MCP.",
+  "providerName": "Drata",
+  "providerUrl": "https://drata.com",
+  "agentUrl": "https://developers.drata.com/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "compliance",
+    "grc",
+    "audit-readiness",
+    "risk-management",
+    "mcp-server",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "compliance-gap-querying",
+      "name": "Compliance Gap Querying",
+      "description": "Queries failed monitoring tests, control gaps, frameworks, policies, and personnel status via role-scoped OAuth MCP."
+    },
+    {
+      "id": "risk-and-evidence-reporting",
+      "name": "Risk and Evidence Reporting",
+      "description": "Generates real-time risk, vendor, device, and audit-evidence reports mapped to Drata Public API v2 operations."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.drata.com/mcp/",
+  "quickstartUrl": "https://developers.drata.com/developer-portal/v2/mcp-server/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.587Z",
+  "updatedAt": "2027-01-01T00:38:40.587Z",
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Requires a Drata administrator to configure OAuth scopes; access is bounded by each user's assigned roles.",
+    "Drata Public API enforces a rate limit of 500 requests per minute per unique source IP."
+  ]
+}

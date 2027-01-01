@@ -1,0 +1,62 @@
+{
+  "id": "backplane-cad",
+  "name": "Backplane",
+  "slug": "backplane-cad",
+  "description": "Runs an open-source Rust hardware design workspace where coding agents edit KiCad, SolidCraft, and FreeCAD designs with live inspection.",
+  "providerName": "BackplaneWorks",
+  "providerUrl": "https://github.com/BackplaneWorks",
+  "agentUrl": "https://backplaneworks.com/",
+  "categories": [
+    "code-devtools",
+    "content-media"
+  ],
+  "tags": [
+    "kicad",
+    "hardware-design",
+    "pcb",
+    "cad",
+    "freecad",
+    "rust",
+    "electrical-engineering"
+  ],
+  "skills": [
+    {
+      "id": "edit-kicad-boards",
+      "name": "Edit KiCad boards and schematics",
+      "description": "Modifies PCB layouts and schematics directly through KiCad IPC APIs while displaying live 3D, board, and schematic viewers."
+    },
+    {
+      "id": "export-fabrication-outputs",
+      "name": "Run ERC/DRC and export fabrication files",
+      "description": "Executes kicad-cli electrical and design rule checks and generates deterministic BOM, Gerber, PDF, and netlist fabrication outputs."
+    },
+    {
+      "id": "checkpoint-design-revisions",
+      "name": "Checkpoint and review hardware history",
+      "description": "Records board and schematic edits in Git, compares revisions, traces nets across history, and pins review comments to specific parts."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://backplaneworks.com/install.sh | sh"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.151Z",
+  "updatedAt": "2027-01-01T00:38:41.151Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

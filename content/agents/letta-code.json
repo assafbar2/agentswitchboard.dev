@@ -1,0 +1,62 @@
+{
+  "id": "letta-code",
+  "name": "Letta Code",
+  "slug": "letta-code",
+  "description": "Persists agent memory, Git-tracked context (MemFS), skills, and identity across sessions in a self-improving coding CLI harness.",
+  "providerName": "Letta",
+  "providerUrl": "https://github.com/letta-ai",
+  "agentUrl": "https://github.com/letta-ai/letta-code",
+  "categories": [
+    "code-devtools",
+    "memory-state"
+  ],
+  "tags": [
+    "stateful-agents",
+    "coding-cli",
+    "agent-memory",
+    "memfs",
+    "continual-learning",
+    "subagents"
+  ],
+  "skills": [
+    {
+      "id": "rewrite-persistent-memory",
+      "name": "Rewrite Persistent Memory",
+      "description": "Updates memory blocks, learned skills, and Git-backed MemFS context across long-horizon coding sessions."
+    },
+    {
+      "id": "spawn-background-subagents",
+      "name": "Spawn Background Subagents",
+      "description": "Delegates parallel tasks to general-purpose, forked, or recall subagents and searches across prior agent conversations."
+    },
+    {
+      "id": "connect-messaging-channels",
+      "name": "Connect Messaging Channels",
+      "description": "Continues sessions with the same stateful coding agent from CLI, browser, Slack, Telegram, Discord, or custom channels."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @letta-ai/letta-code"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.809Z",
+  "updatedAt": "2027-01-01T00:38:40.809Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "hosted"
+  ]
+}

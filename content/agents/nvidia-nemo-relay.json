@@ -1,0 +1,56 @@
+{
+  "id": "nvidia-nemo-relay",
+  "name": "NVIDIA NeMo Relay",
+  "slug": "nvidia-nemo-relay",
+  "description": "Wraps agent model and tool calls across Python, Node.js, and Rust to observe traces, control scopes, and run middleware.",
+  "providerName": "NVIDIA",
+  "providerUrl": "https://www.nvidia.com",
+  "agentUrl": "https://docs.nvidia.com/nemo/relay",
+  "categories": [
+    "orchestration",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-runtime",
+    "middleware",
+    "observability",
+    "opentelemetry",
+    "nemo",
+    "tool-interception"
+  ],
+  "skills": [
+    {
+      "id": "call-middleware-wrapping",
+      "name": "Call Middleware Wrapping",
+      "description": "Intercepts LLM and tool calls across Python, Node.js, and Rust agents to manage execution scopes and lifecycle events."
+    },
+    {
+      "id": "harness-trace-recording",
+      "name": "Harness Trace Recording",
+      "description": "Records local coding-agent sessions with observability plugins and exports traces to Arize Phoenix or OTel backends."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://docs.nvidia.com/nemo/relay/getting-started/quick-start",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.480Z",
+  "updatedAt": "2027-01-01T00:38:40.480Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

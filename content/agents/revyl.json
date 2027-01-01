@@ -1,0 +1,52 @@
+{
+  "id": "revyl",
+  "name": "Revyl",
+  "slug": "revyl",
+  "description": "Verifies app changes on cloud iOS simulators, Android emulators, web browsers, and macOS workspaces for coding agents via hosted MCP and CLI.",
+  "providerName": "Revyl",
+  "providerUrl": "https://revyl.com",
+  "agentUrl": "https://revyl.com",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "ios-simulator",
+    "android-emulator",
+    "mobile-testing",
+    "cloud-devices",
+    "remote-mcp",
+    "e2e-testing"
+  ],
+  "skills": [
+    {
+      "id": "drive-cloud-devices",
+      "name": "Drive cloud mobile and browser sessions",
+      "description": "Launches cloud iOS, Android, and browser sessions over Streamable HTTP MCP to verify code changes across mobile and macOS runtimes."
+    },
+    {
+      "id": "run-saved-app-tests",
+      "name": "Run natural-language tests and query Atlas",
+      "description": "Runs saved mobile app test flows for Expo, React Native, or Flutter and queries Atlas records of observed app screens and behaviors."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://backend.revyl.ai/api/v1/mcp",
+  "quickstartUrl": "https://docs.revyl.com/agents/mcp",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.368Z",
+  "updatedAt": "2027-01-01T00:38:41.368Z",
+  "deployment": [
+    "hosted"
+  ]
+}

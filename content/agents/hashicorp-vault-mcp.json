@@ -1,0 +1,58 @@
+{
+  "id": "hashicorp-vault-mcp",
+  "name": "HashiCorp Vault MCP Server",
+  "slug": "hashicorp-vault-mcp",
+  "description": "Manages HashiCorp Vault KV secrets and secret mounts from MCP clients over local stdio or Streamable HTTP.",
+  "providerName": "HashiCorp",
+  "providerUrl": "https://www.hashicorp.com",
+  "agentUrl": "https://github.com/hashicorp/vault-mcp-server",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "hashicorp-vault",
+    "secrets-management",
+    "mcp-server",
+    "kv-store",
+    "streamable-http",
+    "stdio"
+  ],
+  "skills": [
+    {
+      "id": "vault-mount-management",
+      "name": "Vault Mount Management",
+      "description": "Creates, lists, and deletes HashiCorp Vault KV v1 and KV v2 secret mounts through authenticated MCP sessions."
+    },
+    {
+      "id": "kv-secret-operations",
+      "name": "KV Secret Operations",
+      "description": "Reads, writes, lists, and deletes Vault secrets or individual keys under configured paths over stdio or Streamable HTTP."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.556Z",
+  "updatedAt": "2027-01-01T00:38:40.556Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MPL-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Intended for local or trusted-network use only; do not connect untrusted MCP clients or LLMs.",
+    "Requires a running HashiCorp Vault server and a valid VAULT_TOKEN."
+  ]
+}

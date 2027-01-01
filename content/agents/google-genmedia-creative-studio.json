@@ -1,0 +1,61 @@
+{
+  "id": "google-genmedia-creative-studio",
+  "name": "Google Cloud GenMedia Creative Studio",
+  "slug": "google-genmedia-creative-studio",
+  "description": "Generates video, images, music, and speech on Google Cloud AI via a web studio, seven MCP servers, and agent skills.",
+  "providerName": "Google Cloud",
+  "providerUrl": "https://cloud.google.com",
+  "agentUrl": "https://github.com/GoogleCloudPlatform/genmedia-creative-studio",
+  "categories": [
+    "content-media",
+    "orchestration"
+  ],
+  "tags": [
+    "generative-media",
+    "vertex-ai",
+    "veo",
+    "lyria",
+    "gemini",
+    "mcp-server"
+  ],
+  "skills": [
+    {
+      "id": "multimodal-media-generation",
+      "name": "Multimodal Media Generation",
+      "description": "Creates video, imagery, music, and speech assets through Google Cloud Veo, Lyria, Gemini, and Chirp 3 models."
+    },
+    {
+      "id": "genmedia-mcp-servers",
+      "name": "GenMedia MCP Servers",
+      "description": "Connects coding harnesses to seven official GenMedia MCP servers and eleven cross-harness creative agent skills."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -sL https://raw.githubusercontent.com/GoogleCloudPlatform/genmedia-creative-studio/main/experiments/mcp-genmedia/mcp-genmedia-go/install-online.sh | bash"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.356Z",
+  "updatedAt": "2027-01-01T00:38:40.356Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Demonstration project only; not an officially supported Google product or intended for production."
+  ]
+}

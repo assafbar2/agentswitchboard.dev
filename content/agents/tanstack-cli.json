@@ -1,0 +1,58 @@
+{
+  "id": "tanstack-cli",
+  "name": "TanStack CLI",
+  "slug": "tanstack-cli",
+  "description": "Scaffolds and manages TanStack Start and Router apps with add-ons, JSON CLI introspection, documentation search, and MCP support.",
+  "providerName": "TanStack",
+  "providerUrl": "https://github.com/TanStack",
+  "agentUrl": "https://tanstack.com/cli/latest",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "tanstack",
+    "scaffolding",
+    "react",
+    "typescript",
+    "cli",
+    "mcp-server",
+    "vite"
+  ],
+  "skills": [
+    {
+      "id": "scaffold-tanstack-apps",
+      "name": "Scaffold TanStack Start and Router apps",
+      "description": "Creates full-stack SSR or router-only React and Solid applications with Vite or Rsbuild and configurable auth, database, and query add-ons."
+    },
+    {
+      "id": "introspect-addons-and-docs",
+      "name": "Inspect add-ons and search TanStack docs",
+      "description": "Returns structured JSON metadata for libraries, add-ons, and framework-specific documentation queries built for coding agents."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx @tanstack/cli create my-app"
+  },
+  "quickstartUrl": "https://tanstack.com/cli/latest/docs/cli-reference",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.235Z",
+  "updatedAt": "2027-01-01T00:38:41.235Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

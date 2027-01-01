@@ -1,0 +1,58 @@
+{
+  "id": "prismor",
+  "name": "Prismor",
+  "slug": "prismor",
+  "description": "Monitors, approves, or blocks AI agent tool calls in real time via a local control plane defending against secret leaks and prompt injection.",
+  "providerName": "PrismorSec",
+  "providerUrl": "https://github.com/PrismorSec",
+  "agentUrl": "https://www.prismor.dev/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "runtime-security",
+    "control-plane",
+    "prompt-injection",
+    "secret-scanning",
+    "human-in-the-loop",
+    "mcp-security"
+  ],
+  "skills": [
+    {
+      "id": "intercept-risky-tool-calls",
+      "name": "Approve or block risky tool calls",
+      "description": "Evaluates agent tool calls in observe or enforce mode to block secret leaks, prompt injections, and supply-chain risks before execution."
+    },
+    {
+      "id": "inventory-agent-sessions",
+      "name": "Inventory agents, skills, and MCP servers",
+      "description": "Surfaces shadow agents, active sessions, installed extensions, and connected MCP servers in a local self-serve security dashboard."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install prismor"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.253Z",
+  "updatedAt": "2027-01-01T00:38:41.253Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

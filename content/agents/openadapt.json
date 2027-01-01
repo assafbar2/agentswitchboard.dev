@@ -1,0 +1,70 @@
+{
+  "id": "openadapt",
+  "name": "OpenAdapt",
+  "slug": "openadapt",
+  "description": "Compiles GUI demonstrations into deterministic local replays and wraps computer-use agents with write checks and signed Ed25519 audit receipts.",
+  "providerName": "OpenAdapt AI",
+  "providerUrl": "https://github.com/OpenAdaptAI",
+  "agentUrl": "https://openadapt.ai/",
+  "categories": [
+    "browser-computer",
+    "security"
+  ],
+  "tags": [
+    "computer-use",
+    "gui-replay",
+    "audit-receipts",
+    "workflow-compiler",
+    "local-mcp",
+    "chrome-extension"
+  ],
+  "skills": [
+    {
+      "id": "wrap-agent-writes",
+      "name": "Wrap Agent Writes",
+      "description": "Verifies Python tools, Playwright helpers, and MCP writes with pinned record checks and duplicate-submit protection."
+    },
+    {
+      "id": "sign-audit-receipts",
+      "name": "Sign Audit Receipts",
+      "description": "Records verified GUI and API writes in an on-disk write-ahead log backed by locally signed Ed25519 proof receipts."
+    },
+    {
+      "id": "compile-gui-replays",
+      "name": "Compile GUI Replays",
+      "description": "Turns recorded human or agent desktop and browser workflows into deterministic local replays with zero repeat AI cost."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx --python 3.12 openadapt@latest agent serve",
+  "install": {
+    "type": "pip",
+    "command": "pip install --upgrade openadapt"
+  },
+  "quickstartUrl": "https://docs.openadapt.ai",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp",
+    "api",
+    "browser-extension"
+  ],
+  "createdAt": "2027-01-01T00:38:41.130Z",
+  "updatedAt": "2027-01-01T00:38:41.130Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "limitations": [
+    "Requires Python 3.12 (auto-fetched by uvx) and running openadapt trust init for locally signed Ed25519 receipts."
+  ]
+}

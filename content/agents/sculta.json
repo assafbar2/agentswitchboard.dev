@@ -1,0 +1,65 @@
+{
+  "id": "sculta",
+  "name": "Sculta",
+  "slug": "sculta",
+  "description": "Generates validated 3D B-rep CAD models, preview renders, and technical drawings from concise scripts via Rust CLI and MCP.",
+  "providerName": "wrong-nebula",
+  "providerUrl": "https://github.com/wrong-nebula",
+  "agentUrl": "https://github.com/wrong-nebula/sculta",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "3d-modeling",
+    "cad",
+    "b-rep",
+    "rust",
+    "gltf",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "evaluate-3d-script",
+      "name": "Evaluate 3D B-Rep Scripts",
+      "description": "Builds solid 3D geometry from concise pipe-syntax scripts and exports validated GLB, STEP, or 3MF files."
+    },
+    {
+      "id": "render-preview-images",
+      "name": "Render Preview Images",
+      "description": "Renders multi-angle PNG preview images and SVG technical drawings without Blender or a GPU."
+    },
+    {
+      "id": "inspect-geometry-defects",
+      "name": "Inspect Geometry Defects",
+      "description": "Checks generated 3D meshes for gaps or broken edges and reports dimensions, volume, and rollback diagnostics."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.621Z",
+  "updatedAt": "2027-01-01T00:38:40.621Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "The npm WebAssembly wrapper (sculta-3d) supports every CLI command except convert, which requires the native binary"
+  ]
+}

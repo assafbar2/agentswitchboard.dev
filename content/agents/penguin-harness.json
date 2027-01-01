@@ -1,0 +1,56 @@
+{
+  "id": "penguin-harness",
+  "name": "Penguin Harness",
+  "slug": "penguin-harness",
+  "description": "Builds and evolves multi-model AI agents through an open-source recursive self-improvement harness with CLI and Node.js SDK.",
+  "providerName": "Prism-Shadow",
+  "providerUrl": "https://github.com/Prism-Shadow",
+  "agentUrl": "https://penguin.ooo/",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "agent-harness",
+    "self-evolving",
+    "multi-model",
+    "rsi",
+    "cli",
+    "typescript"
+  ],
+  "skills": [
+    {
+      "id": "run-evolving-agent-harness",
+      "name": "Run Self-Evolving Agent Harness",
+      "description": "Orchestrates multi-model agent runs designed for recursive self-improvement workflows from the CLI or desktop app."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @prismshadow/penguin-cli"
+  },
+  "quickstartUrl": "https://penguin.ooo/docs/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.790Z",
+  "updatedAt": "2027-01-01T00:38:40.790Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 24 or newer for CLI and core package execution"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "trulens",
+  "name": "TruLens",
+  "slug": "trulens",
+  "description": "Evaluates and traces AI agent plans, tool calls, and RAG pipelines with OpenTelemetry instrumentation and human-benchmarked LLM judges.",
+  "providerName": "TruEra (Snowflake)",
+  "providerUrl": "https://github.com/truera",
+  "agentUrl": "https://www.trulens.org/",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "llm-evals",
+    "opentelemetry",
+    "rag-triad",
+    "agent-tracing",
+    "python",
+    "observability"
+  ],
+  "skills": [
+    {
+      "id": "trace-agent-steps-otel",
+      "name": "Trace Agent Steps with OTel",
+      "description": "Instruments Python agent functions with OpenTelemetry spans recording latency, inputs, outputs, tokens, and cost per step."
+    },
+    {
+      "id": "score-rag-and-agent-gpa",
+      "name": "Score RAG and Agent GPA",
+      "description": "Evaluates groundedness, context relevance, and Agent GPA error patterns online or offline using explainable LLM judges."
+    },
+    {
+      "id": "compare-app-versions",
+      "name": "Compare App Versions",
+      "description": "Benchmarks quality scores, latency, and cost across prompt or architecture revisions in a local leaderboard dashboard."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://www.trulens.org/getting_started/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.847Z",
+  "updatedAt": "2027-01-01T00:38:40.847Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

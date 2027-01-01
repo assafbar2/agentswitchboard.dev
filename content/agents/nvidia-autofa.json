@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-autofa",
+  "name": "NVIDIA AutoFA",
+  "slug": "nvidia-autofa",
+  "description": "Diagnoses known and emerging failure modes in AI agent evaluation traces and builds reusable Python detectors.",
+  "providerName": "NVIDIA",
+  "providerUrl": "https://www.nvidia.com",
+  "agentUrl": "https://github.com/NVIDIA/AutoFA",
+  "categories": [
+    "code-devtools",
+    "data-analytics"
+  ],
+  "tags": [
+    "failure-analysis",
+    "agent-traces",
+    "error-analysis",
+    "llm-evaluation",
+    "nemo-gym",
+    "diagnostics"
+  ],
+  "skills": [
+    {
+      "id": "rollout-preflight-screening",
+      "name": "Rollout Preflight Screening",
+      "description": "Screens completed NeMo Gym, Harbor, or EvalRDL evaluation runs to flag rollouts where agents gamed evaluations."
+    },
+    {
+      "id": "bottom-up-failure-discovery",
+      "name": "Bottom-Up Failure Discovery",
+      "description": "Mines failed agent traces with Claude Code or Codex to uncover recurring failure mechanisms and write Python detectors."
+    },
+    {
+      "id": "taxonomy-failure-classification",
+      "name": "Taxonomy Failure Classification",
+      "description": "Classifies failed rollouts against a fixed taxonomy with an LLM judge, separating model faults from harness faults."
+    },
+    {
+      "id": "trace-cost-comparison",
+      "name": "Trace Cost Comparison",
+      "description": "Compares token usage, context size, turns, tool calls, and costs between passing and failing agent trajectories."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.371Z",
+  "updatedAt": "2027-01-01T00:38:40.371Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

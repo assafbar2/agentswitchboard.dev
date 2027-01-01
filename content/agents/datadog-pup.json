@@ -1,0 +1,64 @@
+{
+  "id": "datadog-pup",
+  "name": "Datadog Pup CLI",
+  "slug": "datadog-pup",
+  "description": "Queries Datadog monitors, logs, metrics, RUM, and security data through an agent-first CLI with 200+ structured commands.",
+  "providerName": "Datadog",
+  "providerUrl": "https://www.datadoghq.com",
+  "agentUrl": "https://github.com/DataDog/pup",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "datadog",
+    "observability",
+    "monitoring",
+    "log-search",
+    "metrics",
+    "oauth2-pkce"
+  ],
+  "skills": [
+    {
+      "id": "structured-observability-queries",
+      "name": "Structured Observability Queries",
+      "description": "Queries Datadog monitors, logs, metrics, RUM, and security signals with machine-parseable JSON or YAML output."
+    },
+    {
+      "id": "scoped-oauth-login",
+      "name": "Scoped OAuth2 Login",
+      "description": "Authenticates agent sessions with OAuth2 and PKCE for short-lived, scoped Datadog API access without static keys."
+    },
+    {
+      "id": "project-instrumentation-setup",
+      "name": "Project Instrumentation Setup",
+      "description": "Instruments repositories for Datadog APM, Docker, ECS, and Error Tracking interactively or non-interactively in CI."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @datadog/pup"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.365Z",
+  "updatedAt": "2027-01-01T00:38:40.365Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires a Datadog account; pup setup requires Node.js 22 or newer."
+  ]
+}

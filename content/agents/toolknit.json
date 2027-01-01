@@ -1,0 +1,65 @@
+{
+  "id": "toolknit",
+  "name": "ToolKnit",
+  "slug": "toolknit",
+  "description": "Processes local PDFs, Word documents, OCR, images, audio, and video through a MIT-licensed CLI and stdio MCP server with 78 utilities.",
+  "providerName": "ZihangDong",
+  "providerUrl": "https://toolknit.com/",
+  "agentUrl": "https://github.com/ZihangDong/toolknit-desktop",
+  "categories": [
+    "productivity",
+    "content-media"
+  ],
+  "tags": [
+    "pdf-processing",
+    "ocr",
+    "document-conversion",
+    "media-processing",
+    "local-mcp",
+    "file-utilities"
+  ],
+  "skills": [
+    {
+      "id": "convert-documents-batch",
+      "name": "Convert Documents Batch",
+      "description": "Converts Word, PDF, and image files locally in batches with watermark, AES-256 encryption, and field-refresh options."
+    },
+    {
+      "id": "extract-text-ocr",
+      "name": "Extract Text OCR",
+      "description": "Runs local PP-OCRv5 optical character recognition on screenshots and scanned PDFs without external API keys."
+    },
+    {
+      "id": "edit-audio-video",
+      "name": "Edit Audio Video",
+      "description": "Converts media formats, transcribes recordings with local Whisper, and exports editable SRT or VTT subtitles."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install --global @toolknit/cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.921Z",
+  "updatedAt": "2027-01-01T00:38:40.921Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Desktop app release targets Windows x64; CLI and MCP server are distributed separately via npm."
+  ]
+}

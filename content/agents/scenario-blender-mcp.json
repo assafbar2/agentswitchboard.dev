@@ -1,0 +1,62 @@
+{
+  "id": "scenario-blender-mcp",
+  "name": "Scenario for Blender",
+  "slug": "scenario-blender-mcp",
+  "description": "Generates 3D meshes, PBR materials, images, video, and greybox scene blockouts inside Blender 5.0+ with a built-in local MCP server.",
+  "providerName": "Scenario",
+  "providerUrl": "https://github.com/scenario-labs",
+  "agentUrl": "https://blender.scenario.com/",
+  "categories": [
+    "content-media"
+  ],
+  "tags": [
+    "blender",
+    "3d-generation",
+    "pbr-materials",
+    "game-assets",
+    "scene-blockout",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "generate-3d-assets",
+      "name": "Generate 3D Assets",
+      "description": "Creates AI-generated 3D meshes, PBR textures, images, audio, and 360 environments directly in the Blender viewport."
+    },
+    {
+      "id": "blockout-blender-scenes",
+      "name": "Blockout Blender Scenes",
+      "description": "Converts written scene descriptions into greybox 3D layouts and uses viewport captures or selected meshes as inputs."
+    },
+    {
+      "id": "control-blender-via-mcp",
+      "name": "Control Blender MCP",
+      "description": "Controls Blender scenes over a local MCP server so external agents inspect state and trigger Scenario generation jobs."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://mcp.scenario.com/docs",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.083Z",
+  "updatedAt": "2027-01-01T00:38:41.083Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "limitations": [
+    "Marked experimental; requires Blender 5.0+ with Allow Online Access enabled.",
+    "Requires a Scenario account with API access; generations consume paid Scenario Creative Units (CU)."
+  ]
+}

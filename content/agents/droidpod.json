@@ -1,0 +1,55 @@
+{
+  "id": "droidpod",
+  "name": "DroidPod",
+  "slug": "droidpod",
+  "description": "Turns a spare Android phone into a rootless Streamable HTTP MCP server with OAuth 2.0 so AI agents can drive native mobile apps.",
+  "providerName": "HyunSeob",
+  "providerUrl": "https://github.com/HyunSeob",
+  "agentUrl": "https://hyunseob.github.io/droidpod/",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "android",
+    "mobile-control",
+    "mcp-server",
+    "remote-mcp",
+    "accessibility",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "drive-native-android-apps",
+      "name": "Open and interact with Android apps",
+      "description": "Lists installed launchable apps, opens native Android interfaces, reads screen state, and navigates multi-app mobile tasks remotely."
+    },
+    {
+      "id": "handle-android-notifications",
+      "name": "Read and reply to notifications",
+      "description": "Summarizes recent Android notifications, triggers notification action buttons, and sends inline replies without unlocking or rooting the phone."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://hyunseob.github.io/droidpod/install.html",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.263Z",
+  "updatedAt": "2027-01-01T00:38:41.263Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires a spare Android 9+ device running the DroidPod APK."
+  ]
+}

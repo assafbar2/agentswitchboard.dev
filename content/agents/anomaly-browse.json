@@ -1,0 +1,65 @@
+{
+  "id": "anomaly-browse",
+  "name": "Browse (Anomaly)",
+  "slug": "anomaly-browse",
+  "description": "Connects AI agents to your real Chromium or Firefox browser via a native MCP server and extension with background tab groups and human handoff.",
+  "providerName": "Anomaly",
+  "providerUrl": "https://github.com/anomalyco",
+  "agentUrl": "https://github.com/anomalyco/browse",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "browser-control",
+    "mcp-server",
+    "chromium-extension",
+    "firefox",
+    "authenticated-browsing",
+    "opencode"
+  ],
+  "skills": [
+    {
+      "id": "control-background-tabs",
+      "name": "Control background browser tabs",
+      "description": "Opens grouped background tabs in the user's authenticated browser to read pages, click elements, type input, and take screenshots."
+    },
+    {
+      "id": "capture-network-and-screen",
+      "name": "Capture network traffic and recordings",
+      "description": "Records browser network requests and screen captures during automated browsing sessions for debugging and verification."
+    },
+    {
+      "id": "handoff-human-steps",
+      "name": "Hand off login and payment steps",
+      "description": "Pauses execution and hands the active tab back to the user for sign-ins, 2FA prompts, or payments before resuming on confirmation."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://opencode.ai/browse/install | bash"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "browser-extension"
+  ],
+  "createdAt": "2027-01-01T00:38:41.172Z",
+  "updatedAt": "2027-01-01T00:38:41.172Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Firefox support via WebExtension or WebDriver BiDi is currently marked beta."
+  ]
+}

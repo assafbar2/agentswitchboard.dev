@@ -1,0 +1,63 @@
+{
+  "id": "moltis",
+  "name": "Moltis",
+  "slug": "moltis",
+  "description": "Runs a single-binary Rust personal AI agent server with container-sandboxed execution, voice, memory, MCP tools, and multi-channel chat.",
+  "providerName": "Moltis",
+  "providerUrl": "https://github.com/moltis-org",
+  "agentUrl": "https://moltis.org/",
+  "categories": [
+    "autonomous-agents",
+    "orchestration"
+  ],
+  "tags": [
+    "personal-agent",
+    "rust",
+    "sandboxed-execution",
+    "self-hosted",
+    "mcp",
+    "telegram-bot"
+  ],
+  "skills": [
+    {
+      "id": "execute-sandboxed-commands",
+      "name": "Execute Sandboxed Commands",
+      "description": "Runs agent commands inside isolated containers instead of the host OS while keeping API keys local."
+    },
+    {
+      "id": "connect-messaging-channels",
+      "name": "Connect Messaging Channels",
+      "description": "Routes personal agent conversations across Telegram, WhatsApp, Signal, Discord, Microsoft Teams, and a local web UI."
+    },
+    {
+      "id": "schedule-persistent-tasks",
+      "name": "Schedule Persistent Tasks",
+      "description": "Recalls cross-session memory, drives browser automation, calls MCP servers, and executes scheduled jobs locally."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://www.moltis.org/install.sh | sh"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.969Z",
+  "updatedAt": "2027-01-01T00:38:40.969Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

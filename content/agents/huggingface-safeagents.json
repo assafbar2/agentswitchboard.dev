@@ -1,0 +1,63 @@
+{
+  "id": "huggingface-safeagents",
+  "name": "Hugging Face SafeAgents",
+  "slug": "huggingface-safeagents",
+  "description": "Inspects and gates AI agent tool calls through a local HTTP proxy supporting OpenAI and Anthropic streaming APIs.",
+  "providerName": "Hugging Face",
+  "providerUrl": "https://huggingface.co",
+  "agentUrl": "https://github.com/huggingface/safeagents",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "security-proxy",
+    "tool-gating",
+    "prompt-injection",
+    "claude-code",
+    "guardrails",
+    "local-proxy"
+  ],
+  "skills": [
+    {
+      "id": "tool-call-interception",
+      "name": "Tool-Call Interception",
+      "description": "Inspects every model tool call before the coding harness sees it and replaces blocked calls with a safe text notice."
+    },
+    {
+      "id": "undeclared-host-blocking",
+      "name": "Undeclared Host Blocking",
+      "description": "Blocks calls targeting undeclared tools, hosts absent from user context, or tampering with the local proxy itself."
+    },
+    {
+      "id": "judge-model-gating",
+      "name": "Judge Model Gating",
+      "description": "Evaluates risky tool invocations in real time with pluggable decision models across 14 coding harnesses and OpenRouter."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -LsSf https://raw.githubusercontent.com/huggingface/safeagents/main/scripts/install.sh | sh"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.438Z",
+  "updatedAt": "2027-01-01T00:38:40.438Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

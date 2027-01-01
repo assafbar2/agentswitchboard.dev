@@ -1,0 +1,66 @@
+{
+  "id": "iwe",
+  "name": "IWE",
+  "slug": "iwe",
+  "description": "Turns a local folder of Markdown files into a structured knowledge graph via a Rust CLI, MCP server, and language server for humans and agents.",
+  "providerName": "IWE",
+  "providerUrl": "https://github.com/iwe-org",
+  "agentUrl": "https://iwe.md/",
+  "categories": [
+    "memory-state",
+    "productivity"
+  ],
+  "tags": [
+    "markdown",
+    "knowledge-graph",
+    "lsp",
+    "mcp-server",
+    "note-taking",
+    "rust",
+    "persistent-memory"
+  ],
+  "skills": [
+    {
+      "id": "search-markdown-graph",
+      "name": "Search Markdown knowledge graph",
+      "description": "Queries local Markdown repositories by frontmatter filters, titles, and inclusion links without requiring an external database."
+    },
+    {
+      "id": "traverse-document-trees",
+      "name": "Traverse document hierarchy trees",
+      "description": "Walks nested Markdown inclusion links to any depth so agents locate past decisions, project plans, and related drafts."
+    },
+    {
+      "id": "maintain-linked-notes",
+      "name": "Maintain linked Markdown notes",
+      "description": "Updates project plans and connected Markdown documents through the CLI, MCP server, or language server while keeping files Git-friendly."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y @iwe-org/mcp",
+  "install": {
+    "type": "brew",
+    "command": "brew install iwe-org/iwe/iwe"
+  },
+  "quickstartUrl": "https://iwe.md/docs/getting-started/installation/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.141Z",
+  "updatedAt": "2027-01-01T00:38:41.141Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "hosted"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "rustyard",
+  "name": "Rustyard",
+  "slug": "rustyard",
+  "description": "Discovers, compares, and installs open-source Rust alternatives to desktop and CLI apps via a cross-platform package manager, REST API, and MCP.",
+  "providerName": "Rustyard",
+  "providerUrl": "https://github.com/rustyardorg",
+  "agentUrl": "https://rustyard.store/",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "rust-apps",
+    "package-manager",
+    "app-registry",
+    "rest-api",
+    "local-mcp",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "search-rust-alternatives",
+      "name": "Search Rust Alternatives",
+      "description": "Matches existing programs such as VS Code or grep to Rust replacements and compares feature parity and gaps."
+    },
+    {
+      "id": "install-verified-binaries",
+      "name": "Install Verified Binaries",
+      "description": "Installs and updates Rust applications across macOS, Windows, and Linux after verifying their published checksums."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install rustyardorg/tap/rustyard-cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.093Z",
+  "updatedAt": "2027-01-01T00:38:41.093Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "hosted"
+  ]
+}

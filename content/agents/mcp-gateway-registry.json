@@ -1,0 +1,54 @@
+{
+  "id": "mcp-gateway-registry",
+  "name": "MCP Gateway Registry",
+  "slug": "mcp-gateway-registry",
+  "description": "Centralizes enterprise MCP servers, agents, and skills behind a governed OAuth gateway with Keycloak or Entra ID auth and semantic discovery.",
+  "providerName": "Agentic Community",
+  "providerUrl": "https://github.com/agentic-community",
+  "agentUrl": "https://agentic-community.github.io/mcp-gateway-registry/",
+  "categories": [
+    "infrastructure",
+    "security"
+  ],
+  "tags": [
+    "mcp-gateway",
+    "mcp-registry",
+    "oauth2",
+    "keycloak",
+    "entra-id",
+    "governance",
+    "kubernetes"
+  ],
+  "skills": [
+    {
+      "id": "register-and-discover-assets",
+      "name": "Register and discover MCP assets",
+      "description": "Catalogs MCP servers, agents, and skills in a unified registry searchable by natural-language queries across teams."
+    },
+    {
+      "id": "enforce-oauth-gateway",
+      "name": "Enforce OAuth gateway access and audits",
+      "description": "Routes agent traffic through a single authenticated gateway integrated with Keycloak, Entra ID, or Okta while logging every tool call."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.300Z",
+  "updatedAt": "2027-01-01T00:38:41.300Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted"
+  ]
+}

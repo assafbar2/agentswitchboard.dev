@@ -1,0 +1,64 @@
+{
+  "id": "mirabase",
+  "name": "Mirabase",
+  "slug": "mirabase",
+  "description": "Compiles versioned files, knowledge, and long-term memory into cited, token-budgeted context packs shared across agents over MCP and REST.",
+  "providerName": "Mirabase",
+  "providerUrl": "https://github.com/mirabase",
+  "agentUrl": "https://mirabase.io/",
+  "categories": [
+    "memory-state"
+  ],
+  "tags": [
+    "context-compiler",
+    "shared-memory",
+    "versioned-files",
+    "agentic-rag",
+    "mcp",
+    "rest-api"
+  ],
+  "skills": [
+    {
+      "id": "compile-context-packs",
+      "name": "Compile Context Packs",
+      "description": "Compiles versioned files and distilled memories into one cited, token-budgeted context pack per agent task."
+    },
+    {
+      "id": "search-versioned-knowledge",
+      "name": "Search Versioned Knowledge",
+      "description": "Searches parsed PDFs, Office docs, audio, and code using hybrid keyword, vector, and reranked retrieval."
+    },
+    {
+      "id": "branch-and-rollback-edits",
+      "name": "Branch Rollback Edits",
+      "description": "Branches immutable file versions, compares staged agent edits, and rolls back unwanted changes in one API call."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://api.mirabase.io/mcp",
+  "apiBaseUrl": "https://api.mirabase.io",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.073Z",
+  "updatedAt": "2027-01-01T00:38:41.073Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Hosted Mirabase Cloud connector requires Node.js 22+ (for npx setup) and a Mirabase Cloud API key."
+  ]
+}

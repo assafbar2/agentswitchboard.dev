@@ -1,0 +1,61 @@
+{
+  "id": "nexting",
+  "name": "Nexting",
+  "slug": "nexting",
+  "description": "Schedules and delegates tasks across live coding agents by quota, active context, and file-scope guards with phone approvals and local MCP.",
+  "providerName": "Nexting",
+  "providerUrl": "https://github.com/Nexting-ai",
+  "agentUrl": "https://nexting.ai/",
+  "categories": [
+    "scheduling",
+    "orchestration"
+  ],
+  "tags": [
+    "agent-scheduling",
+    "task-delegation",
+    "coding-agents",
+    "quota-routing",
+    "local-mcp",
+    "mobile-approval"
+  ],
+  "skills": [
+    {
+      "id": "route-tasks-by-context",
+      "name": "Route Tasks Context",
+      "description": "Inspects live agent sessions and quotas to delegate coding tasks to the agent that already holds relevant context."
+    },
+    {
+      "id": "guard-file-scopes",
+      "name": "Guard File Scopes",
+      "description": "Coordinates parallel Claude Code, Codex, Cursor, and Grok sessions with file-scope guards and diff cross-reviews."
+    },
+    {
+      "id": "approve-from-mobile",
+      "name": "Approve From Mobile",
+      "description": "Monitors delegated coding sessions and approves agent actions remotely from iOS, Android, or wearable companion apps."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.061Z",
+  "updatedAt": "2027-01-01T00:38:41.061Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 22.13+ or 24+; CLI and MCP scheduler currently target macOS and Linux."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "langalpha",
+  "name": "LangAlpha",
+  "slug": "langalpha",
+  "description": "Connects AI agents to market data, filings, and permissioned brokerage execution in an open-source financial research and trading harness.",
+  "providerName": "Ginlix AI",
+  "providerUrl": "https://github.com/ginlix-ai",
+  "agentUrl": "https://langalpha.ai/",
+  "categories": [
+    "finance",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "financial-research",
+    "agentic-trading",
+    "market-analysis",
+    "brokerage",
+    "langchain",
+    "python"
+  ],
+  "skills": [
+    {
+      "id": "research-market-theses",
+      "name": "Research Market Theses",
+      "description": "Pulls market quotes, filings, and analyst outputs into a persistent workspace to build and update investment theses."
+    },
+    {
+      "id": "execute-permissioned-trades",
+      "name": "Execute Permissioned Trades",
+      "description": "Routes position sizing and brokerage orders through governed execution boundaries with user-defined permissions."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://docs.langalpha.ai",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.040Z",
+  "updatedAt": "2027-01-01T00:38:41.040Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Python 3.13+ and user-configured model and brokerage credentials."
+  ]
+}

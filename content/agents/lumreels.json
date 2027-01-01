@@ -1,0 +1,65 @@
+{
+  "id": "lumreels",
+  "name": "LumReels",
+  "slug": "lumreels",
+  "description": "Generates 9:16 vertical and widescreen MP4 videos from text in 160+ coded HTML, SVG, and WebGL styles via MCP, CLI, and REST API.",
+  "providerName": "LumTek",
+  "providerUrl": "https://github.com/lumtekvn",
+  "agentUrl": "https://reels.lumtek.net/",
+  "categories": [
+    "content-media"
+  ],
+  "tags": [
+    "text-to-video",
+    "vertical-video",
+    "webgl",
+    "mcp-server",
+    "tts",
+    "video-rendering"
+  ],
+  "skills": [
+    {
+      "id": "render-coded-videos",
+      "name": "Render text-to-video MP4 clips",
+      "description": "Codes animated HTML, SVG, and WebGL scenes across 160+ visual styles and renders 9:16, 16:9, 4:3, or 3:4 MP4 videos locally."
+    },
+    {
+      "id": "synthesize-voice-and-music",
+      "name": "Synthesize local voice-over and music",
+      "description": "Generates royalty-free synthesized background music, sound effects, and local English or Vietnamese voice-overs using Kokoro or VieNeu."
+    },
+    {
+      "id": "clip-long-videos",
+      "name": "Clip podcasts and streams into reels",
+      "description": "Ingests podcasts or livestreams up to four hours long, selects standalone highlight clips, and inserts matching B-roll footage."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://raw.githubusercontent.com/lumtekvn/lumreels/main/install/unix/install.sh | bash"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.336Z",
+  "updatedAt": "2027-01-01T00:38:41.336Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node 22+ and an LLM API key or local Ollama/LM Studio model to code scenes."
+  ]
+}

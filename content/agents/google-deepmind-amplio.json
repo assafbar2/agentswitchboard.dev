@@ -1,0 +1,57 @@
+{
+  "id": "google-deepmind-amplio",
+  "name": "Google DeepMind Amplio",
+  "slug": "google-deepmind-amplio",
+  "description": "Persists long-horizon multi-agent runs in SQLite with automatic crash recovery, sub-agent trees, and cooperative steering.",
+  "providerName": "Google DeepMind",
+  "providerUrl": "https://deepmind.google",
+  "agentUrl": "https://github.com/google-deepmind/amplio",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "long-horizon",
+    "multi-agent",
+    "crash-recovery",
+    "sqlite",
+    "agent-harness",
+    "vertex-ai"
+  ],
+  "skills": [
+    {
+      "id": "crash-resilient-agent-loops",
+      "name": "Crash-Resilient Agent Loops",
+      "description": "Persists every agent step in SQLite so interrupted long-horizon runs and sub-agent trees resume cleanly after recovery."
+    },
+    {
+      "id": "cooperative-multi-agent-runs",
+      "name": "Cooperative Multi-Agent Runs",
+      "description": "Spawns coordinated sub-agents with shell, file-edit, and messaging tools under autonomous or user-guided execution."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.538Z",
+  "updatedAt": "2027-01-01T00:38:40.538Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Built from source with Go and Node.js 22+; requires a configured LLM provider such as Vertex AI."
+  ]
+}

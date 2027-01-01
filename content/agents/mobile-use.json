@@ -1,0 +1,63 @@
+{
+  "id": "mobile-use",
+  "name": "mobile-use",
+  "slug": "mobile-use",
+  "description": "Automates real Android and iOS mobile apps using natural language so developers and QA teams can run UI-aware mobile tasks and extract structured data.",
+  "providerName": "Minitap",
+  "providerUrl": "https://github.com/minitap-ai",
+  "agentUrl": "https://www.minitap.ai/",
+  "categories": [
+    "browser-computer",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "mobile-automation",
+    "android",
+    "ios",
+    "computer-use",
+    "ui-testing",
+    "python"
+  ],
+  "skills": [
+    {
+      "id": "control-mobile-apps",
+      "name": "Control Mobile Apps",
+      "description": "Navigates real Android and iOS application interfaces with natural-language instructions using accessibility trees."
+    },
+    {
+      "id": "scrape-mobile-data",
+      "name": "Scrape Mobile Data",
+      "description": "Extracts information from mobile screens and structures scraped app data into requested formats such as JSON."
+    },
+    {
+      "id": "configure-llm-backends",
+      "name": "Configure LLM Backends",
+      "description": "Connects custom LLM providers including OpenAI, Google, xAI, OpenRouter, and MiniMax to drive mobile workflows."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://docs.minitap.ai/mobile-use-sdk/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.873Z",
+  "updatedAt": "2027-01-01T00:38:40.873Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Limited effectiveness with mobile games because they do not expose accessibility tree data.",
+    "Requires user-supplied LLM provider API keys in local .env configuration."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "cuga-agent",
+  "name": "CUGA",
+  "slug": "cuga-agent",
+  "description": "Executes policy-controlled enterprise workflows across web apps, OpenAPI endpoints, MCP tools, and documents on sovereign infrastructure.",
+  "providerName": "CUGA Project",
+  "providerUrl": "https://github.com/cuga-project",
+  "agentUrl": "https://cuga.dev/",
+  "categories": [
+    "autonomous-agents",
+    "orchestration"
+  ],
+  "tags": [
+    "enterprise-agent",
+    "openapi",
+    "policy-control",
+    "generalist-agent",
+    "python-sdk",
+    "sovereign-ai"
+  ],
+  "skills": [
+    {
+      "id": "execute-api-and-web-tasks",
+      "name": "Execute web and OpenAPI workflows",
+      "description": "Plans and carries out multi-step business requests across web applications, OpenAPI services, MCP servers, and enterprise documents."
+    },
+    {
+      "id": "enforce-execution-policies",
+      "name": "Configure and test execution policies",
+      "description": "Defines fine-grained guardrails and approval policies in the CUGA manager interface and validates draft workflows before deployment."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "uv add cuga"
+  },
+  "quickstartUrl": "https://docs.cuga.dev",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.258Z",
+  "updatedAt": "2027-01-01T00:38:41.258Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.11.5–3.14 and a configured LLM provider key or self-hosted model endpoint."
+  ]
+}

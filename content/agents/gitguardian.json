@@ -1,0 +1,68 @@
+{
+  "id": "gitguardian",
+  "name": "GitGuardian",
+  "slug": "gitguardian",
+  "description": "Detects and validates 500+ types of hardcoded secrets in code, commits, and CI pipelines through the ggshield CLI, REST API, and OAuth MCP.",
+  "providerName": "GitGuardian",
+  "providerUrl": "https://github.com/GitGuardian",
+  "agentUrl": "https://docs.gitguardian.com/",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "secrets-detection",
+    "devsecops",
+    "credential-scanning",
+    "pre-commit",
+    "ggshield",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "scan-hardcoded-secrets",
+      "name": "Scan Hardcoded Secrets",
+      "description": "Detects and validates over 500 types of leaked API keys, tokens, and credentials across files, repos, and CI runs."
+    },
+    {
+      "id": "guard-pre-commit-hooks",
+      "name": "Guard Pre-Commit Hooks",
+      "description": "Scans local commits and pushes via ggshield pre-commit hooks to catch hardcoded secrets before they reach Git."
+    },
+    {
+      "id": "query-security-via-mcp",
+      "name": "Query Security MCP",
+      "description": "Connects coding assistants to GitGuardian's OAuth remote MCP server for secrets detection and remediation workflows."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install ggshield"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.109Z",
+  "updatedAt": "2027-01-01T00:38:41.109Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "CLI scans call the GitGuardian API for detection (files and secrets are not stored; only scan metadata is retained)."
+  ]
+}

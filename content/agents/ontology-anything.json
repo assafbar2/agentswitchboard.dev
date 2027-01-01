@@ -1,0 +1,63 @@
+{
+  "id": "ontology-anything",
+  "name": "Ontology Anything",
+  "slug": "ontology-anything",
+  "description": "Transforms text, PDFs, Office files, images, audio, and video into provenance-verified ontologies via a stateless Rust CLI, HTTP, and gRPC engine.",
+  "providerName": "Goyo Drive",
+  "providerUrl": "https://github.com/gogoymh",
+  "agentUrl": "https://goyodrive.com/",
+  "categories": [
+    "data-analytics",
+    "memory-state"
+  ],
+  "tags": [
+    "ontology",
+    "knowledge-graph",
+    "entity-extraction",
+    "multimodal",
+    "provenance",
+    "grpc"
+  ],
+  "skills": [
+    {
+      "id": "extract-verified-ontologies",
+      "name": "Extract Verified Ontologies",
+      "description": "Extracts schema-grounded entities and relations from PDFs, Office docs, code, audio, and video with source provenance."
+    },
+    {
+      "id": "export-graph-formats",
+      "name": "Export Graph Formats",
+      "description": "Exports verified knowledge graphs as JSON, JSON-LD, Turtle, Neo4j, GraphML, Mermaid, or MCP memory records."
+    },
+    {
+      "id": "run-offline-extraction",
+      "name": "Run Offline Extraction",
+      "description": "Parses structured sources like calendars, contacts, and code offline with zero model calls before invoking optional LLMs."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "docker",
+    "command": "docker run -p 8080:8080 -p 50051:50051 -e OPENROUTER_API_KEY ontology-anything"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.125Z",
+  "updatedAt": "2027-01-01T00:38:41.125Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

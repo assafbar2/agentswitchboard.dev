@@ -1,6 +1,14 @@
 [
   {
     "items": [
+      "playwright-cli",
+      "playwright-mcp",
+      "playwriter"
+    ],
+    "intro": "Three open-source browser automation tools for coding agents: Microsoft's Playwright CLI, Microsoft's official Playwright MCP server, and Playwriter's stateful Chrome extension, CLI, and MCP bridge."
+  },
+  {
+    "items": [
       "ragas",
       "giskard",
       "inspect-ai"

@@ -1,0 +1,65 @@
+{
+  "id": "scansci-pdf",
+  "name": "ScanSci PDF",
+  "slug": "scansci-pdf",
+  "description": "Searches academic literature across OpenAlex, Crossref, and Semantic Scholar, downloads authorized PDFs in batches, and exports citations.",
+  "providerName": "Rimagination",
+  "providerUrl": "https://github.com/Rimagination",
+  "agentUrl": "https://github.com/Rimagination/scansci-pdf",
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "academic-papers",
+    "literature-search",
+    "doi",
+    "arxiv",
+    "citations",
+    "mcp-server",
+    "pdf"
+  ],
+  "skills": [
+    {
+      "id": "search-academic-papers",
+      "name": "Search academic literature sources",
+      "description": "Queries OpenAlex, Crossref, Semantic Scholar, and NCPSSD by topic, title, or DOI and deduplicates candidate paper lists."
+    },
+    {
+      "id": "download-authorized-pdfs",
+      "name": "Batch-download authorized paper PDFs",
+      "description": "Fetches open-access or institutionally authorized PDFs from CSV, BibTeX, or DOI lists and optionally converts text-layer PDFs to Markdown."
+    },
+    {
+      "id": "export-paper-citations",
+      "name": "Export structured academic citations",
+      "description": "Generates BibTeX, RIS, and EndNote citation files for retrieved papers and pushes bibliographic records to Zotero."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "python -m pip install scansci-pdf"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.230Z",
+  "updatedAt": "2027-01-01T00:38:41.230Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.11+ and open-access copies or your own institutional credentials to download paywalled PDFs."
+  ]
+}

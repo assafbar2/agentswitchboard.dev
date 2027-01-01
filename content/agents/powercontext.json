@@ -1,0 +1,60 @@
+{
+  "id": "powercontext",
+  "name": "PowerContext",
+  "slug": "powercontext",
+  "description": "Stores project decisions, constraints, and task progress in a governed context service so coding agents share memory and hand off work.",
+  "providerName": "OceanBase",
+  "providerUrl": "https://github.com/oceanbase",
+  "agentUrl": "https://powercontext.oceanbase.io/",
+  "categories": [
+    "memory-state",
+    "orchestration"
+  ],
+  "tags": [
+    "context-management",
+    "shared-memory",
+    "agent-handoff",
+    "access-control",
+    "traceability",
+    "mcp"
+  ],
+  "skills": [
+    {
+      "id": "share-scoped-memory",
+      "name": "Share Scoped Memory",
+      "description": "Stores project decisions, constraints, and verified checks in isolated Scopes shared across coding agents and teammates."
+    },
+    {
+      "id": "coordinate-agent-handoffs",
+      "name": "Coordinate Agent Handoffs",
+      "description": "Prepares structured work contracts and handoff revisions so Claude Code, Codex, or humans resume tasks seamlessly."
+    },
+    {
+      "id": "review-memory-revisions",
+      "name": "Review Memory Revisions",
+      "description": "Proposes evidence-backed memory and prompt revisions through Dream workflows that apply only after human review."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://powercontext.oceanbase.io/en/docs/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.906Z",
+  "updatedAt": "2027-01-01T00:38:40.906Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

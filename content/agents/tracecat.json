@@ -1,0 +1,60 @@
+{
+  "id": "tracecat",
+  "name": "Tracecat",
+  "slug": "tracecat",
+  "description": "Automates cyber defense, SOAR workflows, and incident case management with 100+ MITRE D3FEND agents, Temporal workflows, API, and MCP.",
+  "providerName": "Tracecat",
+  "providerUrl": "https://github.com/TracecatHQ",
+  "agentUrl": "https://www.tracecat.com/",
+  "categories": [
+    "security",
+    "orchestration"
+  ],
+  "tags": [
+    "soar",
+    "incident-response",
+    "case-management",
+    "cybersecurity",
+    "temporal",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "triage-security-cases",
+      "name": "Triage Security Cases",
+      "description": "Investigates security alerts, compiles IoCs and timelines, and writes agent verdicts inside structured case records."
+    },
+    {
+      "id": "orchestrate-soar-workflows",
+      "name": "Orchestrate SOAR Workflows",
+      "description": "Executes deterministic Temporal-backed incident response DAGs across 190+ security connectors and hosted MCP servers."
+    },
+    {
+      "id": "build-automations-via-mcp",
+      "name": "Build Automations via MCP",
+      "description": "Updates security agents, constructs workflows, and triages cases directly from Claude Code, Codex, or OpenCode via MCP."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": true,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.826Z",
+  "updatedAt": "2027-01-01T00:38:40.826Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "self-hosted",
+    "hosted"
+  ]
+}

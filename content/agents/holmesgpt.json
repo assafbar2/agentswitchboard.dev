@@ -1,0 +1,54 @@
+{
+  "id": "holmesgpt",
+  "name": "HolmesGPT",
+  "slug": "holmesgpt",
+  "description": "Investigates Kubernetes, cloud, and production incidents through a CNCF Sandbox AI SRE agent across CLI, REST API, and 24/7 operator mode.",
+  "providerName": "HolmesGPT (CNCF)",
+  "providerUrl": "https://github.com/HolmesGPT",
+  "agentUrl": "https://holmesgpt.dev/",
+  "categories": [
+    "infrastructure",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "sre",
+    "incident-response",
+    "kubernetes",
+    "observability",
+    "cncf",
+    "root-cause-analysis"
+  ],
+  "skills": [
+    {
+      "id": "investigate-production-incidents",
+      "name": "Investigate Production Incidents",
+      "description": "Queries Prometheus, Grafana, Datadog, Kubernetes, and custom REST APIs in an agentic loop to identify root causes."
+    },
+    {
+      "id": "run-continuous-health-checks",
+      "name": "Run Continuous Health Checks",
+      "description": "Monitors deployments 24/7 in Kubernetes operator mode, posts Slack remediation alerts, and writes findings to PagerDuty or Jira."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.775Z",
+  "updatedAt": "2027-01-01T00:38:40.775Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "obelisk-context",
+  "name": "Obelisk",
+  "slug": "obelisk-context",
+  "description": "Indexes transcripts from 17 coding-agent harnesses into a queryable SQLite FTS5 archive with multi-machine sync and lossless trace export.",
+  "providerName": "tommy0103",
+  "providerUrl": "https://github.com/tommy0103",
+  "agentUrl": "https://obelisk.antinomie.org/",
+  "categories": [
+    "memory-state",
+    "code-devtools"
+  ],
+  "tags": [
+    "session-archive",
+    "coding-memory",
+    "sqlite",
+    "fts5",
+    "multi-machine-sync",
+    "traces"
+  ],
+  "skills": [
+    {
+      "id": "query-agent-transcripts",
+      "name": "Query past coding-agent sessions",
+      "description": "Runs fast full-text and SQL queries across indexed transcripts from 17 coding harnesses to retrieve prior fixes, tool failures, and decisions."
+    },
+    {
+      "id": "sync-session-archives",
+      "name": "Sync session archives across machines",
+      "description": "Continuously syncs coding-agent history from laptops and devboxes to a headless hub over Tailscale or private LAN."
+    },
+    {
+      "id": "export-lossless-traces",
+      "name": "Export and convert lossless traces",
+      "description": "Imports, inspects, and exports coding-agent sessions across USF v1, Harbor ATIF 1.8, Hugging Face STS, and raw transcript formats."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install --global @obelisk-apps/cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.268Z",
+  "updatedAt": "2027-01-01T00:38:41.268Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

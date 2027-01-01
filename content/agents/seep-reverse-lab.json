@@ -1,0 +1,56 @@
+{
+  "id": "seep-reverse-lab",
+  "name": "Seep Reverse Lab",
+  "slug": "seep-reverse-lab",
+  "description": "Audits Windows, Android, and Linux binaries for client-side CWE-602 authorization flaws using 38 integrated MCP reverse-engineering tools.",
+  "providerName": "angusdevgo",
+  "providerUrl": "https://github.com/angusdevgo",
+  "agentUrl": "https://github.com/angusdevgo/Seep-Reverse-Lab",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "reverse-engineering",
+    "cwe-602",
+    "binary-analysis",
+    "security-audit",
+    "authorization-audit",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "audit-client-authorization",
+      "name": "Audit Client Authorization",
+      "description": "Investigates client-side CWE-602 authorization weaknesses across Windows, Android, and Linux binaries via MCP."
+    },
+    {
+      "id": "analyze-pe-apk-binaries",
+      "name": "Analyze Multi-Platform Binaries",
+      "description": "Runs 38 integrated MCP reverse-engineering tools and verification suites across x86, x64, and ARM64 targets."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.959Z",
+  "updatedAt": "2027-01-01T00:38:40.959Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires separate setup procedures depending on whether Pi Agent or DeepSeek Harness is used."
+  ]
+}

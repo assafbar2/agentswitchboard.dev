@@ -1,0 +1,57 @@
+{
+  "id": "memmy-agent",
+  "name": "Memmy",
+  "slug": "memmy-agent",
+  "description": "Synchronizes persistent user memory and task continuity locally across Claude Code, Codex, OpenClaw, Hermes, and other AI coding agents.",
+  "providerName": "MemTensor",
+  "providerUrl": "https://github.com/MemTensor",
+  "agentUrl": "https://memmy.bot/",
+  "categories": [
+    "memory-state",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "shared-memory",
+    "cross-agent-memory",
+    "personal-agent",
+    "local-first",
+    "mcp",
+    "context-sync"
+  ],
+  "skills": [
+    {
+      "id": "capture-collaboration-memory",
+      "name": "Capture Collaboration Memory",
+      "description": "Structures local AI collaboration history, preferences, and decisions into a shared user-controlled memory hub."
+    },
+    {
+      "id": "relay-cross-agent-context",
+      "name": "Relay Cross-Agent Context",
+      "description": "Synchronizes project background and task progress seamlessly across Claude Code, Codex, Cursor, OpenClaw, and Hermes."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://memmy.bot/docs/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.046Z",
+  "updatedAt": "2027-01-01T00:38:41.046Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Desktop installers target macOS (ARM64/x64) and Windows x64; SideDive Mac voice control is experimental."
+  ]
+}

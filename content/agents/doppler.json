@@ -1,0 +1,57 @@
+{
+  "id": "doppler",
+  "name": "Doppler",
+  "slug": "doppler",
+  "description": "Manages application secrets, projects, and runtime environment injection for humans and AI agents via an official MCP server, REST API, and CLI.",
+  "providerName": "Doppler",
+  "providerUrl": "https://www.doppler.com",
+  "agentUrl": "https://docs.doppler.com/docs/mcp",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "secrets-management",
+    "env-vars",
+    "mcp-server",
+    "cli",
+    "audit-logs",
+    "devsecops"
+  ],
+  "skills": [
+    {
+      "id": "manage-doppler-secrets",
+      "name": "Manage secrets, projects, and configs",
+      "description": "Reads and manages Doppler projects, environments, and secret configurations from agentic MCP clients, the REST API, or CLI."
+    },
+    {
+      "id": "inject-runtime-secrets",
+      "name": "Inject secrets and inspect audit logs",
+      "description": "Executes local or CI applications with scoped environment secrets injected at runtime and queries workspace activity logs."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y @dopplerhq/mcp-server",
+  "quickstartUrl": "https://docs.doppler.com/docs/mcp",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.375Z",
+  "updatedAt": "2027-01-01T00:38:41.375Z",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "limitations": [
+    "Official Doppler MCP server is marked experimental and intended for development, testing, and evaluation."
+  ]
+}

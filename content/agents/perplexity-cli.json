@@ -1,0 +1,61 @@
+{
+  "id": "perplexity-cli",
+  "name": "Perplexity CLI",
+  "slug": "perplexity-cli",
+  "description": "Starts, follows, and steers cloud Perplexity Computer sessions from terminals, scripts, or CI with local or cloud tools.",
+  "providerName": "Perplexity",
+  "providerUrl": "https://www.perplexity.ai",
+  "agentUrl": "https://github.com/perplexityai/perplexity",
+  "categories": [
+    "autonomous-agents",
+    "code-devtools"
+  ],
+  "tags": [
+    "perplexity",
+    "terminal-agent",
+    "cloud-sessions",
+    "ci-workflows",
+    "coding-agent",
+    "remote-execution"
+  ],
+  "skills": [
+    {
+      "id": "interactive-session-steering",
+      "name": "Interactive Session Steering",
+      "description": "Launches, monitors, and steers live Perplexity Computer sessions interactively in the terminal or via one-shot prompts."
+    },
+    {
+      "id": "hybrid-device-tool-routing",
+      "name": "Hybrid Device Tool Routing",
+      "description": "Routes cloud agent shell and file operations to your local machine, another connected device, or Perplexity Cloud."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://releases.perplexity.ai/install.sh | sh"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.498Z",
+  "updatedAt": "2027-01-01T00:38:40.498Z",
+  "pricing": "paid",
+  "openSource": false,
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "limitations": [
+    "Requires a Perplexity Pro, Max, or Enterprise account with access to Computer.",
+    "CLI binaries are proprietary; the GitHub repository holds documentation and issues only."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "trpc-agent-go",
+  "name": "tRPC-Agent-Go",
+  "slug": "trpc-agent-go",
+  "description": "Builds production Go AI agent systems with type-safe graph workflows, multi-agent coordination, MCP, A2A, AG-UI, evals, and OpenTelemetry.",
+  "providerName": "tRPC Group",
+  "providerUrl": "https://github.com/trpc-group",
+  "agentUrl": "https://trpc-group.github.io/trpc-agent-go/",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "go-framework",
+    "graph-workflows",
+    "multi-agent",
+    "a2a-protocol",
+    "ag-ui",
+    "opentelemetry"
+  ],
+  "skills": [
+    {
+      "id": "build-graph-workflows",
+      "name": "Build Graph Workflows",
+      "description": "Defines type-safe GraphAgent workflows in Go with conditional routing, parallel execution, cycles, and cancellation."
+    },
+    {
+      "id": "integrate-agent-protocols",
+      "name": "Integrate Agent Protocols",
+      "description": "Connects Go agent services with MCP tool servers, A2A interoperability, and AG-UI streaming frontend protocols."
+    },
+    {
+      "id": "manage-persistent-memory",
+      "name": "Manage Persistent Memory",
+      "description": "Stores session state, knowledge retrieval, and eval benchmarks across SQLite, Redis, MySQL, Postgres, and ChromaDB."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.114Z",
+  "updatedAt": "2027-01-01T00:38:41.114Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ]
+}

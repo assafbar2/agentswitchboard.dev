@@ -54,7 +54,7 @@
   "authType": "none",
   "supportsStreaming": true,
   "supportsPushNotifications": false,
-  "status": "published",
+  "status": "archived",
   "featured": false,
   "verified": true,
   "tier": "free",
@@ -63,5 +63,5 @@
     "mcp"
   ],
   "createdAt": "2026-10-24T00:00:00.000Z",
-  "updatedAt": "2026-10-25T01:16:46.687Z"
+  "updatedAt": "2027-01-01T00:38:46.692Z"
 }

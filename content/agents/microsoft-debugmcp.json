@@ -1,0 +1,60 @@
+{
+  "id": "microsoft-debugmcp",
+  "name": "Microsoft DebugMCP",
+  "slug": "microsoft-debugmcp",
+  "description": "Debugs live code across VS Code or standalone DAP adapters so coding agents set breakpoints, step, and inspect state.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://github.com/microsoft/DebugMCP",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "debugging",
+    "vscode",
+    "dap",
+    "breakpoints",
+    "mcp-server",
+    "variable-inspection"
+  ],
+  "skills": [
+    {
+      "id": "breakpoint-and-stepping",
+      "name": "Breakpoint and Stepping Control",
+      "description": "Sets breakpoints, pauses running programs, steps through code, and evaluates expressions via VS Code or DAP adapters."
+    },
+    {
+      "id": "standalone-dap-cli",
+      "name": "Standalone DAP Debugging CLI",
+      "description": "Runs headless background debug sessions from the terminal without VS Code and installs the debug-live agent skill."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install --global debugmcp"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.419Z",
+  "updatedAt": "2027-01-01T00:38:40.419Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "VS Code extension requires VS Code 1.104.0+; standalone CLI requires configured DAP adapters."
+  ]
+}

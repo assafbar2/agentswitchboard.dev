@@ -1,0 +1,63 @@
+{
+  "id": "cloudroom",
+  "name": "Cloudroom",
+  "slug": "cloudroom",
+  "description": "Runs Claude Code, Codex, Pi, and OpenCode inside isolated Git-backed cloud sandboxes and teleports live sessions between laptops and servers.",
+  "providerName": "David Ondrej",
+  "providerUrl": "https://github.com/davidondrej",
+  "agentUrl": "https://www.cloudroom.dev/",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "cloud-sandboxes",
+    "coding-agents",
+    "session-teleport",
+    "rust",
+    "self-hosted",
+    "background-agents"
+  ],
+  "skills": [
+    {
+      "id": "run-sandboxed-harnesses",
+      "name": "Run Sandboxed Harnesses",
+      "description": "Executes Claude Code, Codex, Pi, and OpenCode CLIs inside isolated Git-backed cloud sandboxes with session recording."
+    },
+    {
+      "id": "teleport-live-sessions",
+      "name": "Teleport Live Sessions",
+      "description": "Moves active coding agent sessions with their native history and resumes them seamlessly between Mac and cloud sandboxes."
+    },
+    {
+      "id": "manage-sandbox-api",
+      "name": "Manage Sandbox API",
+      "description": "Controls sandbox lifecycles, process queues, and diagnostic telemetry through the self-hosted Rust core HTTP API."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.926Z",
+  "updatedAt": "2027-01-01T00:38:40.926Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Self-hosted installer targets Ubuntu 24.04; desktop app supports Apple Silicon macOS 13+, Linux x64, and Windows 11."
+  ]
+}

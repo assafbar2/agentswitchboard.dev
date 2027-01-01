@@ -1,0 +1,62 @@
+{
+  "id": "sleepytoken",
+  "name": "sleepytoken",
+  "slug": "sleepytoken",
+  "description": "Schedules overnight coding-agent runs in a Rust CLI to spend unused AI subscription quotas by turning backlog notes into working projects.",
+  "providerName": "erKam Yaman",
+  "providerUrl": "https://github.com/erkamyaman",
+  "agentUrl": "https://github.com/erkamyaman/sleepytoken",
+  "categories": [
+    "orchestration",
+    "autonomous-agents",
+    "code-devtools"
+  ],
+  "tags": [
+    "quota-scheduler",
+    "coding-agents",
+    "overnight-runs",
+    "rust",
+    "task-backlog",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "mine-backlog-ideas",
+      "name": "Mine Backlog Ideas",
+      "description": "Scans notes, TODO comments, issues, and past coding-agent sessions to rank unfinished project ideas."
+    },
+    {
+      "id": "draft-project-specs",
+      "name": "Draft Project Specs",
+      "description": "Drafts structured SPEC.md documents from selected backlog ideas using existing user notes and explicit assumptions."
+    },
+    {
+      "id": "orchestrate-quota-handoffs",
+      "name": "Orchestrate Quota Handoffs",
+      "description": "Runs Claude, Codex, Gemini, and Grok in parallel and hands off work via NOTES.md whenever a quota resets."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install sleepytoken"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.974Z",
+  "updatedAt": "2027-01-01T00:38:40.974Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

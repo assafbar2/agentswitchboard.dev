@@ -1,0 +1,62 @@
+{
+  "id": "freehire",
+  "name": "freehire.me",
+  "slug": "freehire",
+  "description": "Searches millions of tech job postings crawled directly from company career boards via REST API, remote or local MCP, and browser extension.",
+  "providerName": "strelov1",
+  "providerUrl": "https://github.com/strelov1",
+  "agentUrl": "https://freehire.me/",
+  "categories": [
+    "research",
+    "productivity"
+  ],
+  "tags": [
+    "job-search",
+    "career-boards",
+    "remote-mcp",
+    "rest-api",
+    "browser-extension",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "search-tech-jobs",
+      "name": "Search Direct Tech Jobs",
+      "description": "Filters millions of live job postings by role, work mode, category, and company directly from employer career pages."
+    },
+    {
+      "id": "query-jobs-via-mcp",
+      "name": "Query Jobs via MCP",
+      "description": "Connects AI assistants to the freehire job catalog over remote HTTP MCP or the local npx freehire-mcp package."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://freehire.me/api/v1/mcp",
+  "mcpCommand": "npx -y freehire-mcp",
+  "quickstartUrl": "https://freehire.me/docs/api",
+  "apiBaseUrl": "https://freehire.me/api/v1",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp",
+    "browser-extension"
+  ],
+  "createdAt": "2027-01-01T00:38:40.770Z",
+  "updatedAt": "2027-01-01T00:38:40.770Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Personal and non-commercial API access requires no key, while commercial redistribution requires a paid API plan and key"
+  ]
+}

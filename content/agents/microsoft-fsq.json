@@ -1,0 +1,61 @@
+{
+  "id": "microsoft-fsq",
+  "name": "Microsoft FSQ",
+  "slug": "microsoft-fsq",
+  "description": "Records goal-driven AI UI tests across web, mobile, and desktop into YAML cases that replay in CI with zero LLM calls.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://microsoft.github.io/FSQ/",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "ui-testing",
+    "e2e-testing",
+    "deterministic-replay",
+    "cross-platform",
+    "playwright",
+    "mobile-testing"
+  ],
+  "skills": [
+    {
+      "id": "goal-driven-case-recording",
+      "name": "Goal-Driven Case Recording",
+      "description": "Explores real web, mobile, or desktop apps from a natural-language goal and emits reviewable .fsq.yaml test cases."
+    },
+    {
+      "id": "zero-llm-ci-replay",
+      "name": "Zero-LLM Strict CI Replay",
+      "description": "Replays recorded YAML UI cases deterministically in CI without model calls while capturing offline HTML evidence."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "python -m pip install --upgrade fsq-agent"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.576Z",
+  "updatedAt": "2027-01-01T00:38:40.576Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Alpha software requiring Python 3.11+ and platform-specific prerequisites for web, Android, iOS, Windows, and macOS."
+  ]
+}

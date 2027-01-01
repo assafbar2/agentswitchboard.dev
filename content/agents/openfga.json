@@ -1,0 +1,64 @@
+{
+  "id": "openfga",
+  "name": "OpenFGA",
+  "slug": "openfga",
+  "description": "Enforces fine-grained Zanzibar-style authorization and document-level RAG permissions for AI agents via HTTP, gRPC, SDKs, and CLI.",
+  "providerName": "OpenFGA (CNCF)",
+  "providerUrl": "https://github.com/openfga",
+  "agentUrl": "https://openfga.dev/docs/use-cases/ai-agent-authorization",
+  "categories": [
+    "agent-identity",
+    "security"
+  ],
+  "tags": [
+    "fine-grained-auth",
+    "zanzibar",
+    "rebac",
+    "rag-security",
+    "cncf",
+    "grpc"
+  ],
+  "skills": [
+    {
+      "id": "check-agent-permissions",
+      "name": "Check Agent Permissions",
+      "description": "Evaluates relationship-based access checks over HTTP or gRPC to verify whether an agent or user can act on a resource."
+    },
+    {
+      "id": "filter-rag-documents",
+      "name": "Filter Authorized RAG Documents",
+      "description": "Resolves document-level permissions against relationship tuples so retrieval pipelines return only authorized records."
+    },
+    {
+      "id": "model-authorization-schemas",
+      "name": "Model Authorization Schemas",
+      "description": "Defines, tests, and deploys ReBAC and ABAC authorization models backed by PostgreSQL, MySQL, or in-memory stores."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install openfga"
+  },
+  "quickstartUrl": "https://openfga.dev/docs/use-cases/ai-agent-authorization",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.682Z",
+  "updatedAt": "2027-01-01T00:38:40.682Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

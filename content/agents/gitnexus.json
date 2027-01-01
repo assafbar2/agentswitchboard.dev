@@ -1,0 +1,75 @@
+{
+  "id": "gitnexus",
+  "name": "GitNexus",
+  "slug": "gitnexus",
+  "description": "Indexes codebases into a zero-server knowledge graph of symbols, calls, and execution flows for coding agents via MCP and CLI.",
+  "providerName": "abhigyanpatwari",
+  "providerUrl": "https://github.com/abhigyanpatwari",
+  "agentUrl": "https://github.com/abhigyanpatwari/GitNexus",
+  "categories": [
+    "code-devtools",
+    "memory-state"
+  ],
+  "tags": [
+    "code-intelligence",
+    "knowledge-graph",
+    "static-analysis",
+    "local-mcp",
+    "impact-analysis",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "query-execution-flows",
+      "name": "Query Execution Flows",
+      "description": "Searches indexed symbols, call graphs, and cross-file execution paths across local repositories via MCP."
+    },
+    {
+      "id": "inspect-symbol-context",
+      "name": "Inspect Symbol Context",
+      "description": "Retrieves callers, callees, and dependency relationships for any indexed function, class, or module symbol."
+    },
+    {
+      "id": "analyze-change-impact",
+      "name": "Analyze Change Impact",
+      "description": "Evaluates downstream callers and blast radius for a proposed edit or Git diff before applying code changes."
+    },
+    {
+      "id": "trace-symbol-paths",
+      "name": "Trace Symbol Paths",
+      "description": "Traces call chains connecting two symbols to explain how data and control flow through the codebase."
+    },
+    {
+      "id": "semantic-rename",
+      "name": "Semantic Rename",
+      "description": "Previews and applies graph-aware symbol renames consistently across all resolved references in a repository."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g gitnexus"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.611Z",
+  "updatedAt": "2027-01-01T00:38:40.611Z",
+  "openSource": false,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Licensed under PolyForm Noncommercial 1.0.0; commercial use is not permitted under the default license",
+    "Requires Node.js 22.18+ (22.x) or 24.11+ with native dependencies on Linux and Windows"
+  ]
+}

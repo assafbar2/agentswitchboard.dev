@@ -1,0 +1,60 @@
+{
+  "id": "block-ghost",
+  "name": "Block Ghost",
+  "slug": "block-ghost",
+  "description": "Delivers versioned brand guidelines, glossaries, and review checks to coding agents through a local zero-key CLI.",
+  "providerName": "Block",
+  "providerUrl": "https://block.xyz",
+  "agentUrl": "https://github.com/block/ghost",
+  "categories": [
+    "content-media",
+    "sales-marketing"
+  ],
+  "tags": [
+    "brand-intelligence",
+    "design-systems",
+    "brand-guidelines",
+    "markdown",
+    "cli-skills",
+    "review-checks"
+  ],
+  "skills": [
+    {
+      "id": "brand-guidance-pull",
+      "name": "Brand Guidance Gather and Pull",
+      "description": "Lists versioned .ghost/ brand menus with ghost gather and pulls selected voice, glossary, and design materials on demand."
+    },
+    {
+      "id": "diff-brand-review",
+      "name": "Diff Brand Review Packet",
+      "description": "Assembles structured brand-compliance review packets for diffs and installs agent skills for Claude, Cursor, and Codex."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -D @design-intelligence/ghost"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.457Z",
+  "updatedAt": "2027-01-01T00:38:40.457Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Early preview; CLI, package format, and APIs may introduce breaking changes in minor versions."
+  ]
+}

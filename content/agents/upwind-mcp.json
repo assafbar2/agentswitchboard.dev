@@ -1,0 +1,42 @@
+{
+  "id": "upwind-mcp",
+  "name": "Upwind Security",
+  "slug": "upwind-mcp",
+  "description": "Monitors cloud and AI runtime security posture through Upwind's official OAuth 2.1 remote MCP server and REST API.",
+  "providerName": "Upwind Security",
+  "providerUrl": "https://www.upwind.io",
+  "agentUrl": "https://docs.upwind.io/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "cloud-security",
+    "runtime-security",
+    "cnapp",
+    "remote-mcp",
+    "oauth2",
+    "posture-management"
+  ],
+  "skills": [],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://docs.upwind.io/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.596Z",
+  "updatedAt": "2027-01-01T00:38:40.596Z",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ]
+}

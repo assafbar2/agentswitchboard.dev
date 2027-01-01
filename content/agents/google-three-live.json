@@ -1,0 +1,59 @@
+{
+  "id": "google-three-live",
+  "name": "Google Three-Live",
+  "slug": "google-three-live",
+  "description": "Executes AI-generated Three.js safely in a sandbox with MCP visual verification, parametric kits, and GLB/USDZ export.",
+  "providerName": "Google",
+  "providerUrl": "https://google.com",
+  "agentUrl": "https://github.com/google/three-live",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "threejs",
+    "3d-generation",
+    "mcp-server",
+    "usdz",
+    "spatial-computing",
+    "sandbox"
+  ],
+  "skills": [
+    {
+      "id": "headless-3d-verification",
+      "name": "Headless 3D Verification",
+      "description": "Renders multi-angle contact sheets and validates AI-authored Three.js scenes headlessly via CLI or MCP without a GPU."
+    },
+    {
+      "id": "native-xr-export",
+      "name": "Native XR and USDZ Export",
+      "description": "Compiles sandboxed Three.js scenes to verified GLB, USDZ, Google Filament, Jetpack XR, and Apple RealityKit targets."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y -p three-live three-live-cli mcp",
+  "install": {
+    "type": "npm",
+    "command": "npm install three-live"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.409Z",
+  "updatedAt": "2027-01-01T00:38:40.409Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

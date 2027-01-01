@@ -1,0 +1,59 @@
+{
+  "id": "volcengine-veadk",
+  "name": "Volcengine ADK (VeADK)",
+  "slug": "volcengine-veadk",
+  "description": "Builds and deploys Python AI agents integrated with ByteDance Volcengine ARK models, AgentKit routes, and Web UI.",
+  "providerName": "Volcengine (ByteDance)",
+  "providerUrl": "https://www.volcengine.com",
+  "agentUrl": "https://github.com/volcengine/veadk-python",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "volcengine",
+    "bytedance",
+    "python-sdk",
+    "agentkit",
+    "agent-development-kit",
+    "doubao"
+  ],
+  "skills": [
+    {
+      "id": "agent-sdk-runtime",
+      "name": "Agent SDK Runtime",
+      "description": "Defines and runs asynchronous Python agents configured via YAML against Volcengine ARK or OpenAI-compatible endpoints."
+    },
+    {
+      "id": "agentkit-app-factory",
+      "name": "AgentKit Application Factory",
+      "description": "Packages agents with AgentKit APIs, bundled Web UI, health checks, and topology endpoints for service deployment."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install veadk-python"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.464Z",
+  "updatedAt": "2027-01-01T00:38:40.464Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

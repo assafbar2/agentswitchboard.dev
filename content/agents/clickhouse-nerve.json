@@ -1,0 +1,62 @@
+{
+  "id": "clickhouse-nerve",
+  "name": "ClickHouse Nerve",
+  "slug": "clickhouse-nerve",
+  "description": "Hosts persistent AI assistants and autonomous CI/PR worker agents built on the Claude Agent SDK with memory and channels.",
+  "providerName": "ClickHouse",
+  "providerUrl": "https://clickhouse.com",
+  "agentUrl": "https://github.com/ClickHouse/nerve",
+  "categories": [
+    "autonomous-agents",
+    "orchestration"
+  ],
+  "tags": [
+    "claude-agent-sdk",
+    "self-hosted",
+    "autonomous-workers",
+    "persistent-memory",
+    "cron-jobs",
+    "slack-bot"
+  ],
+  "skills": [
+    {
+      "id": "scheduled-worker-agents",
+      "name": "Scheduled Autonomous Workers",
+      "description": "Deploys plan-driven worker agents on cron schedules to monitor CI, review pull requests, and fix flaky tests with approval."
+    },
+    {
+      "id": "multichannel-personal-assistant",
+      "name": "Multi-Channel Personal Assistant",
+      "description": "Maintains persistent memory, task lists, and learnable skills reachable across web UI, Slack, and Telegram channels."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": true,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://raw.githubusercontent.com/ClickHouse/nerve/main/install.sh | bash"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.528Z",
+  "updatedAt": "2027-01-01T00:38:40.528Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.13+, uv, Node.js 22.12+, and your own model provider credentials."
+  ]
+}

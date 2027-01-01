@@ -1,0 +1,60 @@
+{
+  "id": "kicad-mcp-server",
+  "name": "KiCAD MCP Server",
+  "slug": "kicad-mcp-server",
+  "description": "Automates end-to-end KiCad 9+ schematic capture, PCB layout, routing, DRC checks, and Gerber generation via a local 263-tool MCP server.",
+  "providerName": "mixelpixx (Orchis.ai)",
+  "providerUrl": "https://github.com/mixelpixx",
+  "agentUrl": "https://kicad.orchis.ai/",
+  "categories": [
+    "code-devtools",
+    "content-media"
+  ],
+  "tags": [
+    "kicad",
+    "pcb-design",
+    "eda",
+    "hardware",
+    "local-mcp",
+    "schematics"
+  ],
+  "skills": [
+    {
+      "id": "edit-kicad-schematics",
+      "name": "Edit KiCad Schematics",
+      "description": "Places schematic symbols, names nets, routes signals, and adds annotations inside local KiCad projects."
+    },
+    {
+      "id": "layout-and-route-pcb",
+      "name": "Layout and Route PCBs",
+      "description": "Positions footprints, routes traces and differential pairs, pours copper zones, and runs ERC and DRC validations."
+    },
+    {
+      "id": "export-manufacturing-files",
+      "name": "Export Manufacturing Files",
+      "description": "Generates Gerbers, drill files, pick-and-place tables, 3D STEP models, netlists, and BOMs with component lookups."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.798Z",
+  "updatedAt": "2027-01-01T00:38:40.798Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Targets KiCad 9 and 10 locally; requires a local KiCad installation and manual MCP client setup"
+  ]
+}

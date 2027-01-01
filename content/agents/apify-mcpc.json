@@ -1,0 +1,61 @@
+{
+  "id": "apify-mcpc",
+  "name": "mcpc",
+  "slug": "apify-mcpc",
+  "description": "Connects terminals and shell-using agents to any stdio or Streamable HTTP MCP server with persistent sessions, OAuth 2.1, and sandbox proxying.",
+  "providerName": "Apify",
+  "providerUrl": "https://github.com/apify",
+  "agentUrl": "https://github.com/apify/mcpc",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "mcp-client",
+    "cli",
+    "oauth2",
+    "shell-scripting",
+    "sandbox-proxy",
+    "x402"
+  ],
+  "skills": [
+    {
+      "id": "call-mcp-from-shell",
+      "name": "Invoke MCP operations from the shell",
+      "description": "Maps MCP tools, resources, prompts, tasks, and completions to composable UNIX CLI commands with JSON output for jq and pipelines."
+    },
+    {
+      "id": "manage-persistent-sessions",
+      "name": "Manage authenticated persistent sessions",
+      "description": "Maintains parallel stdio and Streamable HTTP MCP sessions with OAuth 2.1 flows and OS keychain credential storage."
+    },
+    {
+      "id": "proxy-mcp-for-sandboxes",
+      "name": "Proxy MCP connections for sandboxes",
+      "description": "Forwards MCP tool calls into isolated sandboxes while keeping OAuth tokens and API secrets outside untrusted code."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @apify/mcpc"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.289Z",
+  "updatedAt": "2027-01-01T00:38:41.289Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

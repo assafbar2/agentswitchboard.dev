@@ -1,0 +1,66 @@
+{
+  "id": "mcp-excalidraw",
+  "name": "Excalidraw MCP Server",
+  "slug": "mcp-excalidraw",
+  "description": "Creates, screenshots, refines, and exports editable Excalidraw architecture diagrams from AI agents through a local MCP server, CLI, and REST API.",
+  "providerName": "yctimlin",
+  "providerUrl": "https://github.com/yctimlin",
+  "agentUrl": "https://mcp-excalidraw-landing.vercel.app/",
+  "categories": [
+    "content-media",
+    "productivity"
+  ],
+  "tags": [
+    "excalidraw",
+    "diagramming",
+    "architecture-diagrams",
+    "whiteboard",
+    "local-mcp",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "draw-excalidraw-diagrams",
+      "name": "Draw Excalidraw Diagrams",
+      "description": "Creates and updates elements on a live local Excalidraw canvas through 27 stdio MCP tools or composable CLI commands."
+    },
+    {
+      "id": "capture-canvas-screenshots",
+      "name": "Capture Canvas Screenshots",
+      "description": "Captures live canvas screenshots or renders committed .excalidraw files offline to PNG so agents fix layout overlaps."
+    },
+    {
+      "id": "export-diagram-files",
+      "name": "Export Diagram Files",
+      "description": "Saves editable .excalidraw and Obsidian Markdown diagram files directly into repositories alongside code."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx -y mcp-excalidraw-server start"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.015Z",
+  "updatedAt": "2027-01-01T00:38:41.015Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 20+; optional share command uploads encrypted scenes to excalidraw.com by default."
+  ]
+}

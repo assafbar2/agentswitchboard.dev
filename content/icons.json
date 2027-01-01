@@ -1,4 +1,8 @@
 {
+  "0security": {
+    "v": "eb35457a",
+    "source": "https://0.security/docs/favicon.svg?v=aperture29"
+  },
   "11x-ai": {
     "v": "1652d359",
     "source": "https://cdn.prod.website-files.com/66fe5a1a88c73ef8f270d312/672b7d180740b1d201c12ebf_Webclip.png"
@@ -30,6 +34,10 @@
   "ace": {
     "v": "33a0f9e0",
     "source": "https://ace.githubnext.com/icon.svg"
+  },
+  "acpx": {
+    "v": "b49a59a5",
+    "source": "https://acpx.sh/favicon.svg"
   },
   "act-security": {
     "v": "09ac4f25",
@@ -67,6 +75,10 @@
     "v": "32d6a9c3",
     "source": "https://agency-swarm.ai/mintlify-assets/_mintlify/favicons/vrsenai/9MCkyVJCLviLeawC/_generated/favicon/android-chrome-192x192.png"
   },
+  "agensh": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
   "agent-browser": {
     "v": "7f93989f",
     "source": "https://github.com/vercel-labs.png?size=256"
@@ -82,6 +94,10 @@
   "agent-device": {
     "v": "4e8b8a78",
     "source": "https://agent-device.dev/favicon.svg"
+  },
+  "agent-hud": {
+    "v": "544c6a48",
+    "source": "https://agenthud.app/assets/agent-hud.svg"
   },
   "agent-lattice": {
     "v": "ae7c0ace",
@@ -110,6 +126,10 @@
   "agent-s": {
     "v": "b221f4e5",
     "source": "https://cdn.prod.website-files.com/666c58d71e64e2eb5bdf950b/67d27568cb910aa527bc5387_android-chrome-256fit.png"
+  },
+  "agent-safehouse": {
+    "v": "c891bff7",
+    "source": "https://agent-safehouse.dev/favicon.svg"
   },
   "agent-substrate": {
     "v": "1d11d93e",
@@ -143,17 +163,37 @@
     "v": "f252cbca",
     "source": "https://agentcat.com/icon.svg?e2d7e218701704e2"
   },
+  "agentconnect": {
+    "v": "071c06c3",
+    "source": "https://www.agentconnect.md/icon-512.png"
+  },
   "agentcouch": {
     "v": "3a0dc970",
     "source": "https://agentcouch.dev/icon.png?d0ceadbf0244ead6"
+  },
+  "agentenv": {
+    "v": "343b6708",
+    "source": "https://github.com/kvcache-ai.png?size=256"
   },
   "agentes-chat": {
     "v": "4df8bb92",
     "source": "https://agentes.chat/icon-512.png"
   },
+  "agentfield": {
+    "v": "5170ea7e",
+    "source": "https://agentfield.ai/favicon.svg"
+  },
   "agentic-bug-hunter": {
     "v": "9de09db7",
     "source": "https://www.awarexone.com/apple-touch-icon.png"
+  },
+  "agenticos": {
+    "v": "78f2f99f",
+    "source": "https://agenticos.co/icon-512.png"
+  },
+  "agenticx": {
+    "v": "3d46231f",
+    "source": "https://www.agxbuilder.com/favicon.ico?favicon.a96d1bee.ico"
   },
   "agentlas-os": {
     "v": "2f4dc937",
@@ -288,9 +328,17 @@
     "v": "23acb352",
     "source": "https://www.algolia.com/mintlify-assets/_mintlify/favicons/algolia/pODf0GWwkpqTo2Wx/_generated/favicon/android-chrome-192x192.png"
   },
+  "alibaba-loongsuite-pilot": {
+    "v": "163f757b",
+    "source": "https://github.com/alibaba.png?size=256"
+  },
   "alibaba-model-studio": {
     "v": "3ce88d8f",
     "source": "https://img.alicdn.com/imgextra/i2/O1CN01TFs5Qw27uYvfA6gib_!!6000000007857-55-tps-32-32.svg"
+  },
+  "alibaba-neug": {
+    "v": "163f757b",
+    "source": "https://github.com/alibaba.png?size=256"
   },
   "alibaba-open-guardrail": {
     "v": "163f757b",
@@ -344,6 +392,14 @@
     "v": "99c22c12",
     "source": "https://ankimcp.ai/favicon.svg"
   },
+  "anomaly-browse": {
+    "v": "ab845bf2",
+    "source": "https://github.com/anomalyco.png?size=256"
+  },
+  "ant-ai-vision": {
+    "v": "b4881d7a",
+    "source": "https://github.com/antgroup.png?size=256"
+  },
   "ante": {
     "v": "95d4ea4f",
     "source": "https://github.com/AntigmaLabs.png?size=256"
@@ -368,9 +424,17 @@
     "v": "bce251ad",
     "source": "https://apfel.franzai.com/assets/brand/favicon.svg?v=12fe30e1"
   },
+  "api-anything": {
+    "v": "66c3a3f8",
+    "source": "https://apianything.sh/media/logo.svg"
+  },
   "apify-mcp": {
     "v": "2fc15a7c",
     "source": "https://apify.com/icon0.svg?icon0.0z-sy_vfu_0k9.svg?dpl=538cafa52c"
+  },
+  "apify-mcpc": {
+    "v": "c01773cb",
+    "source": "https://github.com/apify.png?size=256"
   },
   "apm": {
     "v": "b809713c",
@@ -399,6 +463,10 @@
   "arcjet": {
     "v": "e111eb9c",
     "source": "https://arcjet.com/favicon.png"
+  },
+  "ardia-browser": {
+    "v": "c66a6221",
+    "source": "https://ardia.dev/apple-touch-icon.png"
   },
   "argent": {
     "v": "deac3151",
@@ -435,6 +503,10 @@
   "arvow": {
     "v": "db43f946",
     "source": "https://arvow.com/img/favicons/apple-touch-icon.png"
+  },
+  "arxiv-mcp-server": {
+    "v": "48adc14d",
+    "source": "https://github.com/blazickjp.png?size=256"
   },
   "asana-mcp": {
     "v": "ba1ba81d",
@@ -488,6 +560,14 @@
     "v": "297b812c",
     "source": "https://mintlify.s3.us-west-1.amazonaws.com/auth0/docs/images/logo/favicon.svg"
   },
+  "autocontext": {
+    "v": "e867689b",
+    "source": "https://github.com/greyhaven-ai.png?size=256"
+  },
+  "autocua": {
+    "v": "20c6c0c5",
+    "source": "https://github.com/ComputerUseAgent.png?size=256"
+  },
   "autodesk-fusion-mcp": {
     "v": "7f0be93a",
     "source": "https://github.com/Autodesk.png?size=256"
@@ -528,6 +608,14 @@
     "v": "0e934f55",
     "source": "https://docs.aws.amazon.com/apple-touch-icon.png"
   },
+  "aws-iam-policy-autopilot": {
+    "v": "fd9c599f",
+    "source": "https://aws.amazon.com/apple-touch-icon.png"
+  },
+  "aws-loom": {
+    "v": "fd9c599f",
+    "source": "https://aws.amazon.com/apple-touch-icon.png"
+  },
   "aws-mcp": {
     "v": "fd9c599f",
     "source": "https://aws.amazon.com/apple-touch-icon.png"
@@ -543,6 +631,10 @@
   "azure-ai-translator": {
     "v": "b809713c",
     "source": "https://azure.microsoft.com/favicon.ico?v2"
+  },
+  "azure-aks-mcp": {
+    "v": "b809713c",
+    "source": "https://azure.microsoft.com/favicon.ico"
   },
   "azure-data-api-builder": {
     "v": "b809713c",
@@ -563,6 +655,14 @@
   "backblaze-b2-mcp": {
     "v": "643194ea",
     "source": "https://cdn.prod.website-files.com/63d32de856f6323a43a277f2/64b1ab4daf31e414a481b056_Webclip.png"
+  },
+  "backplane-cad": {
+    "v": "35d44c93",
+    "source": "https://backplaneworks.com/static/favicon.svg?v=2"
+  },
+  "baguette": {
+    "v": "48917909",
+    "source": "https://github.com/tddworks.png?size=256"
   },
   "baidu-qianfan": {
     "v": "7acc3db3",
@@ -649,6 +749,10 @@
     "v": "7d6d45ec",
     "source": "https://docs.cloud.google.com/_pwa/clouddocs/icons/icon-512x512.png"
   },
+  "biomni": {
+    "v": "be1da621",
+    "source": "https://biomni.stanford.edu/lovable-uploads/8d873f68-ca34-488f-86b0-a0c4e148cc51.png"
+  },
   "bird-mcp": {
     "v": "f304826d",
     "source": "https://bird.com/favicon.svg"
@@ -661,6 +765,10 @@
     "v": "b1ba3ceb",
     "source": "https://docs.bitrise.io/en/favicon.ico"
   },
+  "bla-agents": {
+    "v": "da503ef4",
+    "source": "https://bla.tools/assets/icon-512.png"
+  },
   "black-forest-labs": {
     "v": "082aa970",
     "source": "https://docs.bfl.ai/mintlify-assets/_mintlify/favicons/bfl/qSW9OJZxslZOxxB1/_generated/favicon/android-chrome-192x192.png"
@@ -668,6 +776,10 @@
   "bland-ai": {
     "v": "72e7a1a4",
     "source": "https://www.bland.ai/images/webclip.png"
+  },
+  "block-ghost": {
+    "v": "93c319b7",
+    "source": "https://block.xyz/apple-touch-icon-reskin.png"
   },
   "blocks-ai": {
     "v": "7272ff9e",
@@ -692,6 +804,10 @@
   "braintrust": {
     "v": "cf3fabd0",
     "source": "https://www.braintrust.dev/icon180.png?v=2"
+  },
+  "brave-bravebot": {
+    "v": "afa8da91",
+    "source": "https://brave.com/static-assets/images/cropped-brave_appicon_release-192x192.png"
   },
   "brave-search-mcp": {
     "v": "afa8da91",
@@ -733,6 +849,10 @@
     "v": "6cbe7ffe",
     "source": "https://www.browserstack.com/favicon.ico",
     "px": 48
+  },
+  "bub-agent": {
+    "v": "a39c6d3c",
+    "source": "https://bub.build/favicon-light.png"
   },
   "buzz": {
     "v": "93c319b7",
@@ -778,9 +898,17 @@
     "v": "de8e25a6",
     "source": "https://docs.catena.com/favicon.svg"
   },
+  "cc-safety-net": {
+    "v": "792f626a",
+    "source": "https://ccsafetynet.com/favicon.svg?v=3"
+  },
   "cdata-connect-ai": {
     "v": "f3f0ba62",
     "source": "https://docs.cloud.cdata.com/mintlify-assets/_mintlify/favicons/cdata/pcI126nHhhlf-ZsI/_generated/favicon/android-chrome-192x192.png"
+  },
+  "cedar-policy": {
+    "v": "f8686139",
+    "source": "https://github.com/cedar-policy.png?size=256"
   },
   "celigo-mcp": {
     "v": "e02b49da",
@@ -797,6 +925,10 @@
   "cezar": {
     "v": "22b01980",
     "source": "https://cezar.run/favicon.svg?v=2"
+  },
+  "chainguard": {
+    "v": "f1ff4ecf",
+    "source": "https://www.chainguard.dev/docs/android-chrome-512x512.png"
   },
   "chainstack-mcp": {
     "v": "0a0aead5",
@@ -854,6 +986,10 @@
   "chert": {
     "v": "996f532d",
     "source": "https://docs.trychert.com/mintlify-assets/_mintlify/favicons/cherttechnologiesinc/I_UeOi_EkhPM1c_6/_generated/favicon/android-chrome-192x192.png"
+  },
+  "chorus-aidlc": {
+    "v": "3011f1f0",
+    "source": "https://chorus-ai.dev/images/chorus-icon.png"
   },
   "chromadb": {
     "v": "43f8d26f",
@@ -939,9 +1075,17 @@
     "v": "c6169f3a",
     "source": "https://clickhouse.com/static/favicons/web-app-manifest-512x512.png"
   },
+  "clickhouse-loom": {
+    "v": "214a23e7",
+    "source": "https://loom.clickhouse.com/docs/favicon.svg"
+  },
   "clickhouse-mcp": {
     "v": "c8fe3c0d",
     "source": "https://clickhouse.com/docs/mintlify-assets/_mintlify/favicons/private-7c7dfe99/4UShO1VxIGDRhyfj/_generated/favicon/android-chrome-192x192.png"
+  },
+  "clickhouse-nerve": {
+    "v": "c6169f3a",
+    "source": "https://clickhouse.com/static/favicons/web-app-manifest-512x512.png"
   },
   "clickup-mcp": {
     "v": "c3da1a45",
@@ -1010,6 +1154,10 @@
   "cloudinary-mcp": {
     "v": "0deb7ff8",
     "source": "https://cloudinary-res.cloudinary.com/image/upload/docsite/brand-assets/cloudinary_favicon_192x192.png"
+  },
+  "cloudroom": {
+    "v": "5389c8a1",
+    "source": "https://www.cloudroom.dev/_next/static/immutable/media/icon.0iv9s-rv4ruuy.png"
   },
   "clueso-mcp": {
     "v": "3a02b929",
@@ -1116,6 +1264,10 @@
     "v": "2f7655c4",
     "source": "https://docs.composio.dev/icon.png?icon.3dn2kh52_wegr.png"
   },
+  "computer-use-linux": {
+    "v": "c925b9eb",
+    "source": "https://github.com/agent-sh.png?size=256"
+  },
   "concat": {
     "v": "7afdeb52",
     "source": "https://concat.standalones.org/favicon.svg"
@@ -1217,6 +1369,10 @@
     "v": "e86caab6",
     "source": "https://cowart.jiqiren.ai/cowart-logo.svg"
   },
+  "cozyclay": {
+    "v": "9be8027b",
+    "source": "https://cozyclay.org/icons/icon-192.png"
+  },
   "craft-agents": {
     "v": "6d1a351d",
     "source": "https://www.craft.do/apple-touch-icon.png"
@@ -1264,6 +1420,14 @@
   "cube-sandbox": {
     "v": "69801ffa",
     "source": "https://cubesandbox.com/favicon.svg"
+  },
+  "cubic-mcp": {
+    "v": "2006ea45",
+    "source": "https://framerusercontent.com/images/2GQ4ncGkLkp5GNuzAny7b4ecmQ.svg"
+  },
+  "cuga-agent": {
+    "v": "5142f427",
+    "source": "https://cuga.dev/images/cuga-logo.png"
   },
   "culture-amp": {
     "v": "0cc23a41",
@@ -1314,6 +1478,10 @@
     "source": "https://web-assets.dd-static.net/42588/1709904028-favicon.ico?auto=format&h=16&w=16"
   },
   "datadog-mcp": {
+    "v": "10f5908a",
+    "source": "https://corp.dd-static.net/img/favicons/apple-touch-icon.png"
+  },
+  "datadog-pup": {
     "v": "10f5908a",
     "source": "https://corp.dd-static.net/img/favicons/apple-touch-icon.png"
   },
@@ -1381,6 +1549,14 @@
     "v": "cf57d518",
     "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/shjpmmv_ljuhklafi/ljhwZthlaukjlkulzlp/images/Pn04bTfD5oKbB3x1NFLcQ3Bxn1b-20261029135132-20261029150506.png"
   },
+  "deja-vu-memory": {
+    "v": "fd3e2937",
+    "source": "https://vshulcz.github.io/deja-vu/assets/favicon.svg"
+  },
+  "dembrandt": {
+    "v": "40d805f9",
+    "source": "https://www.dembrandt.com/icon-512.png"
+  },
   "descope": {
     "v": "f7f5c8f9",
     "source": "https://www.descope.com/favicon.ico"
@@ -1392,6 +1568,10 @@
   "designlang": {
     "v": "aff30558",
     "source": "https://designlang.app/favicon.svg"
+  },
+  "deskdive": {
+    "v": "e345a917",
+    "source": "https://deskdive.dev/assets/favicon.png"
   },
   "desktop-commander-mcp": {
     "v": "509ce78d",
@@ -1433,9 +1613,21 @@
     "v": "a5c89635",
     "source": "https://dimensional.org/favicon-64.png"
   },
+  "dingtalk-workspace-cli": {
+    "v": "df5c971e",
+    "source": "https://github.com/DingTalk-Real-AI.png?size=256"
+  },
   "discord": {
     "v": "76aab388",
     "source": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico"
+  },
+  "dive-makeup": {
+    "v": "edf03868",
+    "source": "https://dive.makeup/icon.png?icon.2fc1fl6l27t3y.png"
+  },
+  "docetl": {
+    "v": "608f7b00",
+    "source": "https://www.docetl.org/docetl-favicon-color.png"
   },
   "docker-agent": {
     "v": "4df078e3",
@@ -1457,6 +1649,10 @@
     "v": "ed47b089",
     "source": "https://docling-project.github.io/docling/assets/logo.png"
   },
+  "docmd": {
+    "v": "ca37d2b3",
+    "source": "https://github.com/docmd-io.png?size=256"
+  },
   "documenso": {
     "v": "1bbb8518",
     "source": "https://docs.documenso.com/apple-icon.png?apple-icon.1xdv6723_gqvv.png"
@@ -1473,13 +1669,25 @@
     "v": "5c8f82ae",
     "source": "https://www.dograh.com/logos/apple-touch-icon.png"
   },
+  "doop": {
+    "v": "76bb5272",
+    "source": "https://doop.design/apple-touch-icon.png"
+  },
   "doordash-cli": {
     "v": "44de6dad",
     "source": "https://github.com/doordash-oss.png?size=256"
   },
+  "doppler": {
+    "v": "c7163ebe",
+    "source": "https://docs.doppler.com/icon-512.png?v=326e0f10fc30"
+  },
   "draftmux": {
     "v": "bfe06ef5",
     "source": "https://draftmux.raine.dev/img/favicon.png"
+  },
+  "drata-mcp": {
+    "v": "ca10cea8",
+    "source": "https://developers.drata.com/icons/icon-512x512.png?v=4c47d6a79275766efb599fd754c59fa4"
   },
   "drawio-mcp": {
     "v": "dae5c07e",
@@ -1488,6 +1696,10 @@
   "dremio-mcp": {
     "v": "74aa2a93",
     "source": "https://docs.dremio.com/images/Dremio-Logo_Narwhal-Only.png"
+  },
+  "droidpod": {
+    "v": "16f6dfd3",
+    "source": "https://hyunseob.github.io/droidpod/assets/droidpod-icon.png"
   },
   "dropbox-mcp": {
     "v": "3ffcd234",
@@ -1501,6 +1713,10 @@
   "dspy": {
     "v": "aa8370b7",
     "source": "https://dspy.ai/current/static/img/logo.png"
+  },
+  "dubias": {
+    "v": "91a8c645",
+    "source": "https://lm.ikale.io/assets/favicon-7b48bc8d.png"
   },
   "e2a": {
     "v": "f09b58e7",
@@ -1582,6 +1798,10 @@
     "v": "8fc9b830",
     "source": "https://everyapp.com/android-chrome-512x512.png"
   },
+  "evidently": {
+    "v": "1932315e",
+    "source": "https://github.com/evidentlyai.png?size=256"
+  },
   "evmole": {
     "v": "bce67b0f",
     "source": "https://evmole.xyz/assets/icon-BNfcjAKc.svg"
@@ -1613,10 +1833,6 @@
   "experiential": {
     "v": "fdbf6ec0",
     "source": "https://www.experientiallabs.ai/icon.svg?d749d3cd48f6539d"
-  },
-  "explorium-agentsource-mcp": {
-    "v": "26c9ed0e",
-    "source": "https://developers.explorium.ai/mintlify-assets/_mintlify/favicons/explorium/k-N65x6civSVxwxG/_generated/favicon/android-chrome-192x192.png"
   },
   "expo-simulators": {
     "v": "91161b47",
@@ -1779,9 +1995,21 @@
     "v": "b5d1eaff",
     "source": "https://framerusercontent.com/images/aXvo6HfUhqvR7oFjFL8b4AcyGfg.png"
   },
+  "freebuff": {
+    "v": "28058a9b",
+    "source": "https://freebuff.com/favicon/apple-touch-icon.png?v=2026-11-15"
+  },
+  "freefall": {
+    "v": "349ab567",
+    "source": "https://freefall.run/assets/favicon.svg"
+  },
   "freehand": {
     "v": "7a0441df",
     "source": "https://microsoft.github.io/FreeHand/favicon.svg"
+  },
+  "freehire": {
+    "v": "5dabf3e8",
+    "source": "https://freehire.me/favicon.svg"
   },
   "freetoken": {
     "v": "a24bfd5f",
@@ -1875,6 +2103,10 @@
     "v": "5be3487b",
     "source": "https://geonode.com/favicons/icon.svg"
   },
+  "gguf-radar": {
+    "v": "7094ae36",
+    "source": "https://github.com/Root0ne.png?size=256"
+  },
   "ghidra-mcp": {
     "v": "97cfd1d9",
     "source": "https://github.com/bethington.png?size=256"
@@ -1890,6 +2122,10 @@
   "git-ai": {
     "v": "df659b25",
     "source": "https://github.com/feder-cr.png?size=256"
+  },
+  "gitguardian": {
+    "v": "88072f14",
+    "source": "https://docs.gitguardian.com/img/gg_owl.ico"
   },
   "github-agentic-workflows": {
     "v": "2a5f763b",
@@ -1919,6 +2155,10 @@
     "v": "c0376a66",
     "source": "https://about.gitlab.com/images/ico/favicon-192x192.png"
   },
+  "gitnexus": {
+    "v": "7226239e",
+    "source": "https://github.com/abhigyanpatwari.png?size=256"
+  },
   "gladia": {
     "v": "ff185fd5",
     "source": "https://docs.gladia.io/mintlify-assets/_mintlify/favicons/gladia-95/C6Kx4RCj0cgFXBjD/_generated/favicon/android-chrome-192x192.png"
@@ -1942,6 +2182,10 @@
   "godaddy-mcp": {
     "v": "e158596e",
     "source": "https://developer.godaddy.com/images/brand/apple-touch-icon.png"
+  },
+  "godot-ai": {
+    "v": "b21896a5",
+    "source": "https://github.com/hi-godot.png?size=256"
   },
   "gogcli": {
     "v": "25daa1e3",
@@ -1975,6 +2219,10 @@
     "v": "cde5bed7",
     "source": "https://developers.google.com/_pwa/developers/icons/icon-512x512.png"
   },
+  "google-aetherux": {
+    "v": "d1e5a402",
+    "source": "https://github.com/google.png?size=256"
+  },
   "google-agentmesh": {
     "v": "e20dfe7d",
     "source": "https://www.gstatic.com/marketing-cms/assets/images/33/52/d31eb4894f69969b24d075e0d33c/favicon.png=s180"
@@ -1991,9 +2239,17 @@
     "v": "3ea10506",
     "source": "https://agentexecutor.io/axolotl-mono.svg"
   },
+  "google-cage": {
+    "v": "d1e5a402",
+    "source": "https://github.com/google.png?size=256"
+  },
   "google-cloud-mcp": {
     "v": "7d6d45ec",
     "source": "https://docs.cloud.google.com/_pwa/clouddocs/icons/icon-512x512.png"
+  },
+  "google-cloud-run-mcp": {
+    "v": "1d11d93e",
+    "source": "https://www.gstatic.com/cgc/super_cloud_gradient.png"
   },
   "google-cloud-translation": {
     "v": "1d11d93e",
@@ -2007,9 +2263,21 @@
     "v": "cde5bed7",
     "source": "https://developers.google.com/_pwa/developers/icons/icon-512x512.png"
   },
+  "google-deepmind-amplio": {
+    "v": "32d6a883",
+    "source": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_48dp.svg"
+  },
+  "google-genmedia-creative-studio": {
+    "v": "1d11d93e",
+    "source": "https://www.gstatic.com/cgc/super_cloud_gradient.png"
+  },
   "google-home-mcp": {
     "v": "c79b79af",
     "source": "https://developers.home.google.com/_pwa/home/icons/icon-512x512.png"
+  },
+  "google-k8s-aibom": {
+    "v": "1d11d93e",
+    "source": "https://www.gstatic.com/cgc/super_cloud_gradient.png"
   },
   "google-knowledge-compiler": {
     "v": "1d11d93e",
@@ -2027,6 +2295,10 @@
     "v": "cde5bed7",
     "source": "https://developers.google.com/_pwa/developers/icons/icon-512x512.png"
   },
+  "google-three-live": {
+    "v": "d1e5a402",
+    "source": "https://github.com/google.png?size=256"
+  },
   "google-workspace-cli": {
     "v": "b71c886d",
     "source": "https://github.com/googleworkspace.png?size=256"
@@ -2039,9 +2311,25 @@
     "v": "93c319b7",
     "source": "https://block.xyz/apple-touch-icon-reskin.png"
   },
+  "gortex": {
+    "v": "562b2606",
+    "source": "https://gortex.dev/favicon.svg"
+  },
   "gpt-researcher": {
     "v": "303c328c",
     "source": "https://docs.gptr.dev/img/gptr-logo.png"
+  },
+  "gptme": {
+    "v": "7345d66e",
+    "source": "https://gptme.org/media/icon.svg"
+  },
+  "grafana-agento11y": {
+    "v": "17fd2c45",
+    "source": "https://github.com/grafana.png?size=256"
+  },
+  "grafana-gcx": {
+    "v": "201be228",
+    "source": "https://grafana.com/mw/icons/icon.svg"
   },
   "grafana-mcp": {
     "v": "17fd2c45",
@@ -2123,6 +2411,10 @@
     "v": "f69dd770",
     "source": "https://www.harvey.ai/icons/brand-favicon.png"
   },
+  "hashicorp-vault-mcp": {
+    "v": "9d9cce5a",
+    "source": "https://github.com/hashicorp.png?size=256"
+  },
   "hatchet": {
     "v": "8ffb8229",
     "source": "https://github.com/hatchet-dev.png?size=256"
@@ -2138,6 +2430,10 @@
   "helicone": {
     "v": "9bb53a82",
     "source": "https://www.helicone.ai/static/logo.webp"
+  },
+  "helix-foundry": {
+    "v": "a6048eaa",
+    "source": "https://github.com/HelixDB.png?size=256"
   },
   "herdr": {
     "v": "fae0630b",
@@ -2199,6 +2495,10 @@
     "v": "c18dd142",
     "source": "https://www.holaboss.ai/favicon.svg"
   },
+  "holmesgpt": {
+    "v": "5f69574a",
+    "source": "https://github.com/HolmesGPT.png?size=256"
+  },
   "honcho": {
     "v": "428def06",
     "source": "https://honcho.dev/docs/_mintlify/favicons/plasticlabs/poYIg0pscrQ64eaT/_generated/favicon/android-chrome-192x192.png"
@@ -2240,6 +2540,14 @@
     "source": "https://huggingface.co/favicon.ico"
   },
   "hugging-face-mcp": {
+    "v": "cdb9e63c",
+    "source": "https://huggingface.co/favicon.ico"
+  },
+  "huggingface-repo2rlenv": {
+    "v": "cdb9e63c",
+    "source": "https://huggingface.co/favicon.ico"
+  },
+  "huggingface-safeagents": {
     "v": "cdb9e63c",
     "source": "https://huggingface.co/favicon.ico"
   },
@@ -2299,6 +2607,10 @@
     "v": "e8df27f9",
     "source": "https://impeccable.style/favicon.svg"
   },
+  "imsg": {
+    "v": "1cc36736",
+    "source": "https://imsg.sh/favicon.svg"
+  },
   "inbox-zero": {
     "v": "59693647",
     "source": "https://docs.getinboxzero.com/mintlify-assets/_mintlify/favicons/inboxzero/IQcRpnjUMR6zhHwi/_generated/favicon/android-chrome-192x192.png"
@@ -2306,6 +2618,10 @@
   "incident-io-mcp": {
     "v": "e7b67ba9",
     "source": "https://docs.incident.io/mintlify-assets/_mintlify/favicons/incidentio-18bb4170/YazI2mNDinjO9EIY/_generated/favicon/android-chrome-192x192.png"
+  },
+  "infisical": {
+    "v": "ca96501f",
+    "source": "https://github.com/Infisical.png?size=256"
   },
   "informatica-mcp": {
     "v": "414eb688",
@@ -2365,6 +2681,10 @@
     "v": "5ec35bbe",
     "source": "https://itsaplan.dev/icon.svg?d84e4d156a53c4d2"
   },
+  "iwe": {
+    "v": "10a4b0ac",
+    "source": "https://iwe.md/favicon.svg"
+  },
   "jack-and-jill": {
     "v": "7b93d18c",
     "source": "https://www.jackandjill.ai/icon-512.png"
@@ -2417,6 +2737,11 @@
   "json-render": {
     "v": "7f93989f",
     "source": "https://github.com/vercel-labs.png?size=256"
+  },
+  "judgment-labs": {
+    "v": "c94581f6",
+    "source": "https://www.judgmentlabs.ai/favicon.ico?favicon.07jiwiv21x4jc.ico?dpl=dpl_ENQ3psLgJSQ3xDNNKTq7BTs88aGS",
+    "px": 32
   },
   "juggler": {
     "v": "886f900a",
@@ -2482,6 +2807,10 @@
     "v": "7c741eea",
     "source": "https://khoj.dev/favicon.png"
   },
+  "kicad-mcp-server": {
+    "v": "a8162ad9",
+    "source": "https://orchis.ai/assets/kicad-mcp-logo.svg"
+  },
   "kilocode": {
     "v": "7515ffcb",
     "source": "https://kilo.ai/favicon/android-chrome-512x512.png"
@@ -2542,6 +2871,10 @@
     "v": "2e19a98b",
     "source": "https://cdn.prod.website-files.com/69a866b324926425eccc4cf5/69c7084d292e7ccbe0914e87_favicon%20-%20256x256.png"
   },
+  "langalpha": {
+    "v": "57a98b78",
+    "source": "https://langalpha.ai/icon-512.png"
+  },
   "langchain": {
     "v": "4c8a14a9",
     "source": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/android-chrome-192x192.png"
@@ -2570,6 +2903,18 @@
     "v": "b29093db",
     "source": "https://langroid.github.io/langroid/assets/orange-logo-lambda-563.png"
   },
+  "langwatch": {
+    "v": "bcc3cd1a",
+    "source": "https://langwatch.ai/favicon.svg"
+  },
+  "langwatch-scenario": {
+    "v": "397c76f8",
+    "source": "https://github.com/langwatch.png?size=256"
+  },
+  "laravel-boost": {
+    "v": "a4c5c688",
+    "source": "https://laravel.com/img/favicon/android-chrome-512x512.png"
+  },
   "lark-cli": {
     "v": "30c3a0ec",
     "source": "https://lf-package-sg.larksuitecdn.com/obj/lark-static-sgsaas/lark/open/website/favicon-logo.svg"
@@ -2594,6 +2939,10 @@
     "v": "11699be7",
     "source": "https://www.leadsets.ai/icon.svg?icon.0j-t-helz8q94.svg"
   },
+  "lean-ctx": {
+    "v": "56db6ffc",
+    "source": "https://leanctx.com/apple-touch-icon.png"
+  },
   "legora": {
     "v": "637d7f5e",
     "source": "https://framerusercontent.com/images/t4E7HtGvgFipxaYtePy1dSQAjks.png"
@@ -2605,6 +2954,10 @@
   "letta": {
     "v": "51f45b56",
     "source": "https://docs.letta.com/favicon.svg"
+  },
+  "letta-code": {
+    "v": "79253e84",
+    "source": "https://github.com/letta-ai.png?size=256"
   },
   "librechat": {
     "v": "35d942b4",
@@ -2694,6 +3047,14 @@
     "v": "ea11377d",
     "source": "https://pydantic.dev/android-chrome-512x512.png"
   },
+  "logto": {
+    "v": "f3cd2815",
+    "source": "https://logto.io/assets/apple-touch-icon-BEsXynRc.png"
+  },
+  "longmemory": {
+    "v": "5d4f631b",
+    "source": "https://cavira.app/assets/logo.png"
+  },
   "loopx": {
     "v": "58ec2e1b",
     "source": "https://github.com/loopx-project.png?size=256"
@@ -2713,6 +3074,10 @@
   "luma-ai-api": {
     "v": "808580bb",
     "source": "https://docs.lumalabs.ai/icon-512.png?v=9b849a0a6f2d"
+  },
+  "lumreels": {
+    "v": "d19e29dd",
+    "source": "https://reels.lumtek.net/favicon.svg"
   },
   "lusha-mcp": {
     "v": "dca6a812",
@@ -2774,6 +3139,10 @@
     "v": "19fa6ae1",
     "source": "https://github.com/manifoldmarkets.png?size=256"
   },
+  "manimgx": {
+    "v": "3f0b193e",
+    "source": "https://manimgx.academa.ai/images/favicon.svg"
+  },
   "manufact": {
     "v": "56c4c9a5",
     "source": "https://manufact.com/web-app-manifest-512x512.png"
@@ -2825,6 +3194,15 @@
   "mcp-csharp-sdk": {
     "v": "8dcb6c62",
     "source": "https://modelcontextprotocol.io/mintlify-assets/_mintlify/favicons/mcp/ebiVJzri-bsiCfVZ/_generated/favicon/android-chrome-192x192.png"
+  },
+  "mcp-excalidraw": {
+    "v": "802e2fa5",
+    "source": "https://github.com/yctimlin.png?size=256"
+  },
+  "mcp-gateway-registry": {
+    "v": "b8de88be",
+    "source": "https://raw.githubusercontent.com/agentic-community/mcp-gateway-registry/main/docs/logo/png/favicon-48.png",
+    "px": 48
   },
   "mcp-handler": {
     "v": "ae7c0ace",
@@ -2890,6 +3268,14 @@
     "v": "c0f192b5",
     "source": "https://docs.mem0.ai/mintlify-assets/_mintlify/favicons/mem0/d_RkXckv7cNYdok2/_generated/favicon/android-chrome-192x192.png"
   },
+  "memmy-agent": {
+    "v": "ea60d2b4",
+    "source": "https://memmy.bot/favicon.png"
+  },
+  "memoh": {
+    "v": "349cb5ee",
+    "source": "https://memoh.ai/logo.png"
+  },
   "memorax-api": {
     "v": "f8bd7058",
     "source": "https://www.google.com/s2/favicons?domain=memoraxai.com&sz=128"
@@ -2902,9 +3288,17 @@
     "v": "c3a17e6f",
     "source": "https://github.com/mempalace.png?size=256"
   },
+  "memsearch": {
+    "v": "828ce14a",
+    "source": "https://zilliztech.github.io/memsearch/assets/logo-icon.jpg"
+  },
   "menlo-insurance-mcp": {
     "v": "c709bef5",
     "source": "https://www.menloinsurance.com/apple-icon.png?9a89120ed79f2871"
+  },
+  "mercury-agent": {
+    "v": "df15cfc4",
+    "source": "https://mercuryagent.sh/img/logo-light.png"
   },
   "mercury-mcp": {
     "v": "2edd65ac",
@@ -2934,9 +3328,17 @@
     "v": "b809713c",
     "source": "https://www.microsoft.com/favicon.ico?v2"
   },
+  "microsoft-conductor": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
   "microsoft-dataverse-mcp": {
     "v": "4f270562",
     "source": "https://learn.microsoft.com/apple-touch-icon.png"
+  },
+  "microsoft-debugmcp": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
   },
   "microsoft-entra-agent-id": {
     "v": "4f270562",
@@ -2946,13 +3348,25 @@
     "v": "b809713c",
     "source": "https://www.microsoft.com/favicon.ico?v2"
   },
+  "microsoft-fsq": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
   "microsoft-mxc": {
     "v": "2685cd80",
     "source": "https://github.com/microsoft.png?size=256"
   },
+  "microsoft-nvx": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
   "microsoft-pyrit": {
     "v": "b809713c",
     "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
+  "microsoft-rampart": {
+    "v": "a00ad617",
+    "source": "https://microsoft.github.io/RAMPART/images/RAMPART.svg"
   },
   "microsoft-tokeneconomizer": {
     "v": "b809713c",
@@ -2965,6 +3379,10 @@
   "microsoft-vally": {
     "v": "b1ba18c0",
     "source": "https://microsoft.github.io/vally/favicon.svg"
+  },
+  "microsoft-wassette": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
   },
   "microsoft-waza": {
     "v": "b809713c",
@@ -2999,6 +3417,10 @@
     "v": "138accd8",
     "source": "https://github.com/MiniMax-AI.png?size=256"
   },
+  "minimax-openagentcore": {
+    "v": "138accd8",
+    "source": "https://github.com/MiniMax-AI.png?size=256"
+  },
   "mintlify-admin-mcp": {
     "v": "9da52df1",
     "source": "https://github.com/mintlify.png?size=256"
@@ -3006,6 +3428,14 @@
   "mintlify-autopilot": {
     "v": "9da52df1",
     "source": "https://github.com/mintlify.png?size=256"
+  },
+  "mirabase": {
+    "v": "a4c80f0a",
+    "source": "https://mirabase.io/io/m-1130-512.png"
+  },
+  "mirage-agentvfs": {
+    "v": "1b734e62",
+    "source": "https://docs.mirage.strukto.ai/mintlify-assets/_mintlify/favicons/struktoai/iaPLppu4yGzCPWzy/_generated/favicon/android-chrome-192x192.png"
   },
   "mirascope": {
     "v": "2dd0feb7",
@@ -3039,6 +3469,10 @@
     "v": "43c43056",
     "source": "https://mobilenext.ai/android-chrome-512x512.png"
   },
+  "mobile-use": {
+    "v": "e2f8bcf4",
+    "source": "https://www.minitap.ai/favicon.svg"
+  },
   "mobilerun": {
     "v": "98131c32",
     "source": "https://docs.mobilerun.ai/mintlify-assets/_mintlify/favicons/mobilerun/0rQTQmMhNsQvIVRn/_generated/favicon/android-chrome-192x192.png"
@@ -3066,6 +3500,10 @@
   "moli": {
     "v": "7d809351",
     "source": "https://github.com/lexmount.png?size=256"
+  },
+  "moltis": {
+    "v": "f71c97e3",
+    "source": "https://moltis.org/favicon.svg"
   },
   "momentic": {
     "v": "b82a6de6",
@@ -3171,6 +3609,10 @@
     "v": "eb5157da",
     "source": "https://github.com/cactus-compute.png?size=256"
   },
+  "nekuda": {
+    "v": "f797e10a",
+    "source": "https://nekuda.ai/assets/images/favicon.svg?v=2"
+  },
   "nemo-guardrails": {
     "v": "c907fcf6",
     "source": "https://github.com/NVIDIA-NeMo.png?size=256"
@@ -3195,6 +3637,10 @@
     "v": "9e3d868e",
     "source": "https://github.com/netdata.png?size=256"
   },
+  "netlify-axis": {
+    "v": "1d2fd3b6",
+    "source": "https://www.netlify.com/favicon/v2/icon-512.png"
+  },
   "netlify-mcp": {
     "v": "b03be54f",
     "source": "https://docs.netlify.com/favicon.svg"
@@ -3214,6 +3660,10 @@
   "next-ai-draw-io": {
     "v": "1dced7bb",
     "source": "https://next-ai-drawio.jiang.jp/favicon-512x512.png"
+  },
+  "nexting": {
+    "v": "ca9737e6",
+    "source": "https://nexting.ai/apple-touch-icon.png"
   },
   "nginx-ui": {
     "v": "841abced",
@@ -3299,6 +3749,10 @@
     "v": "754270a8",
     "source": "https://github.com/NVIDIA.png?size=256"
   },
+  "nvidia-autofa": {
+    "v": "754270a8",
+    "source": "https://github.com/NVIDIA.png?size=256"
+  },
   "nvidia-garak": {
     "v": "754270a8",
     "source": "https://github.com/NVIDIA.png?size=256"
@@ -3310,6 +3764,18 @@
   "nvidia-nemo-agent-toolkit": {
     "v": "754270a8",
     "source": "https://github.com/NVIDIA.png?size=256"
+  },
+  "nvidia-nemo-gym": {
+    "v": "9c3baa54",
+    "source": "https://docs.nvidia.com/apple-touch-icon.png"
+  },
+  "nvidia-nemo-helix": {
+    "v": "9c3baa54",
+    "source": "https://docs.nvidia.com/apple-touch-icon.png"
+  },
+  "nvidia-nemo-relay": {
+    "v": "9c3baa54",
+    "source": "https://docs.nvidia.com/apple-touch-icon.png"
   },
   "nvidia-nemoclaw": {
     "v": "754270a8",
@@ -3323,6 +3789,10 @@
   "nvidia-noca": {
     "v": "9c3baa54",
     "source": "https://docs.nvidia.com/apple-touch-icon.png"
+  },
+  "nvidia-oo-agents": {
+    "v": "c907fcf6",
+    "source": "https://github.com/NVIDIA-NeMo.png?size=256"
   },
   "nvidia-openshell": {
     "v": "754270a8",
@@ -3372,6 +3842,10 @@
     "v": "26658bb2",
     "source": "https://omp.sh/favicon.svg"
   },
+  "okou": {
+    "v": "c948f36b",
+    "source": "https://static.okou.io/public/okou-favicon-adaptive-602cc090ab4e.svg"
+  },
   "okta-mcp": {
     "v": "867bc991",
     "source": "https://github.com/okta.png?size=256"
@@ -3420,6 +3894,10 @@
     "v": "3e2d134f",
     "source": "https://oneuptime.com/oneuptime-assets/brand/favicons/oneuptime-up-v1.svg"
   },
+  "ontology-anything": {
+    "v": "76009b2f",
+    "source": "https://goyodrive.com/icon.png?v=3"
+  },
   "onyx": {
     "v": "91551e54",
     "source": "https://github.com/onyx-dot-app.png?size=256"
@@ -3448,6 +3926,10 @@
     "v": "a74e62a8",
     "source": "https://open-multi-agent.com/favicon.svg"
   },
+  "open-ontologies": {
+    "v": "e3e35029",
+    "source": "https://tesseractsemantics.com/favicon-192.png?v=2"
+  },
   "open-pencil": {
     "v": "95980e3b",
     "source": "https://openpencil.dev/brand/favicon.svg"
@@ -3459,6 +3941,10 @@
   "open-webui": {
     "v": "75b932c7",
     "source": "https://docs.openwebui.com/images/favicon.png"
+  },
+  "openadapt": {
+    "v": "3a053bca",
+    "source": "https://openadapt.ai/android-chrome-512x512.png"
   },
   "openagent": {
     "v": "3b45f97b",
@@ -3484,7 +3970,15 @@
     "v": "4dbfec46",
     "source": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
   },
+  "openai-guardrails": {
+    "v": "4dbfec46",
+    "source": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+  },
   "openai-mcp-extensions": {
+    "v": "4dbfec46",
+    "source": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+  },
+  "openai-secure-mcp-tunnel": {
     "v": "4dbfec46",
     "source": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
   },
@@ -3496,9 +3990,17 @@
     "v": "e2caeeb9",
     "source": "https://help.openalex.org/favicon.svg"
   },
+  "openappa": {
+    "v": "ea3745e0",
+    "source": "https://www.openappa.com/icon.svg?icon.26c7rdw_bdpas.svg"
+  },
   "openbb": {
     "v": "516218ea",
     "source": "https://openbb.co/favicons/android-chrome-512x512.png"
+  },
+  "openboard": {
+    "v": "351ddf8a",
+    "source": "https://igorsyrbu.github.io/openboard/shared/icons/columns-light.png"
   },
   "openbot": {
     "v": "2c9d35b1",
@@ -3520,6 +4022,10 @@
     "v": "ef378f34",
     "source": "https://github.com/diggerhq.png?size=256"
   },
+  "opencrabs": {
+    "v": "fc1adb40",
+    "source": "https://opencrabs.com/public/android-chrome-512x512.png"
+  },
   "openexecutive": {
     "v": "93ebd3c9",
     "source": "https://sentelabs.ai/icon.png?icon.2h6xay62ckfx5.png"
@@ -3527,6 +4033,10 @@
   "openfang": {
     "v": "340c0d06",
     "source": "https://github.com/RightNow-AI.png?size=256"
+  },
+  "openfga": {
+    "v": "599ba16a",
+    "source": "https://openfga.dev/docs/mintlify-assets/_mintlify/favicons/fga/Ogp9xKErjLVZVaSB/_generated/favicon/android-chrome-192x192.png"
   },
   "openfort": {
     "v": "187e83c3",
@@ -3564,6 +4074,10 @@
     "v": "085d5b98",
     "source": "https://inkeep.com/icon.png?icon.25eb3e7e.png"
   },
+  "openlit": {
+    "v": "9d0a2031",
+    "source": "https://openlit.io/static/favicons/android-chrome-512x512.png"
+  },
   "openllmetry": {
     "v": "f2ed5797",
     "source": "https://cdn.prod.website-files.com/6813b49cdb25f6ecabc12793/6813b49cdb25f6ecabc1299c_33.png"
@@ -3587,6 +4101,10 @@
   "openmuse": {
     "v": "2c9d35b1",
     "source": "https://github.com/CopilotKit.png?size=256"
+  },
+  "openosint": {
+    "v": "4ed33833",
+    "source": "https://openosint.tech/icon-512.png"
   },
   "openoutreach": {
     "v": "e4d8a44a",
@@ -3619,6 +4137,10 @@
   "openscience": {
     "v": "a89978f2",
     "source": "https://www.openscience.sh/favicon.svg"
+  },
+  "opensky": {
+    "v": "407abe53",
+    "source": "https://saadkamal.github.io/opensky/icon.svg"
   },
   "opensquilla": {
     "v": "88ede572",
@@ -3659,6 +4181,10 @@
   "opik": {
     "v": "800b3344",
     "source": "https://github.com/comet-ml.png?size=256"
+  },
+  "optillm": {
+    "v": "fd0c8597",
+    "source": "https://github.com/algorithmicsuperintelligence.png?size=256"
   },
   "oracle-ai-database-26ai": {
     "v": "a84dec95",
@@ -3770,6 +4296,10 @@
     "v": "338835ea",
     "source": "https://developers.pandadoc.com/icon-512.png?v=b9ba294dfee0"
   },
+  "paperbat": {
+    "v": "c014a629",
+    "source": "https://github.com/TargetZero1.png?size=256"
+  },
   "paperclip": {
     "v": "8c5e3659",
     "source": "https://paperclip.ing/favicon.svg"
@@ -3818,9 +4348,17 @@
     "v": "bf7598fc",
     "source": "https://docs.penfield.app/assets/logo.svg"
   },
+  "penguin-harness": {
+    "v": "25fd5d17",
+    "source": "https://penguin.ooo/penguin-logo.svg"
+  },
   "pentagi": {
     "v": "b821acbb",
     "source": "https://pentagi.com/favicon/web-app-manifest-512x512.png"
+  },
+  "perplexity-cli": {
+    "v": "5b739e42",
+    "source": "https://www.perplexity.ai/favicon.svg"
   },
   "perplexity-computer-mcp": {
     "v": "80d7a104",
@@ -3882,6 +4420,10 @@
     "v": "9f02b3bd",
     "source": "https://github.com/PipedreamHQ.png?size=256"
   },
+  "pipelock": {
+    "v": "faccff3a",
+    "source": "https://pipelab.org/favicon-512x512.png"
+  },
   "pixelrag": {
     "v": "51bd4ebb",
     "source": "https://pixelrag.ai/icon.png?icon.76118bd9.png"
@@ -3906,6 +4448,10 @@
     "v": "2108e2bd",
     "source": "https://plannotator.ai/favicon.svg"
   },
+  "playwright-cli": {
+    "v": "b809713c",
+    "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
   "playwright-cloud-browsers": {
     "v": "4f270562",
     "source": "https://learn.microsoft.com/apple-touch-icon.png"
@@ -3913,6 +4459,10 @@
   "playwright-mcp": {
     "v": "b809713c",
     "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
+  "playwriter": {
+    "v": "ac506a87",
+    "source": "https://github.com/remorses.png?size=256"
   },
   "plivo-mcp": {
     "v": "05d68bac",
@@ -3945,6 +4495,10 @@
   "pomerado": {
     "v": "0e8753cf",
     "source": "https://pomerado.ai/icon.svg?icon.0h2dwpaklmjt0.svg"
+  },
+  "pomerium": {
+    "v": "29c74ef8",
+    "source": "https://github.com/pomerium.png?size=256"
   },
   "porkbun-mcp": {
     "v": "4ea843de",
@@ -3982,6 +4536,10 @@
     "v": "b809713c",
     "source": "https://www.microsoft.com/favicon.ico?v2"
   },
+  "powercontext": {
+    "v": "98fb7a7e",
+    "source": "https://powercontext.oceanbase.io/icon.svg"
+  },
   "praesidia": {
     "v": "3aa0e50a",
     "source": "https://praesidia.ai/assets/images/favicon-192.png?v=5f929c75"
@@ -4017,6 +4575,10 @@
   "prisma-mcp": {
     "v": "24841edf",
     "source": "https://www.prisma.io/docs/icon.svg?icon.33jj2rcm8g1fz.svg"
+  },
+  "prismor": {
+    "v": "3dcf26b1",
+    "source": "https://www.prismor.dev/android-chrome-512x512.png"
   },
   "private-gpt": {
     "v": "801c87b8",
@@ -4058,6 +4620,10 @@
     "v": "a7d3c0dd",
     "source": "https://github.com/qase-tms.png?size=256"
   },
+  "qawolf-cli": {
+    "v": "9d6162fb",
+    "source": "https://docs.qawolf.com/mintlify-assets/_mintlify/favicons/qawolf/YyZP4y1fCTI_w0fv/_generated/favicon/android-chrome-192x192.png"
+  },
   "qdrant": {
     "v": "0bb7b6d3",
     "source": "https://qdrant.tech/images/android-chrome-512x512.png"
@@ -4085,6 +4651,14 @@
   "quicksand": {
     "v": "b809713c",
     "source": "https://www.microsoft.com/favicon.ico?v2"
+  },
+  "quiet-md": {
+    "v": "3b376b1a",
+    "source": "https://quiet.md/apple-touch-icon.png"
+  },
+  "qwen-audio-agent": {
+    "v": "48b7e7f8",
+    "source": "https://github.com/qwenaudio.png?size=256"
   },
   "qwen-code": {
     "v": "a51c5f5a",
@@ -4162,6 +4736,10 @@
     "v": "3777632f",
     "source": "https://relaticle.com/web-app-manifest-512x512.png"
   },
+  "remotion": {
+    "v": "bb56b619",
+    "source": "https://www.remotion.dev/img/favicon.png"
+  },
   "render": {
     "v": "f3df18c4",
     "source": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=5b9cb7cd9f"
@@ -4238,6 +4816,10 @@
     "v": "8ad4286f",
     "source": "https://reverseapi.dev/icon?1e83e27a8d802378"
   },
+  "revyl": {
+    "v": "68f7cf42",
+    "source": "https://revyl.com/icon-512.png"
+  },
   "ringcentral-mcp": {
     "v": "5bd8e80a",
     "source": "https://github.com/ringcentral.png?size=256"
@@ -4310,6 +4892,18 @@
     "v": "e54bf7f3",
     "source": "https://rustanything.ai/apple-touch-icon.png"
   },
+  "rust-blender-mcp": {
+    "v": "e34d6afe",
+    "source": "https://github.com/EL4CTEO.png?size=256"
+  },
+  "rustxng": {
+    "v": "caa4e16a",
+    "source": "https://github.com/RustXNG.png?size=256"
+  },
+  "rustyard": {
+    "v": "0d1eedf9",
+    "source": "https://rustyard.store/apple-touch-icon.png"
+  },
   "ruvector": {
     "v": "b6e7f265",
     "source": "https://ruv.io/favicon.png"
@@ -4360,6 +4954,10 @@
     "v": "600789b0",
     "source": "https://sandbox0.ai/favicon.ico"
   },
+  "sandboxd": {
+    "v": "d125103c",
+    "source": "https://sandboxd.io/img/favicon.png"
+  },
   "sandcastle": {
     "v": "0962cac2",
     "source": "https://www.aihero.dev/favicon.svg"
@@ -4367,6 +4965,10 @@
   "sanity-mcp": {
     "v": "15bdc754",
     "source": "https://www.sanity.io/docs/static/images/favicons/android-icon-192x192.png"
+  },
+  "sap-astonish": {
+    "v": "b3bc1acc",
+    "source": "https://www.sap.com/etc.clientlibs/sapdx/clientlibs/clientlib-generic-legacy/resources/images/apple-touch-icons/touch-icon-180x180.png"
   },
   "sap-cap-mcp": {
     "v": "b3bc1acc",
@@ -4400,6 +5002,10 @@
     "v": "4a9af7c8",
     "source": "https://www.scandit.com/web-app-manifest-512x512.png"
   },
+  "scenario-blender-mcp": {
+    "v": "a8b93168",
+    "source": "https://blender.scenario.com/images/favicon-196x196.png"
+  },
   "scrapegraphai": {
     "v": "e0c23238",
     "source": "https://scrapegraphai.com/web-app-manifest-512x512.png"
@@ -4415,6 +5021,18 @@
   "screenpipe": {
     "v": "e29990f2",
     "source": "https://screenpipe.com/icon.svg?3b259ff139692ab3"
+  },
+  "sculta": {
+    "v": "ec98228e",
+    "source": "https://github.com/wrong-nebula.png?size=256"
+  },
+  "second-brain-for-ai": {
+    "v": "88acc0c6",
+    "source": "https://www.thesecondbrain.dev/logos/sb-mark-square.svg"
+  },
+  "seekdb": {
+    "v": "d41c11b4",
+    "source": "https://github.com/oceanbase.png?size=256"
   },
   "sem": {
     "v": "001b4843",
@@ -4524,6 +5142,10 @@
     "v": "2b26cda9",
     "source": "https://skillsmanager.dev/icon.png?icon.3ggh581kyv-_d.png"
   },
+  "skillshare-cli": {
+    "v": "07b3a135",
+    "source": "https://skillshare.runkids.cc/img/skillshare-favicon.png"
+  },
   "skybridge": {
     "v": "9c06c38b",
     "source": "https://www.skybridge.tech/icon.svg?icon.0tovnrt-b-9_1.svg"
@@ -4580,6 +5202,10 @@
     "v": "d0b96419",
     "source": "https://socket.dev/apple-touch-icon.png"
   },
+  "socraticode": {
+    "v": "9e4d9594",
+    "source": "https://socraticode.cloud/socraticode_logo.png"
+  },
   "sol-pi": {
     "v": "6cb35568",
     "source": "https://github.com/NVlabs.png?size=256"
@@ -4612,6 +5238,10 @@
     "v": "d2a04cbd",
     "source": "https://spacefast.com/favicon.svg"
   },
+  "spec-kitty": {
+    "v": "2748302b",
+    "source": "https://open-kitty.github.io/spec-kitty/dk-theme-favicon.svg"
+  },
   "spectrum-photon": {
     "v": "c4164341",
     "source": "https://photon.codes/framer/images/USAoq7kC2cVRVRlromUpxkzPw.png"
@@ -4623,6 +5253,10 @@
   "speko": {
     "v": "a0b93298",
     "source": "https://speko.ai/icon.svg?icon.1h02y5pt3u61v.svg"
+  },
+  "splunk-agent-observability": {
+    "v": "b24dc017",
+    "source": "https://www.splunk.com/content/dam/splunk2/images/icons/favicons/favicon-196x196.png"
   },
   "spring-ai-alibaba": {
     "v": "163f757b",
@@ -4681,6 +5315,14 @@
     "source": "https://strandsagents.com/favicon.svg"
   },
   "strands-box": {
+    "v": "fd9c599f",
+    "source": "https://aws.amazon.com/apple-touch-icon.png"
+  },
+  "strands-evals": {
+    "v": "fd9c599f",
+    "source": "https://aws.amazon.com/apple-touch-icon.png"
+  },
+  "strands-shell": {
     "v": "fd9c599f",
     "source": "https://aws.amazon.com/apple-touch-icon.png"
   },
@@ -4760,6 +5402,10 @@
     "v": "51818e52",
     "source": "https://github.com/SWE-agent.png?size=256"
   },
+  "sweetpad": {
+    "v": "83741dcf",
+    "source": "https://github.com/sweetpad-dev.png?size=256"
+  },
   "synthesia": {
     "v": "b03f0527",
     "source": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6618fd69d436784c0bba5e9e_webclip.png"
@@ -4809,6 +5455,10 @@
     "source": "https://rociiu.github.io/talorys/favicon.svg"
   },
   "tanstack-ai": {
+    "v": "571d65f0",
+    "source": "https://tanstack.com/android-chrome-512x512.png"
+  },
+  "tanstack-cli": {
     "v": "571d65f0",
     "source": "https://tanstack.com/android-chrome-512x512.png"
   },
@@ -4876,6 +5526,10 @@
     "v": "a54ea957",
     "source": "https://hunyuan-blog-web-prod-1258344703.cos.ap-guangzhou.myqcloud.com/logo.svg"
   },
+  "tencent-loopforge": {
+    "v": "02ad932e",
+    "source": "https://www.tencent.com/wp-content/themes/tencent-web/assets/favicon/android-chrome-512x512.png"
+  },
   "tencent-music-modus": {
     "v": "e85cd3a1",
     "source": "https://www.tencentmusic.com/assets/img/favicon.1cde1235.ico"
@@ -4916,6 +5570,10 @@
     "v": "687f3976",
     "source": "https://www.testsprite.com/favicon.svg"
   },
+  "testzeus-hercules": {
+    "v": "fd69a244",
+    "source": "https://framerusercontent.com/images/hlE6onrfCoHJfBl78o7a4I04UA.png"
+  },
   "thinkrail": {
     "v": "9dabda0f",
     "source": "https://thinkrail.ai/favicon.svg"
@@ -4952,6 +5610,10 @@
     "v": "cd852ed3",
     "source": "https://www.tinyfish.ai/favicon-for-app/icon0.svg"
   },
+  "tirith": {
+    "v": "667bc714",
+    "source": "https://tirith.sh/icon.svg?v=3"
+  },
   "tiun": {
     "v": "02e1d3be",
     "source": "https://framerusercontent.com/images/bmFhdZpMljWwVglCkM6VL6nc4.png"
@@ -4980,9 +5642,25 @@
     "v": "18528df4",
     "source": "https://docs.stacklok.com/img/stacklok-favicon.svg"
   },
+  "toolknit": {
+    "v": "76101883",
+    "source": "https://toolknit.com/assets/img/favicon.svg"
+  },
   "tooluniverse": {
     "v": "bde49943",
     "source": "https://aiscientist.tools/logo_transparent.png"
+  },
+  "torq-mcp": {
+    "v": "5a15cc5d",
+    "source": "https://kb.torq.io/assets/favicon"
+  },
+  "tracecat": {
+    "v": "ff890fa6",
+    "source": "https://www.tracecat.com/icon.png?icon.0bko-0g8bdz11.png"
+  },
+  "traceloop-opentelemetry-mcp": {
+    "v": "f2ed5797",
+    "source": "https://cdn.prod.website-files.com/6813b49cdb25f6ecabc12793/6813b49cdb25f6ecabc1299c_33.png"
   },
   "traceroot": {
     "v": "a228b6ee",
@@ -5012,9 +5690,21 @@
     "v": "d72c1648",
     "source": "https://www.google.com/s2/favicons?domain=trivago.com&sz=128"
   },
+  "trpc-agent-go": {
+    "v": "6c27b004",
+    "source": "https://github.com/trpc-group.png?size=256"
+  },
   "trueforge": {
     "v": "6cb2d3eb",
     "source": "https://trueforge.dev/mintlify-assets/_mintlify/favicons/trueforge/9EUhKb-ZmQwxuKul/_generated/favicon/android-chrome-192x192.png"
+  },
+  "trulens": {
+    "v": "68d93953",
+    "source": "https://www.trulens.org/assets/favicon/apple-touch-icon.png"
+  },
+  "trustgraph": {
+    "v": "0128abf5",
+    "source": "https://trustgraph.ai/icon.svg"
   },
   "tryatlas": {
     "v": "94ef2d0e",
@@ -5085,10 +5775,6 @@
     "v": "f43005e6",
     "source": "https://www.google.com/s2/favicons?domain=docs.getunleash.io&sz=128"
   },
-  "unquant": {
-    "v": "b687f5a0",
-    "source": "https://streetbeat.com/assets/logo/streetbeat-mark.svg"
-  },
   "unreal-agent": {
     "v": "012e7f19",
     "source": "https://unreallabs.ai/apple-touch-icon.png"
@@ -5101,18 +5787,34 @@
     "v": "eab8b2fb",
     "source": "https://upstash.com/docs/_favicons/light-192.png"
   },
+  "upwind-mcp": {
+    "v": "c9c1ac1d",
+    "source": "https://www.google.com/s2/favicons?domain=upwind.io&sz=128"
+  },
   "upwork-mcp": {
     "v": "1f8c71b8",
     "source": "https://www.upwork.com/favicon.ico",
     "px": 48
   },
+  "useagent": {
+    "v": "7791bcca",
+    "source": "https://useagent.org/favicon-knot.svg"
+  },
   "v0": {
     "v": "3c780712",
     "source": "https://v0.app/chat-static/assets/icon-dark-512x512.png"
   },
+  "vanta-mcp": {
+    "v": "3e0c85c6",
+    "source": "https://developer.vanta.com/mintlify-assets/_mintlify/favicons/vanta/VyK6D7Igp5PJxl6F/_generated/favicon/android-chrome-192x192.png"
+  },
   "vapi": {
     "v": "7c77cf20",
     "source": "https://vapi.ai/icon.svg?icon.05txosa6z_gu8.svg"
+  },
+  "vapi-network": {
+    "v": "368f0dfe",
+    "source": "https://vapinetwork.ai/web-app-manifest-512x512.png?v=3"
   },
   "vellm-mcp": {
     "v": "e32dea22",
@@ -5162,6 +5864,10 @@
     "v": "40448473",
     "source": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-180x180.png"
   },
+  "vercel-screen-relay": {
+    "v": "ae7c0ace",
+    "source": "https://py8fhxnkzwtsqdo9.public.blob.vercel-storage.com/front/favicon/vercel/android-chrome-512x512.png"
+  },
   "vercel-skills": {
     "v": "7f93989f",
     "source": "https://github.com/vercel-labs.png?size=256"
@@ -5173,6 +5879,10 @@
   "vertex-ai-agent-builder": {
     "v": "1d11d93e",
     "source": "https://cloud.google.com/apple-touch-icon.png"
+  },
+  "vexa": {
+    "v": "ffae6ff4",
+    "source": "https://vexa.ai/logodark.svg"
   },
   "vibe-trading": {
     "v": "98171231",
@@ -5218,6 +5928,10 @@
     "v": "9d4d9e1b",
     "source": "https://portal.volccdn.com/obj/volcfe/misc/favicon.png"
   },
+  "volcengine-veadk": {
+    "v": "9d4d9e1b",
+    "source": "https://portal.volccdn.com/obj/volcfe/misc/favicon.png"
+  },
   "voltagent": {
     "v": "36f64141",
     "source": "https://github.com/voltagent.png?size=256"
@@ -5237,6 +5951,10 @@
   "wajo": {
     "v": "7c8e8b7a",
     "source": "https://wajo.ai/web-app-manifest-512x512.png"
+  },
+  "waku-agent": {
+    "v": "89c31d0e",
+    "source": "https://www.waku.one/icon.svg?3b92d7f22280b546"
   },
   "warden-sentry": {
     "v": "c9e0ec28",
@@ -5261,6 +5979,10 @@
   "weaviate": {
     "v": "cc6577b0",
     "source": "https://github.com/weaviate.png?size=256"
+  },
+  "webcmd": {
+    "v": "943431f8",
+    "source": "https://webcmd.dev/favicon.svg"
   },
   "webflow-mcp": {
     "v": "abe4e2e6",
@@ -5351,6 +6073,10 @@
     "v": "0470e550",
     "source": "https://www.google.com/s2/favicons?domain=wso2.com&sz=128"
   },
+  "x-cmd": {
+    "v": "199eaf31",
+    "source": "https://www.x-cmd.com/pwa-512x512.png"
+  },
   "x-mcp": {
     "v": "ee5b85e0",
     "source": "https://abs.twimg.com/responsive-web/client-web/icon-default-large.9ab12c3ecc9e8133a.png"
@@ -5362,6 +6088,10 @@
   "xai-api": {
     "v": "7e71e335",
     "source": "https://docs.x.ai/_next/static/media/icon.2jebtfdg6783w.png?dpl=319b9a1c9d0c0538a6d4b3497e5f4b2d99a00e1b"
+  },
+  "xbow": {
+    "v": "d8c5ed37",
+    "source": "https://xbow.com/apple-touch-icon.png"
   },
   "xcode-mcp": {
     "v": "21b794e2",
@@ -5419,6 +6149,10 @@
     "v": "e94c43d4",
     "source": "https://d1eipm3vz40hy0.cloudfront.net/images/logos/favicons/zendesk-icon.svg"
   },
+  "zenml": {
+    "v": "0ec93c69",
+    "source": "https://www.zenml.io/icon-512.png"
+  },
   "zep": {
     "v": "634da5ad",
     "source": "https://help.getzep.com/api/fern-docs/favicon.ico"
@@ -5467,5 +6201,13 @@
   "zvec": {
     "v": "163f757b",
     "source": "https://github.com/alibaba.png?size=256"
+  },
+  "zvec-grep": {
+    "v": "7e33e353",
+    "source": "https://github.com/zvec-ai.png?size=256"
+  },
+  "zword": {
+    "v": "c9302949",
+    "source": "https://zword.to/_astro/zword-logo.4Q7I0bqF_37aFB.png"
   }
 }
