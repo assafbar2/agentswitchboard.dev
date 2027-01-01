@@ -1,0 +1,61 @@
+{
+  "id": "testzeus-hercules",
+  "name": "TestZeus Hercules",
+  "slug": "testzeus-hercules",
+  "description": "Executes plain-language end-to-end UI, API, accessibility, and visual QA tests inside real browsers with step-by-step screenshot evidence.",
+  "providerName": "TestZeus",
+  "providerUrl": "https://github.com/test-zeus-ai",
+  "agentUrl": "https://testzeus.com/hercules",
+  "categories": [
+    "code-devtools",
+    "browser-computer"
+  ],
+  "tags": [
+    "qa-testing",
+    "end-to-end-testing",
+    "playwright",
+    "chromium",
+    "visual-testing",
+    "accessibility"
+  ],
+  "skills": [
+    {
+      "id": "run-plain-language-e2e",
+      "name": "Run plain-language browser tests",
+      "description": "Interprets natural-language test steps and drives Chromium, Firefox, or WebKit browsers without hand-written CSS selectors."
+    },
+    {
+      "id": "validate-ui-and-api",
+      "name": "Validate UI, API, and visual assertions",
+      "description": "Checks UI behavior, API responses, accessibility rules, and visual states while recording pass/fail verdicts and screenshot evidence."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install testzeus-hercules"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.240Z",
+  "updatedAt": "2027-01-01T00:38:41.240Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires macOS or Linux, Python 3.13+, and a configured LLM API endpoint or local model server."
+  ]
+}

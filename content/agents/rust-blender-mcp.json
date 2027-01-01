@@ -1,0 +1,60 @@
+{
+  "id": "rust-blender-mcp",
+  "name": "rust-blender-mcp",
+  "slug": "rust-blender-mcp",
+  "description": "Connects AI agents to local Blender 4.2+ instances via a native Rust MCP server with 21 typed modeling, rendering, and inspection tools.",
+  "providerName": "EL4CTEO",
+  "providerUrl": "https://github.com/EL4CTEO",
+  "agentUrl": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "blender",
+    "mcp-server",
+    "3d-modeling",
+    "rendering",
+    "rust",
+    "gamedev"
+  ],
+  "skills": [
+    {
+      "id": "edit-blender-scenes",
+      "name": "Edit Blender scenes with typed tools",
+      "description": "Runs up to 200 batched modeling, material, UV, baking, and animation calls as atomic undoable transactions with automatic rollback."
+    },
+    {
+      "id": "render-blender-cameras",
+      "name": "Render passes and camera viewpoints",
+      "description": "Renders scene passes, multiple cameras, or saved viewpoints asynchronously with progress tracking, cancellation, and output checks."
+    },
+    {
+      "id": "inspect-viewport-diagnostics",
+      "name": "Inspect viewport and diagnostic views",
+      "description": "Captures labeled multi-angle views, wireframes, clay renders, UV or material diagnostics, zoomed crops, and image diffs."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.156Z",
+  "updatedAt": "2027-01-01T00:38:41.156Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Blender 4.2 or newer running locally on Windows, Linux, or macOS."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "grafana-gcx",
+  "name": "Grafana gcx CLI",
+  "slug": "grafana-gcx",
+  "description": "Manages Grafana and Grafana Cloud dashboards, alerts, SLOs, metrics, logs, and traces via an agent-optimized CLI.",
+  "providerName": "Grafana Labs",
+  "providerUrl": "https://grafana.com",
+  "agentUrl": "https://github.com/grafana/gcx",
+  "categories": [
+    "infrastructure",
+    "data-analytics"
+  ],
+  "tags": [
+    "grafana",
+    "observability",
+    "alerting",
+    "dashboards",
+    "gitops",
+    "cli-skills"
+  ],
+  "skills": [
+    {
+      "id": "telemetry-signal-querying",
+      "name": "Telemetry Signal Querying",
+      "description": "Queries production metrics, logs, traces, alerts, and SLOs directly from Grafana OSS, Enterprise, or Grafana Cloud."
+    },
+    {
+      "id": "dashboard-gitops-management",
+      "name": "Dashboard GitOps Management",
+      "description": "Creates, diffs, and updates Grafana dashboards and alerting resources from terminal workflows and CI/CD pipelines."
+    },
+    {
+      "id": "alert-investigation-skills",
+      "name": "Alert Investigation Skills",
+      "description": "Guides coding agents through alert root-cause investigation and SLO management using bundled Grafana agent skills."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install grafana/grafana/gcx"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.395Z",
+  "updatedAt": "2027-01-01T00:38:40.395Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Core commands require Grafana 12 or higher; some commands require Grafana Cloud."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "tencent-loopforge",
+  "name": "Tencent LoopForge",
+  "slug": "tencent-loopforge",
+  "description": "Orchestrates self-hosted coding-agent delivery workflows across Docker sandboxes with OpenAPI HTTP, MCP, and human approval gates.",
+  "providerName": "Tencent",
+  "providerUrl": "https://www.tencent.com",
+  "agentUrl": "https://github.com/Tencent/LoopForge",
+  "categories": [
+    "orchestration",
+    "code-devtools"
+  ],
+  "tags": [
+    "coding-workflows",
+    "docker-sandbox",
+    "human-in-the-loop",
+    "self-hosted",
+    "mcp-server",
+    "pull-requests"
+  ],
+  "skills": [
+    {
+      "id": "sandboxed-pr-delivery",
+      "name": "Sandboxed PR Delivery",
+      "description": "Spins up Docker sandboxes, checks out repositories, delegates tasks to coding agents, and opens pull requests for review."
+    },
+    {
+      "id": "reusable-loop-workflows",
+      "name": "Reusable LOOP Workflows",
+      "description": "Saves proven multi-step coding pipelines with scripts, conditional routing, branch joins, and human approval gates."
+    },
+    {
+      "id": "http-mcp-integration",
+      "name": "HTTP and MCP Control",
+      "description": "Controls workspaces and workflows programmatically over authenticated REST endpoints and stateless Streamable HTTP MCP."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://github.com/Tencent/LoopForge/blob/main/docs/api/README.md",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.335Z",
+  "updatedAt": "2027-01-01T00:38:40.335Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires self-hosted Docker deployment; LoopForge Local mode is deprecated."
+  ]
+}

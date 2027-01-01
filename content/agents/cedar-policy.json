@@ -1,0 +1,59 @@
+{
+  "id": "cedar-policy",
+  "name": "Cedar",
+  "slug": "cedar-policy",
+  "description": "Writes, validates, and evaluates fine-grained RBAC and ABAC authorization policies with bounded latency and automated reasoning for apps and agents.",
+  "providerName": "Cedar Policy",
+  "providerUrl": "https://github.com/cedar-policy",
+  "agentUrl": "https://www.cedarpolicy.com/",
+  "categories": [
+    "agent-identity",
+    "security"
+  ],
+  "tags": [
+    "authorization",
+    "policy-engine",
+    "rbac",
+    "abac",
+    "automated-reasoning",
+    "rust"
+  ],
+  "skills": [
+    {
+      "id": "authorize-access-requests",
+      "name": "Authorize Access Requests",
+      "description": "Evaluates fine-grained RBAC and ABAC permit or forbid policies against entity graphs with fast bounded latency."
+    },
+    {
+      "id": "validate-policy-schemas",
+      "name": "Validate Policy Schemas",
+      "description": "Checks Cedar authorization policies against declared application schemas to catch permission errors before deployment."
+    },
+    {
+      "id": "verify-policy-properties",
+      "name": "Verify Policy Properties",
+      "description": "Analyzes authorization policies with the symbolic compiler to prove security invariants and find counterexamples."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.119Z",
+  "updatedAt": "2027-01-01T00:38:41.119Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

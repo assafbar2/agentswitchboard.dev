@@ -1,0 +1,64 @@
+{
+  "id": "imsg",
+  "name": "imsg",
+  "slug": "imsg",
+  "description": "Reads, watches, and sends iMessage and SMS chats from macOS terminals and AI agents with JSON and JSON-RPC output over Messages.app.",
+  "providerName": "OpenClaw",
+  "providerUrl": "https://github.com/openclaw",
+  "agentUrl": "https://imsg.sh/",
+  "categories": [
+    "communication",
+    "voice-messaging"
+  ],
+  "tags": [
+    "imessage",
+    "sms",
+    "macos",
+    "cli",
+    "json-rpc",
+    "messaging"
+  ],
+  "skills": [
+    {
+      "id": "read-imessage-history",
+      "name": "List chats and read message history",
+      "description": "Queries local Messages.app chats, groups, attachment metadata, and scheduled rows with structured JSON output for scripts and agents."
+    },
+    {
+      "id": "watch-live-messages",
+      "name": "Stream incoming messages and tapbacks",
+      "description": "Streams new iMessage and SMS messages, edits, unsends, and reactions in real time as newline-delimited JSON events."
+    },
+    {
+      "id": "send-imessage-and-sms",
+      "name": "Send iMessage and SMS replies",
+      "description": "Dispatches text messages, file attachments, and standard tapbacks to individuals or group chats through Messages.app."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install steipete/tap/imsg"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.220Z",
+  "updatedAt": "2027-01-01T00:38:41.220Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires macOS 14+ and Full Disk Access for live Messages.app integration; Linux builds only read a copied chat.db."
+  ]
+}

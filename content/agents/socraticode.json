@@ -1,0 +1,62 @@
+{
+  "id": "socraticode",
+  "name": "SocratiCode",
+  "slug": "socraticode",
+  "description": "Indexes large codebases locally into hybrid semantic search and polyglot dependency graphs so coding agents inspect symbol impact over MCP.",
+  "providerName": "Giancarlo Erra",
+  "providerUrl": "https://github.com/giancarloerra",
+  "agentUrl": "https://socraticode.cloud/",
+  "categories": [
+    "code-devtools",
+    "memory-state"
+  ],
+  "tags": [
+    "codebase-intelligence",
+    "semantic-search",
+    "dependency-graph",
+    "impact-analysis",
+    "code-graph",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "search-code-semantically",
+      "name": "Search Code Semantically",
+      "description": "Queries indexed repositories with hybrid semantic and branch-aware search across code, schemas, and API specs."
+    },
+    {
+      "id": "analyze-symbol-impact",
+      "name": "Analyze Symbol Impact",
+      "description": "Traces polyglot dependency graphs and call flows to identify affected symbols before editing code."
+    },
+    {
+      "id": "index-multi-project-context",
+      "name": "Index Project Context",
+      "description": "Indexes repositories, database schemas, and infrastructure specs locally for zero-config MCP context retrieval."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y --prefer-online socraticode@latest",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.891Z",
+  "updatedAt": "2027-01-01T00:38:40.891Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Node.js 18.17+; SocratiCode Cloud hosted deployment is currently in private beta."
+  ]
+}

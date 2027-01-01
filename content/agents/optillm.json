@@ -1,0 +1,58 @@
+{
+  "id": "optillm",
+  "name": "OptiLLM",
+  "slug": "optillm",
+  "description": "Optimizes LLM reasoning accuracy through an OpenAI-compatible inference proxy applying 20+ test-time compute techniques without training.",
+  "providerName": "Algorithmic Superintelligence",
+  "providerUrl": "https://github.com/algorithmicsuperintelligence",
+  "agentUrl": "https://github.com/algorithmicsuperintelligence/optillm",
+  "categories": [
+    "infrastructure",
+    "orchestration"
+  ],
+  "tags": [
+    "inference-proxy",
+    "test-time-compute",
+    "openai-compatible",
+    "reasoning",
+    "mcts",
+    "python"
+  ],
+  "skills": [
+    {
+      "id": "proxy-test-time-compute",
+      "name": "Proxy Test-Time Compute",
+      "description": "Applies test-time compute reasoning strategies like Mixture of Agents, MCTS, PlanSearch, and CePO by prefixing model names on OpenAI calls."
+    },
+    {
+      "id": "route-multi-provider-llms",
+      "name": "Route Multi-Provider LLMs",
+      "description": "Routes optimized inference requests across OpenAI, Anthropic, Google, and Cerebras models via LiteLLM."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install optillm"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.758Z",
+  "updatedAt": "2027-01-01T00:38:40.758Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

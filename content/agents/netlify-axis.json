@@ -1,0 +1,58 @@
+{
+  "id": "netlify-axis",
+  "name": "Netlify AXIS",
+  "slug": "netlify-axis",
+  "description": "Scores how effectively websites, APIs, and platforms work for AI agents across four graded benchmark dimensions.",
+  "providerName": "Netlify",
+  "providerUrl": "https://www.netlify.com",
+  "agentUrl": "https://github.com/netlify/axis",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-experience",
+    "benchmarking",
+    "scoring-framework",
+    "evals",
+    "transcript-analysis",
+    "netlify"
+  ],
+  "skills": [
+    {
+      "id": "agent-experience-scoring",
+      "name": "Agent Experience Scoring",
+      "description": "Runs scenario prompts with coding agents, captures full transcripts, and grades Goal, Environment, Service, and Agent."
+    },
+    {
+      "id": "weighted-judge-checks",
+      "name": "Weighted Judge Assertions",
+      "description": "Evaluates agent runs against custom JSON scenario definitions with weighted judge checks from the axis run CLI."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install @netlify/axis"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.552Z",
+  "updatedAt": "2027-01-01T00:38:40.552Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

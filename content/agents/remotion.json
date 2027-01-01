@@ -1,0 +1,67 @@
+{
+  "id": "remotion",
+  "name": "Remotion",
+  "slug": "remotion",
+  "description": "Renders videos and motion graphics programmatically with React, a CLI, Node.js SSR and Lambda APIs, and agent skills.",
+  "providerName": "Remotion",
+  "providerUrl": "https://github.com/remotion-dev",
+  "agentUrl": "https://remotion.dev/",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "video-rendering",
+    "react",
+    "motion-graphics",
+    "programmatic-video",
+    "typescript",
+    "aws-lambda"
+  ],
+  "skills": [
+    {
+      "id": "render-react-videos",
+      "name": "Render React Videos",
+      "description": "Compiles React components into MP4, WebM, and GIF videos with programmatic animations, captions, and sound effects."
+    },
+    {
+      "id": "batch-render-cloud",
+      "name": "Batch Render at Scale",
+      "description": "Distributes parallel video rendering jobs across Node.js servers, AWS Lambda, or Vercel sandboxes via API."
+    },
+    {
+      "id": "scaffold-video-project",
+      "name": "Scaffold Video Projects",
+      "description": "Generates starter Remotion repositories and reusable animated design systems using the CLI and agent skills."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx create-video@latest"
+  },
+  "quickstartUrl": "https://www.remotion.dev/docs/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.606Z",
+  "updatedAt": "2027-01-01T00:38:40.606Z",
+  "pricing": "freemium",
+  "openSource": false,
+  "license": "Remotion License",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Source-available under the custom Remotion License; companies above the free tier threshold require a commercial license"
+  ]
+}

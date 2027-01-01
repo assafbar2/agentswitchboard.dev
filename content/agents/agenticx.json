@@ -1,0 +1,64 @@
+{
+  "id": "agenticx",
+  "name": "AgenticX",
+  "slug": "agenticx",
+  "description": "Builds and orchestrates multi-agent applications with a Python runtime, agx CLI, MCP Hub, GraphRAG memory, sandboxes, and desktop workspace.",
+  "providerName": "DemonDamon",
+  "providerUrl": "https://github.com/DemonDamon",
+  "agentUrl": "https://www.agxbuilder.com/",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "python-sdk",
+    "multi-agent",
+    "mcp-hub",
+    "graphrag",
+    "orchestration",
+    "sandbox"
+  ],
+  "skills": [
+    {
+      "id": "orchestrate-agent-runtime",
+      "name": "Orchestrate Python agent workflows",
+      "description": "Runs meta-agent orchestration, hooks, MCP tools, and 15+ LLM adapters through the AgenticX Python SDK, agx CLI, and Studio server."
+    },
+    {
+      "id": "query-memory-and-graphrag",
+      "name": "Query workspace memory and GraphRAG",
+      "description": "Indexes documents and conversation state into vector and knowledge-graph backends for retrieval-augmented agent responses."
+    },
+    {
+      "id": "bridge-im-and-desktop",
+      "name": "Operate local desktop and IM gateways",
+      "description": "Connects Near Desktop multi-pane group chat and Feishu or WeChat channels to the local runtime over REST and SSE."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install agenticx"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.210Z",
+  "updatedAt": "2027-01-01T00:38:41.210Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

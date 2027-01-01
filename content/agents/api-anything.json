@@ -1,0 +1,67 @@
+{
+  "id": "api-anything",
+  "name": "API Anything",
+  "slug": "api-anything",
+  "description": "Learns any website's frontend network requests and replays them as self-healing structured JSON APIs via CLI and local MCP.",
+  "providerName": "goodnight000",
+  "providerUrl": "https://github.com/goodnight000",
+  "agentUrl": "https://apianything.sh/",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "web-scraping",
+    "api-extraction",
+    "self-healing",
+    "local-mcp",
+    "cli",
+    "json"
+  ],
+  "skills": [
+    {
+      "id": "call-website-as-api",
+      "name": "Call Websites as JSON APIs",
+      "description": "Queries built-in or learned website operations over plain HTTP and returns filtered JSON fields without loading full pages."
+    },
+    {
+      "id": "learn-new-site-endpoints",
+      "name": "Learn New Site Endpoints",
+      "description": "Diffs frontend network traffic across two inputs to synthesize reusable parameterized API templates that self-repair on change."
+    },
+    {
+      "id": "watch-endpoint-changes",
+      "name": "Watch Endpoint Changes",
+      "description": "Polls learned endpoints incrementally, outputs only newly changed records, and exports structured results to CSV or JSON."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y api-anything mcp",
+  "install": {
+    "type": "npm",
+    "command": "npx -y api-anything setup"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.710Z",
+  "updatedAt": "2027-01-01T00:38:40.710Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 22.13 or newer; falls back from plain HTTP replay to headless browser when a site requires it"
+  ]
+}

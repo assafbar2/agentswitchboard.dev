@@ -1,0 +1,61 @@
+{
+  "id": "nvidia-nemo-gym",
+  "name": "NVIDIA NeMo Gym",
+  "slug": "nvidia-nemo-gym",
+  "description": "Evaluates, scores, and trains AI agents across benchmark and reinforcement-learning environments with shared verifiers.",
+  "providerName": "NVIDIA",
+  "providerUrl": "https://www.nvidia.com",
+  "agentUrl": "https://docs.nvidia.com/nemo/gym/main/about/",
+  "categories": [
+    "code-devtools",
+    "orchestration"
+  ],
+  "tags": [
+    "agent-evaluation",
+    "reinforcement-learning",
+    "benchmarks",
+    "verifiers",
+    "rollouts",
+    "nemo"
+  ],
+  "skills": [
+    {
+      "id": "agent-benchmark-evaluation",
+      "name": "Agent Benchmark Evaluation",
+      "description": "Runs agents across hundreds of benchmark tasks and scores each rollout to measure prompt, tool, or model changes."
+    },
+    {
+      "id": "rl-rollout-generation",
+      "name": "RL Rollout Generation",
+      "description": "Collects verified offline SFT trajectories and online reinforcement-learning rollouts using shared task verifiers."
+    },
+    {
+      "id": "environment-interoperability",
+      "name": "Environment Interoperability",
+      "description": "Imports existing agent task environments built for Harbor, Verifiers, and OpenEnv alongside custom task suites."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://github.com/NVIDIA-NeMo/Gym",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.351Z",
+  "updatedAt": "2027-01-01T00:38:40.351Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

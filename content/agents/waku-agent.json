@@ -1,0 +1,66 @@
+{
+  "id": "waku-agent",
+  "name": "Waku Agent",
+  "slug": "waku-agent",
+  "description": "Runs a readable local-first Python AI agent harness with SQLite semantic and episodic memory, built-in evals, and an always-on event inbox.",
+  "providerName": "Sean Chen",
+  "providerUrl": "https://github.com/ShenSeanChen",
+  "agentUrl": "https://www.waku.one/",
+  "categories": [
+    "autonomous-agents",
+    "orchestration"
+  ],
+  "tags": [
+    "agent-harness",
+    "sqlite-memory",
+    "always-on",
+    "evals",
+    "personal-assistant",
+    "python"
+  ],
+  "skills": [
+    {
+      "id": "store-sqlite-memory",
+      "name": "Store SQLite Memory",
+      "description": "Stores semantic, episodic, and procedural agent memory in a single inspectable local SQLite database file."
+    },
+    {
+      "id": "process-always-on-events",
+      "name": "Process Always-On Events",
+      "description": "Processes durable disk-backed inbox events, timers, and human approval gates with automatic crash recovery."
+    },
+    {
+      "id": "run-harness-evals",
+      "name": "Run Harness Evals",
+      "description": "Evaluates agent behavior with deterministic tests and LLM-as-judge release gates alongside a local dashboard."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install waku-agent"
+  },
+  "quickstartUrl": "https://www.waku.one/docs",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.030Z",
+  "updatedAt": "2027-01-01T00:38:41.030Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires a user-supplied LLM provider API key (or rate-limited free OpenRouter models)."
+  ]
+}

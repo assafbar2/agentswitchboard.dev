@@ -1,0 +1,61 @@
+{
+  "id": "vercel-screen-relay",
+  "name": "Vercel screen-relay",
+  "slug": "vercel-screen-relay",
+  "description": "Streams Linux, macOS, and Windows desktops at up to 120 fps while letting agents screenshot, click, and type via CLI or API.",
+  "providerName": "Vercel Labs",
+  "providerUrl": "https://vercel.com",
+  "agentUrl": "https://github.com/vercel-labs/screen-relay",
+  "categories": [
+    "browser-computer"
+  ],
+  "tags": [
+    "desktop-streaming",
+    "computer-use",
+    "h264",
+    "websocket-api",
+    "screenshots",
+    "gui-control"
+  ],
+  "skills": [
+    {
+      "id": "low-latency-desktop-streaming",
+      "name": "Low-Latency Desktop Streaming",
+      "description": "Starts or attaches to Linux, macOS, or Windows desktops and streams H.264 video and audio to a browser session."
+    },
+    {
+      "id": "shell-gui-control",
+      "name": "Shell and API GUI Control",
+      "description": "Captures screenshots, clicks UI targets, and types text over the screen-relay CLI, Node SDK, HTTP, or WebSocket API."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g screen-relay"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.424Z",
+  "updatedAt": "2027-01-01T00:38:40.424Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Node.js 22+ and first-time platform system packages via screen-relay install."
+  ]
+}

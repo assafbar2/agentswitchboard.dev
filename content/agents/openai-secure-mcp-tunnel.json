@@ -1,0 +1,64 @@
+{
+  "id": "openai-secure-mcp-tunnel",
+  "name": "OpenAI Secure MCP Tunnel Client",
+  "slug": "openai-secure-mcp-tunnel",
+  "description": "Tunnels private or localhost MCP servers to ChatGPT, Codex, Responses API, and AgentKit without inbound firewall rules.",
+  "providerName": "OpenAI",
+  "providerUrl": "https://openai.com",
+  "agentUrl": "https://github.com/openai/tunnel-client",
+  "categories": [
+    "infrastructure",
+    "security"
+  ],
+  "tags": [
+    "mcp-tunnel",
+    "chatgpt",
+    "codex",
+    "responses-api",
+    "private-networking",
+    "golang"
+  ],
+  "skills": [
+    {
+      "id": "private-mcp-tunneling",
+      "name": "Private MCP Tunneling",
+      "description": "Relays requests from OpenAI-hosted tunnel endpoints to private or localhost MCP servers without public exposure."
+    },
+    {
+      "id": "operator-health-monitoring",
+      "name": "Operator Health Monitoring",
+      "description": "Monitors tunnel liveness, MCP readiness, OAuth status, and Prometheus metrics via /healthz, /readyz, and /metrics."
+    },
+    {
+      "id": "go-sdk-embedding",
+      "name": "Go SDK Embedding",
+      "description": "Embeds the Secure MCP Tunnel client directly inside Go services with configurable TLS 1.3 and regional residency."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install openai/tools/tunnel-client"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.404Z",
+  "updatedAt": "2027-01-01T00:38:40.404Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

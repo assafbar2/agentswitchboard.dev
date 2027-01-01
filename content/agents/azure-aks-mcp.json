@@ -1,0 +1,55 @@
+{
+  "id": "azure-aks-mcp",
+  "name": "Azure AKS MCP Server",
+  "slug": "azure-aks-mcp",
+  "description": "Diagnoses and manages Azure Kubernetes Service clusters with bounded, scoped local stdio MCP tools using Azure identity.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://azure.microsoft.com",
+  "agentUrl": "https://github.com/Azure/aks-mcp",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "azure-aks",
+    "kubernetes",
+    "mcp-server",
+    "cluster-diagnostics",
+    "microsoft-entra",
+    "stdio"
+  ],
+  "skills": [
+    {
+      "id": "scoped-aks-diagnostics",
+      "name": "Scoped AKS Diagnostics",
+      "description": "Inspects configured Azure Kubernetes Service clusters via Azure APIs and client-go with strict namespace and access bounds."
+    },
+    {
+      "id": "credential-safe-k8s-bridge",
+      "name": "Credential-Safe Cluster Bridge",
+      "description": "Authenticates on demand through Microsoft Entra or local kubeconfig in memory without exposing credentials to models."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.523Z",
+  "updatedAt": "2027-01-01T00:38:40.523Z",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Local stdio transport only with no HTTP mode; requires pre-configured Azure identity or local kubeconfig."
+  ]
+}

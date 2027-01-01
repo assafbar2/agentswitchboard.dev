@@ -1,0 +1,65 @@
+{
+  "id": "doop",
+  "name": "Doop",
+  "slug": "doop",
+  "description": "Collaborates with humans and coding agents on a multiplayer HTML design canvas with built-in OAuth MCP tools, prototyping, and live presence.",
+  "providerName": "Doop",
+  "providerUrl": "https://github.com/doop-design",
+  "agentUrl": "https://doop.design/",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "design-canvas",
+    "ui-prototyping",
+    "multiplayer",
+    "html-frames",
+    "design-mcp",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "design-canvas-frames",
+      "name": "Design Canvas Frames",
+      "description": "Creates and streams sandboxed HTML artboard frames on a live multiplayer canvas through 40+ built-in MCP design tools."
+    },
+    {
+      "id": "manage-canvas-pages",
+      "name": "Manage Canvas Pages",
+      "description": "Organizes canvas frames across named pages with reordering, background styling, and optimistic concurrency checks."
+    },
+    {
+      "id": "wire-clickable-prototypes",
+      "name": "Wire Clickable Prototypes",
+      "description": "Connects frame elements with interactive click, hover, and keyboard transitions directly on the shared design canvas."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @doop-design/cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "browser-extension"
+  ],
+  "createdAt": "2027-01-01T00:38:40.964Z",
+  "updatedAt": "2027-01-01T00:38:40.964Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "hosted",
+    "self-hosted",
+    "local"
+  ]
+}

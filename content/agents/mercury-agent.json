@@ -1,0 +1,60 @@
+{
+  "id": "mercury-agent",
+  "name": "Mercury Agent",
+  "slug": "mercury-agent",
+  "description": "Runs a local-first 24/7 AI agent with ~50 permission-gated tools, SQLite memory, token budgets, CLI, and multi-channel messaging.",
+  "providerName": "CosmicStack Labs",
+  "providerUrl": "https://github.com/cosmicstack-labs",
+  "agentUrl": "https://mercuryagent.sh/",
+  "categories": [
+    "autonomous-agents",
+    "orchestration"
+  ],
+  "tags": [
+    "personal-agent",
+    "permission-gating",
+    "local-first",
+    "sqlite-memory",
+    "multi-channel",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "execute-permission-gated-tools",
+      "name": "Execute Permission-Gated Tools",
+      "description": "Runs ~50 built-in file, git, and account tools locally while prompting for explicit user approval on mutating actions."
+    },
+    {
+      "id": "bridge-messaging-channels",
+      "name": "Bridge Messaging Channels",
+      "description": "Connects a single persistent agent with local SQLite memory across CLI, desktop, Telegram, Discord, Slack, and Signal."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "install": {
+    "type": "npm",
+    "command": "npm i -g @cosmicstack/mercury-agent"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.748Z",
+  "updatedAt": "2027-01-01T00:38:40.748Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Desktop installers are not yet code-signed, triggering a one-time OS prompt on first launch; npm CLI requires Node.js 22+"
+  ]
+}

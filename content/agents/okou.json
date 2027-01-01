@@ -1,0 +1,60 @@
+{
+  "id": "okou",
+  "name": "Okou",
+  "slug": "okou",
+  "description": "Connects MCP clients through one Streamable HTTP endpoint to E2E-encrypted personal computers, cloud sandboxes, and 6,000+ app connectors.",
+  "providerName": "Okou",
+  "providerUrl": "https://github.com/okou-ai",
+  "agentUrl": "https://www.okou.ai/en/mcp",
+  "categories": [
+    "orchestration",
+    "infrastructure"
+  ],
+  "tags": [
+    "remote-mcp",
+    "mcp-gateway",
+    "remote-access",
+    "cloud-computers",
+    "e2e-encryption",
+    "connectors"
+  ],
+  "skills": [
+    {
+      "id": "access-enrolled-machines",
+      "name": "Access enrolled personal computers",
+      "description": "Lists and operates E2E-encrypted Mac and Linux machines enrolled via Okou Node directly from Codex, Claude Code, or any MCP client."
+    },
+    {
+      "id": "invoke-app-connectors",
+      "name": "Invoke 6,000+ app and cloud tools",
+      "description": "Calls external SaaS connectors, web services, and managed cloud computers through one OAuth-authenticated Streamable HTTP MCP URL."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://okou.ai/mcp",
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://node.okou.ai | sh"
+  },
+  "quickstartUrl": "https://www.okou.ai/en/docs",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.279Z",
+  "updatedAt": "2027-01-01T00:38:41.279Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ]
+}

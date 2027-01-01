@@ -1,0 +1,65 @@
+{
+  "id": "trustgraph",
+  "name": "TrustGraph",
+  "slug": "trustgraph",
+  "description": "Unifies W3C ontologies, GraphRAG retrieval, SHACL policy governance, and agent orchestration into an open-source runtime with MCP, REST, and CLI.",
+  "providerName": "TrustGraph",
+  "providerUrl": "https://github.com/trustgraph-ai",
+  "agentUrl": "https://trustgraph.ai/",
+  "categories": [
+    "memory-state",
+    "orchestration"
+  ],
+  "tags": [
+    "ontology-rag",
+    "graphrag",
+    "knowledge-graph",
+    "rdf",
+    "shacl",
+    "mcp-server"
+  ],
+  "skills": [
+    {
+      "id": "orchestrate-governed-agents",
+      "name": "Orchestrate Governed Agents",
+      "description": "Runs ReAct, Plan-Execute, and Supervisor agent workflows over versioned domain ontologies with PROV-O answer lineage."
+    },
+    {
+      "id": "enforce-shacl-policies",
+      "name": "Enforce SHACL-AF Query Policies",
+      "description": "Evaluates fine-grained SHACL-AF governance rules on every query to allow, filter, or flag policy violations with audit trails."
+    },
+    {
+      "id": "query-ontology-knowledge",
+      "name": "Query Ontology Knowledge",
+      "description": "Serves hybrid document and RDF/OWL knowledge graph retrieval over SPARQL 1.1, REST, WebSocket, and MCP interfaces."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx @trustgraph/config"
+  },
+  "quickstartUrl": "https://docs.trustgraph.ai",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.862Z",
+  "updatedAt": "2027-01-01T00:38:40.862Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

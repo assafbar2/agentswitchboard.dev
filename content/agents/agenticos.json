@@ -1,0 +1,55 @@
+{
+  "id": "agenticos",
+  "name": "AgenticOS",
+  "slug": "agenticos",
+  "description": "Runs a self-hosted enterprise AI agent platform built on Pydantic AI with RAG, real browser control, 4,700+ MCP connectors, and approval trails.",
+  "providerName": "Vstorm",
+  "providerUrl": "https://github.com/vstorm-co",
+  "agentUrl": "https://agenticos.co/",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "pydantic-ai",
+    "self-hosted",
+    "enterprise-platform",
+    "mcp-connectors",
+    "rag",
+    "approvals"
+  ],
+  "skills": [
+    {
+      "id": "govern-company-agents",
+      "name": "Govern company agents and approvals",
+      "description": "Configures per-agent tool permissions, budgets, approval prompts before sensitive actions, and full audit trails on self-hosted servers."
+    },
+    {
+      "id": "connect-mcp-gallery",
+      "name": "Connect 4,700+ MCP business servers",
+      "description": "Attaches gallery or custom MCP servers such as Notion, GitHub, Jira, HubSpot, and Stripe alongside RAG and browser execution."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.294Z",
+  "updatedAt": "2027-01-01T00:38:41.294Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "hosted",
+    "local"
+  ]
+}

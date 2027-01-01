@@ -5,7 +5,7 @@
   "description": "Exposes Backblaze B2 cloud storage to agents through 40 tools spanning native B2 operations, S3-compatible data plane calls, and bucket analytics.",
   "providerName": "Backblaze",
   "providerUrl": "https://www.backblaze.com",
-  "agentUrl": "https://github.com/backblaze-labs/b2-mcp",
+  "agentUrl": "https://github.com/Backblaze/b2-mcp",
   "categories": [
     "infrastructure"
   ],
@@ -49,5 +49,5 @@
     "mcp"
   ],
   "createdAt": "2026-09-02T07:21:11.733Z",
-  "updatedAt": "2026-11-02T07:11:18.425Z"
+  "updatedAt": "2027-01-01T00:38:42.623Z"
 }

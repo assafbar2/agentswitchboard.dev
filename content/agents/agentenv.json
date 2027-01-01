@@ -1,0 +1,60 @@
+{
+  "id": "agentenv",
+  "name": "AgentENV",
+  "slug": "agentenv",
+  "description": "Provisions and forks large-scale Firecracker OCI microVM sandboxes with sub-50 ms snapshot resume for agent execution and RL training.",
+  "providerName": "kvcache-ai",
+  "providerUrl": "https://github.com/kvcache-ai",
+  "agentUrl": "https://github.com/kvcache-ai/AgentENV",
+  "categories": [
+    "infrastructure"
+  ],
+  "tags": [
+    "firecracker",
+    "microvm",
+    "agent-sandbox",
+    "oci-images",
+    "snapshot-fork",
+    "rl-training"
+  ],
+  "skills": [
+    {
+      "id": "launch-firecracker-sandboxes",
+      "name": "Launch Firecracker Sandboxes",
+      "description": "Boots OCI-compatible Firecracker microVM sandboxes on demand via overlaybd across distributed Linux hosts."
+    },
+    {
+      "id": "snapshot-and-fork-environments",
+      "name": "Snapshot and Fork Environments",
+      "description": "Captures incremental memory and filesystem snapshots in under 100 ms and forks live sandboxes for parallel agent branches."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://raw.githubusercontent.com/kvcache-ai/AgentENV/main/scripts/install-cli.sh | bash"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.837Z",
+  "updatedAt": "2027-01-01T00:38:40.837Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Linux kernel 6.8+ and /dev/kvm access (or PVM setup) for Firecracker microVM execution",
+    "Authenticates API requests but does not encrypt traffic; terminate TLS at a reverse proxy on untrusted networks"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "microsoft-nvx",
+  "name": "Microsoft NVX",
+  "slug": "microsoft-nvx",
+  "description": "Isolates untrusted agent workloads inside cross-platform, hardware-enforced Linux micro-VMs built on OpenVMM.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://github.com/microsoft/nvx",
+  "categories": [
+    "infrastructure",
+    "security"
+  ],
+  "tags": [
+    "microvm",
+    "openvmm",
+    "sandbox",
+    "hardware-isolation",
+    "linux-guest",
+    "hypervisor"
+  ],
+  "skills": [
+    {
+      "id": "microvm-sandbox-boot",
+      "name": "Micro-VM Sandbox Boot",
+      "description": "Boots hardware-isolated Alpine, Ubuntu, or Azure Linux guest micro-VMs on OpenVMM for untrusted agent execution."
+    },
+    {
+      "id": "embedded-library-integration",
+      "name": "Embedded Library Integration",
+      "description": "Launches and controls NVX micro-VMs programmatically from host applications through the nvx Rust library."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.383Z",
+  "updatedAt": "2027-01-01T00:38:40.383Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Building from source requires Rust and Cargo; prebuilt packages are distributed via development releases."
+  ]
+}

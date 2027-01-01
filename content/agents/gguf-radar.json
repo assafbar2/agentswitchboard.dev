@@ -1,0 +1,65 @@
+{
+  "id": "gguf-radar",
+  "name": "GGUF Radar",
+  "slug": "gguf-radar",
+  "description": "Scans local and Hugging Face GGUF, Safetensors, and PyTorch model files for hidden malware and poisoned chat templates without executing them.",
+  "providerName": "Root0ne",
+  "providerUrl": "https://github.com/Root0ne",
+  "agentUrl": "https://github.com/Root0ne/gguf-radar",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "gguf",
+    "llm-security",
+    "malware-scanning",
+    "supply-chain-security",
+    "safetensors",
+    "chat-templates"
+  ],
+  "skills": [
+    {
+      "id": "scan-model-files",
+      "name": "Scan GGUF and Hugging Face models",
+      "description": "Inspects local GGUF files and remote Hugging Face repositories for trailing payloads and poisoned chat templates without running code."
+    },
+    {
+      "id": "sanitize-gguf-files",
+      "name": "Build clean sanitized GGUF copies",
+      "description": "Rewrites suspicious GGUF files into clean copies preserving original model weights while stripping malicious trailers or templates."
+    },
+    {
+      "id": "extract-and-compare-templates",
+      "name": "Extract and diff chat templates",
+      "description": "Extracts stored chat templates safely as raw bytes and compares them against upstream base model templates to flag tampering."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install gguf-radar"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.307Z",
+  "updatedAt": "2027-01-01T00:38:41.307Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.10 or newer."
+  ]
+}

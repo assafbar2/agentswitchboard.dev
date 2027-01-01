@@ -1,0 +1,55 @@
+{
+  "id": "ant-ai-vision",
+  "name": "Ant AI Vision",
+  "slug": "ant-ai-vision",
+  "description": "Traces AI agent sessions, MCP tool calls, token usage, and memory on a self-hosted OpenTelemetry diagnostics platform.",
+  "providerName": "Ant Group",
+  "providerUrl": "https://www.antgroup.com",
+  "agentUrl": "https://github.com/antgroup/ai-vision",
+  "categories": [
+    "infrastructure",
+    "data-analytics"
+  ],
+  "tags": [
+    "agent-observability",
+    "opentelemetry",
+    "mcp-observability",
+    "distributed-tracing",
+    "self-hosted",
+    "langfuse-compatible"
+  ],
+  "skills": [
+    {
+      "id": "side-by-side-trace-diff",
+      "name": "Side-by-Side Trace Diagnostics",
+      "description": "Compares agent runs side by side to diagnose retries, latency regressions, and token spikes across coding agents."
+    },
+    {
+      "id": "mcp-call-observability",
+      "name": "MCP Call Observability",
+      "description": "Groups MCP tool calls by server and tool to inspect arguments, status codes, latency, and error rates in one view."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.533Z",
+  "updatedAt": "2027-01-01T00:38:40.533Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

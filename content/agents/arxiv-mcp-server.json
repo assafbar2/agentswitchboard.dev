@@ -1,0 +1,61 @@
+{
+  "id": "arxiv-mcp-server",
+  "name": "arXiv MCP Server",
+  "slug": "arxiv-mcp-server",
+  "description": "Fetches arXiv papers locally over MCP so research agents read original LaTeX sections, extract BibTeX citations, and watch topics on disk.",
+  "providerName": "blazickjp",
+  "providerUrl": "https://github.com/blazickjp",
+  "agentUrl": "https://github.com/blazickjp/arxiv-mcp-server",
+  "categories": [
+    "research"
+  ],
+  "tags": [
+    "arxiv",
+    "literature-review",
+    "latex",
+    "bibtex",
+    "academic-papers",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "read-latex-sections",
+      "name": "Read LaTeX Sections",
+      "description": "Downloads arXiv papers to disk, outlines their structure, and reads individual sections from original LaTeX sources."
+    },
+    {
+      "id": "extract-bibtex-citations",
+      "name": "Extract BibTeX Citations",
+      "description": "Retrieves accurate BibTeX citation entries directly from arXiv paper metadata for academic research workflows."
+    },
+    {
+      "id": "watch-arxiv-topics",
+      "name": "Watch arXiv Topics",
+      "description": "Monitors arXiv topics and maintains a local paper storage directory for repeatable agent literature workflows."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx arxiv-mcp-server",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.901Z",
+  "updatedAt": "2027-01-01T00:38:40.901Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires uv (uvx) for PyPI launch; do not install the unrelated npm package of the same name."
+  ]
+}

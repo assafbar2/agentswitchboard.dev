@@ -1,0 +1,56 @@
+{
+  "id": "openai-guardrails",
+  "name": "OpenAI Guardrails",
+  "slug": "openai-guardrails",
+  "description": "Validates LLM inputs and outputs for safety, PII, and policy compliance across the OpenAI client and Agents SDK.",
+  "providerName": "OpenAI",
+  "providerUrl": "https://openai.com",
+  "agentUrl": "https://guardrails.openai.com",
+  "categories": [
+    "security",
+    "orchestration"
+  ],
+  "tags": [
+    "guardrails",
+    "pii-detection",
+    "ai-safety",
+    "compliance",
+    "openai-sdk",
+    "input-validation"
+  ],
+  "skills": [
+    {
+      "id": "guardrails-client-wrapping",
+      "name": "Guardrails Client Wrapping",
+      "description": "Wraps OpenAI Chat Completions, Responses API, and Agents SDK calls with declarative JSON guardrail tripwire pipelines."
+    },
+    {
+      "id": "pii-and-safety-validation",
+      "name": "PII and Safety Validation",
+      "description": "Detects PII leakage and safety violations on inputs and outputs using configurable checks generated in the web wizard."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.494Z",
+  "updatedAt": "2027-01-01T00:38:40.494Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Preview release requiring Python 3.11+; Contains PII check requires installing a spaCy language model."
+  ]
+}

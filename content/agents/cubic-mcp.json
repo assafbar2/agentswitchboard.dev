@@ -1,0 +1,48 @@
+{
+  "id": "cubic-mcp",
+  "name": "cubic MCP",
+  "slug": "cubic-mcp",
+  "description": "Connects coding agents to Cohere-owned cubic's AI code review platform over hosted OAuth MCP to inspect PR issues, scans, and repo learnings.",
+  "providerName": "cubic",
+  "providerUrl": "https://www.cubic.dev",
+  "agentUrl": "https://www.cubic.dev/",
+  "categories": [
+    "code-devtools",
+    "security"
+  ],
+  "tags": [
+    "code-review",
+    "github-prs",
+    "remote-mcp",
+    "static-analysis",
+    "cohere",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "inspect-pr-review-issues",
+      "name": "Query PR review issues and scan results",
+      "description": "Retrieves pull request review findings and security scan results directly inside coding agents, alongside codebase documentation and repository learnings."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://www.cubic.dev/api/mcp",
+  "quickstartUrl": "https://docs.cubic.dev/ai-review/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.381Z",
+  "updatedAt": "2027-01-01T00:38:41.381Z",
+  "deployment": [
+    "hosted"
+  ],
+  "lifecycle": "acquired",
+  "lifecycleNote": "Acquired by Cohere on November 13, 2026; product remains active and supported."
+}

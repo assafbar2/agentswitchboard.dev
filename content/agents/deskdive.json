@@ -1,0 +1,62 @@
+{
+  "id": "deskdive",
+  "name": "DeskDive",
+  "slug": "deskdive",
+  "description": "Drives Linux, macOS, and Windows desktops from a single <25 MiB Rust binary with <6 ms screen capture, voice, and stdio MCP.",
+  "providerName": "lymvista",
+  "providerUrl": "https://github.com/lymvista",
+  "agentUrl": "https://deskdive.dev/",
+  "categories": [
+    "browser-computer",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "desktop-control",
+    "computer-use",
+    "rust",
+    "local-mcp",
+    "voice-control",
+    "cross-platform"
+  ],
+  "skills": [
+    {
+      "id": "capture-and-control-desktop",
+      "name": "Capture and Control Desktop",
+      "description": "Captures low-latency desktop frames on X11, Wayland, macOS, and Windows and executes GUI clicks and keystrokes."
+    },
+    {
+      "id": "gate-risky-actions",
+      "name": "Gate Risky Actions Locally",
+      "description": "Pauses high-risk operations at a local confirmation dialog and halts automation immediately upon physical mouse or key input."
+    },
+    {
+      "id": "connect-coding-agents-mcp",
+      "name": "Connect Coding Agents via MCP",
+      "description": "Registers a local stdio MCP server for Claude Code, Codex, Cursor, OpenCode, Antigravity, and GitHub Copilot CLI."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://deskdive.dev/install.sh | sh"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.661Z",
+  "updatedAt": "2027-01-01T00:38:40.661Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT OR Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

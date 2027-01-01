@@ -1,0 +1,65 @@
+{
+  "id": "tirith",
+  "name": "tirith",
+  "slug": "tirith",
+  "description": "Intercepts terminal commands, pasted content, and agent skills before execution to block homograph URLs, pipe-to-shell, and ANSI injection.",
+  "providerName": "sheeki03",
+  "providerUrl": "https://github.com/sheeki03",
+  "agentUrl": "https://tirith.sh/",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "terminal-security",
+    "homograph-attack",
+    "shell-guardrail",
+    "supply-chain-security",
+    "rust",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "intercept-malicious-commands",
+      "name": "Intercept Malicious Commands",
+      "description": "Checks shell and agent commands before execution for Cyrillic homograph URLs, pipe-to-shell, and obfuscated payloads."
+    },
+    {
+      "id": "scan-agent-skills",
+      "name": "Scan Agent Skills",
+      "description": "Inspects pasted text, npm install hooks, and AI skill configs against a signed local threat intelligence database."
+    },
+    {
+      "id": "audit-shell-protection",
+      "name": "Audit Shell Protection",
+      "description": "Verifies active zsh, bash, fish, and PowerShell hooks and displays recent security checks in a local dashboard."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install tirith"
+  },
+  "quickstartUrl": "https://tirith.sh/docs",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.010Z",
+  "updatedAt": "2027-01-01T00:38:41.010Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Exact blocking behavior depends on shell and mode; Bash requires running tirith doctor before blocking is enabled."
+  ]
+}

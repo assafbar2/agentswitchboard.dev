@@ -1,0 +1,65 @@
+{
+  "id": "sweetpad",
+  "name": "SweetPad",
+  "slug": "sweetpad",
+  "description": "Builds, runs, debugs, and tests iOS, macOS, tvOS, watchOS, and visionOS apps from the terminal for humans and coding agents without Xcode.",
+  "providerName": "SweetPad",
+  "providerUrl": "https://github.com/sweetpad-dev",
+  "agentUrl": "https://sweetpad.hyzyla.dev/",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "xcode",
+    "ios-development",
+    "swift",
+    "macos",
+    "xcodebuild",
+    "simulator",
+    "lsp"
+  ],
+  "skills": [
+    {
+      "id": "build-and-run-apple-apps",
+      "name": "Build and run Apple apps",
+      "description": "Compiles Xcode projects, Tuist, XcodeGen, and Swift packages, launches them on named simulators or devices, and streams terminal logs."
+    },
+    {
+      "id": "run-apple-tests",
+      "name": "Run Apple test suites",
+      "description": "Executes single or full test suites on booted simulators, reruns failures, retries flaky tests, and exports coverage and JUnit reports."
+    },
+    {
+      "id": "debug-and-hot-reload",
+      "name": "Debug and hot-reload Swift apps",
+      "description": "Applies saved Swift edits in place with hot reload, scripts lldb debugging sessions, wires SourceKit-LSP, and captures crash reports."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install sweetpad-dev/tap/sweetpad"
+  },
+  "quickstartUrl": "https://sweetpad.hyzyla.dev/docs/cli/getting-started",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.136Z",
+  "updatedAt": "2027-01-01T00:38:41.136Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Targets Apple platforms and relies on Xcode build tools on macOS."
+  ]
+}

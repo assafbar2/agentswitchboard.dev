@@ -1,0 +1,64 @@
+{
+  "id": "rustxng",
+  "name": "RustXNG",
+  "slug": "rustxng",
+  "description": "Self-hosts a single-binary Rust metasearch and web extraction server exposing a JSON HTTP API and MCP grounding without external API keys.",
+  "providerName": "RustXNG",
+  "providerUrl": "https://github.com/RustXNG",
+  "agentUrl": "https://xng.sahen.site/en/",
+  "categories": [
+    "research",
+    "infrastructure"
+  ],
+  "tags": [
+    "metasearch",
+    "web-extraction",
+    "grounding",
+    "mcp-server",
+    "searxng",
+    "rust",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "run-metasearch-queries",
+      "name": "Run parallel metasearch queries",
+      "description": "Queries multiple search engines, RSS feeds, and local Tantivy indexes in parallel and returns deduplicated ranked JSON results."
+    },
+    {
+      "id": "extract-webpage-markdown",
+      "name": "Extract clean web page content",
+      "description": "Fetches public web pages via /scrape with robots.txt and public-IP checks and returns Markdown, links, and structured records."
+    },
+    {
+      "id": "serve-mcp-grounding",
+      "name": "Serve compact MCP grounding payloads",
+      "description": "Delivers search and page extraction over stdio or Streamable HTTP MCP with compact responses optimized for lower token usage."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.167Z",
+  "updatedAt": "2027-01-01T00:38:41.167Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Binds to loopback by default; exposing /mcp beyond localhost requires configuring mcp.auth_token or an authenticating proxy."
+  ]
+}

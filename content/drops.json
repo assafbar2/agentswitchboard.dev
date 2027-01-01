@@ -28,5 +28,8 @@
   },
   "2026-12-26": {
     "intro": "32 additions anchored by Agent Stack Layer 01 (Microsoft Entra Agent ID, Teleport, Cerbos, CyberArk, 1Password MCPs) and Layer 02 (Ragas, NVIDIA Garak, Giskard, Microsoft PyRIT, Inspect AI, OpenHack), plus NVIDIA NOCA, ClickStack, AWS Agent Toolkit, and 5 community updates."
+  },
+  "2027-01-01": {
+    "intro": "201 new listings arrive, led by Microsoft's Playwright CLI (16.3k★) and Agensh, OpenAI Guardrails, Google Cloud Run MCP, Infisical, Vanta and Chainguard MCPs, plus fresh authorization, testing, and sandbox stacks."
   }
 }

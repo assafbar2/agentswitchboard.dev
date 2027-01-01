@@ -1,0 +1,57 @@
+{
+  "id": "autocua",
+  "name": "AutoCua",
+  "slug": "autocua",
+  "description": "Controls desktop operating systems, mobile phones, web browsers, and coding workflows from a cross-platform Python computer-use package.",
+  "providerName": "ComputerUseAgent",
+  "providerUrl": "https://github.com/ComputerUseAgent",
+  "agentUrl": "https://computeruse.uk/",
+  "categories": [
+    "browser-computer",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "computer-use",
+    "desktop-automation",
+    "browser-automation",
+    "cross-os",
+    "python",
+    "gui-agent"
+  ],
+  "skills": [
+    {
+      "id": "automate-desktop-screens",
+      "name": "Automate Desktop Screens",
+      "description": "Automates macOS, Windows, and Linux desktop apps on a dedicated agent screen while keeping the user display free."
+    },
+    {
+      "id": "drive-browsers-and-phones",
+      "name": "Drive Browsers Phones",
+      "description": "Controls web browsers, mobile phones, and code editing tasks from one prompt with human handoffs when needed."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install AutoCua"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.979Z",
+  "updatedAt": "2027-01-01T00:38:40.979Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "playwright-cli",
+  "name": "Playwright CLI",
+  "slug": "playwright-cli",
+  "description": "Automates browsers from the terminal with token-efficient Playwright commands and coding-agent skills.",
+  "providerName": "Microsoft",
+  "providerUrl": "https://www.microsoft.com",
+  "agentUrl": "https://github.com/microsoft/playwright-cli",
+  "categories": [
+    "browser-computer",
+    "code-devtools"
+  ],
+  "tags": [
+    "playwright",
+    "browser-automation",
+    "cli-skills",
+    "end-to-end-testing",
+    "headless-browser",
+    "screenshots"
+  ],
+  "skills": [
+    {
+      "id": "browser-command-execution",
+      "name": "Browser Command Execution",
+      "description": "Drives browser navigation, clicks, selector inspection, screenshots, and code recording through concise CLI commands."
+    },
+    {
+      "id": "coding-agent-skill-install",
+      "name": "Coding-Agent Skill Install",
+      "description": "Installs local Playwright skill bundles into .agents/skills or .claude/skills for Claude Code and GitHub Copilot."
+    },
+    {
+      "id": "interactive-test-debugging",
+      "name": "Interactive Test Debugging",
+      "description": "Attaches to Playwright test sessions with pause-at, resume, and step-over commands for agent-driven debugging."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @playwright/cli@latest"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.326Z",
+  "updatedAt": "2027-01-01T00:38:40.326Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 20 or newer to run locally."
+  ]
+}

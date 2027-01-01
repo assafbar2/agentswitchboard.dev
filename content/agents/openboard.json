@@ -1,0 +1,60 @@
+{
+  "id": "openboard",
+  "name": "OpenBoard",
+  "slug": "openboard",
+  "description": "Manages local-first Kanban project boards, task histories, and Git commit links with a native Rust core, CLI, and built-in MCP server.",
+  "providerName": "Igor Syrbu",
+  "providerUrl": "https://github.com/igorsyrbu",
+  "agentUrl": "https://igorsyrbu.github.io/openboard/",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "kanban",
+    "project-management",
+    "local-first",
+    "sqlite",
+    "local-mcp",
+    "task-tracking"
+  ],
+  "skills": [
+    {
+      "id": "manage-kanban-boards",
+      "name": "Manage Kanban Boards",
+      "description": "Manages work items with priorities, labels, and notes across local SQLite-backed Kanban boards and list views."
+    },
+    {
+      "id": "search-project-history",
+      "name": "Search Project History",
+      "description": "Queries task titles, notes, labels, and field-level change histories across all local project spaces."
+    },
+    {
+      "id": "link-git-commits",
+      "name": "Link Git Commits",
+      "description": "Links local Git commit hashes and committer timestamps to work items and exports project boards as structured JSON."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.068Z",
+  "updatedAt": "2027-01-01T00:38:41.068Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Designed as a single-user local-first project manager with no cloud sync or multi-seat accounts."
+  ]
+}

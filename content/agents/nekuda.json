@@ -1,0 +1,59 @@
+{
+  "id": "nekuda",
+  "name": "Nekuda",
+  "slug": "nekuda",
+  "description": "Detects AI agent sessions on websites and builds, tests, and monitors typed WebMCP tools via hosted OAuth MCP, the nkd CLI, and SDK.",
+  "providerName": "Nekuda",
+  "providerUrl": "https://nekuda.ai",
+  "agentUrl": "https://nekuda.ai",
+  "categories": [
+    "commerce-payments",
+    "infrastructure"
+  ],
+  "tags": [
+    "webmcp",
+    "agent-analytics",
+    "remote-mcp",
+    "chrome-extension",
+    "website-optimization",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "build-and-verify-webmcp",
+      "name": "Build and verify WebMCP website tools",
+      "description": "Registers site actions as typed WebMCP tools with @nekuda/webmcp-sdk and validates calls, page effects, and cleanup in real browsers."
+    },
+    {
+      "id": "monitor-agent-traffic",
+      "name": "Detect and monitor website agent sessions",
+      "description": "Attributes headless and co-browsing agent visits, inspects failing WebMCP tool calls, and manages project keys via MCP or the nkd CLI."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://api.nekuda.ai/mcp",
+  "install": {
+    "type": "npm",
+    "command": "npm i -g @nekuda/cli"
+  },
+  "quickstartUrl": "https://docs.nekuda.ai/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli",
+    "browser-extension"
+  ],
+  "createdAt": "2027-01-01T00:38:41.387Z",
+  "updatedAt": "2027-01-01T00:38:41.387Z",
+  "pricing": "freemium",
+  "deployment": [
+    "hosted"
+  ]
+}

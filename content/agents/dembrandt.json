@@ -1,0 +1,66 @@
+{
+  "id": "dembrandt",
+  "name": "Dembrandt",
+  "slug": "dembrandt",
+  "description": "Extracts live websites' design tokens, colors, typography, WCAG contrast, DESIGN.md, Tailwind, and shadcn/ui themes via CLI and MCP.",
+  "providerName": "Dembrandt",
+  "providerUrl": "https://github.com/dembrandt",
+  "agentUrl": "https://www.dembrandt.com/",
+  "categories": [
+    "content-media",
+    "code-devtools"
+  ],
+  "tags": [
+    "design-tokens",
+    "design-systems",
+    "tailwind-css",
+    "shadcn-ui",
+    "local-mcp",
+    "playwright"
+  ],
+  "skills": [
+    {
+      "id": "extract-design-tokens",
+      "name": "Extract W3C Design Tokens",
+      "description": "Renders any live URL in Playwright and extracts colors, typography, spacing, shadows, motion, and W3C DTCG tokens."
+    },
+    {
+      "id": "export-themes-and-design-md",
+      "name": "Export Themes and DESIGN.md",
+      "description": "Generates agent-ready DESIGN.md specs, DOM YAML structures, Tailwind v4 configs, and shadcn/ui themes from live sites."
+    },
+    {
+      "id": "audit-wcag-and-drift",
+      "name": "Audit WCAG Contrast and Drift",
+      "description": "Checks AA and AAA WCAG 2.2 contrast on real DOM pairs and gates CI pipelines against unintended design token drift."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y dembrandt mcp",
+  "install": {
+    "type": "npm",
+    "command": "npm install -g dembrandt"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.753Z",
+  "updatedAt": "2027-01-01T00:38:40.753Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 20.10+; MCP mode requires running npx dembrandt install-browser once before the first extraction"
+  ]
+}

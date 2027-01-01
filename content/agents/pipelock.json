@@ -1,0 +1,61 @@
+{
+  "id": "pipelock",
+  "name": "Pipelock",
+  "slug": "pipelock",
+  "description": "Filters AI agent egress and MCP proxy traffic for data exfiltration, SSRF, and prompt injection while emitting signed action audit receipts.",
+  "providerName": "PipeLab",
+  "providerUrl": "https://github.com/pipelab-org",
+  "agentUrl": "https://pipelab.org/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-firewall",
+    "mcp-proxy",
+    "dlp",
+    "ssrf-protection",
+    "prompt-injection",
+    "golang"
+  ],
+  "skills": [
+    {
+      "id": "scan-agent-egress",
+      "name": "Scan mediated agent egress traffic",
+      "description": "Inspects outbound HTTP, MCP, A2A, and WebSocket traffic for credential leaks, SSRF attempts, and prompt injection payloads."
+    },
+    {
+      "id": "proxy-mcp-servers",
+      "name": "Proxy and verify MCP servers",
+      "description": "Wraps stdio and HTTP MCP servers with policy scanning, binary-integrity manifests, and mediator-signed audit receipts."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install luckyPipewrench/tap/pipelock"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.312Z",
+  "updatedAt": "2027-01-01T00:38:41.312Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Core firewall is Apache-2.0; optional enterprise features use the Elastic License 2.0 (ELv2)."
+  ]
+}

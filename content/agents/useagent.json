@@ -1,0 +1,54 @@
+{
+  "id": "useagent",
+  "name": "UseAgent",
+  "slug": "useagent",
+  "description": "Runs open-source AI coworkers in isolated Linux cloud computers triggered from the web, Slack, schedules, or REST API with live takeover.",
+  "providerName": "UseAgent",
+  "providerUrl": "https://github.com/useagenthq",
+  "agentUrl": "https://useagent.org/",
+  "categories": [
+    "autonomous-agents",
+    "infrastructure"
+  ],
+  "tags": [
+    "ai-coworker",
+    "cloud-sandbox",
+    "slack-bot",
+    "coding-agent",
+    "self-hosted",
+    "pull-requests"
+  ],
+  "skills": [
+    {
+      "id": "dispatch-coworker-tasks",
+      "name": "Dispatch tasks to isolated Linux computers",
+      "description": "Spawns per-thread Linux sandboxes running Claude Code, Codex, OpenCode, or Pi from Slack, web threads, schedules, or API calls."
+    },
+    {
+      "id": "review-and-takeover-sessions",
+      "name": "Watch live sessions and approve actions",
+      "description": "Streams terminal and desktop execution in real time, requests approval before opening PRs or changing apps, and hands over control on demand."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "quickstartUrl": "https://useagent.org/docs/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.318Z",
+  "updatedAt": "2027-01-01T00:38:41.318Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ]
+}

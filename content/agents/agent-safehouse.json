@@ -1,0 +1,59 @@
+{
+  "id": "agent-safehouse",
+  "name": "Agent Safehouse",
+  "slug": "agent-safehouse",
+  "description": "Sandboxes local macOS AI coding agents using deny-first sandbox-exec policies that restrict filesystem reads and writes to approved paths.",
+  "providerName": "eugene1g",
+  "providerUrl": "https://github.com/eugene1g",
+  "agentUrl": "https://agent-safehouse.dev/",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "macos-sandbox",
+    "sandbox-exec",
+    "least-privilege",
+    "coding-agents",
+    "security-policy",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "enforce-deny-first-sandbox",
+      "name": "Enforce Deny-First Sandbox",
+      "description": "Launches Claude Code, Codex, Gemini CLI, and Aider inside macOS sandbox-exec policies that deny unlisted file writes."
+    },
+    {
+      "id": "compose-access-profiles",
+      "name": "Compose Access Profiles",
+      "description": "Assembles reusable workdir-relative and home-relative policy profiles with --append-profile overrides for strict isolation."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install eugene1g/safehouse/agent-safehouse"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.078Z",
+  "updatedAt": "2027-01-01T00:38:41.078Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "macOS only (uses sandbox-exec); acts as a least-privilege hardening layer rather than a complete security boundary."
+  ]
+}

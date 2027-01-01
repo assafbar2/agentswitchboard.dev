@@ -1,0 +1,62 @@
+{
+  "id": "mirage-agentvfs",
+  "name": "Mirage",
+  "slug": "mirage-agentvfs",
+  "description": "Mounts S3, Google Drive, Slack, Gmail, GitHub, and databases as a virtual filesystem (AgentVFS) and terminal for Python and TypeScript agents.",
+  "providerName": "Strukto AI",
+  "providerUrl": "https://github.com/strukto-ai",
+  "agentUrl": "https://docs.mirage.strukto.ai/home/introduction",
+  "categories": [
+    "infrastructure",
+    "memory-state"
+  ],
+  "tags": [
+    "virtual-filesystem",
+    "virtual-terminal",
+    "agent-sandbox",
+    "agentvfs",
+    "typescript",
+    "python"
+  ],
+  "skills": [
+    {
+      "id": "mount-external-services-vfs",
+      "name": "Mount External Services as Files",
+      "description": "Maps S3 buckets, Google Drive, Slack, Gmail, GitHub, and databases into a unified AgentVFS namespace."
+    },
+    {
+      "id": "run-virtual-terminal-bash",
+      "name": "Run Virtual Terminal Commands",
+      "description": "Executes sandboxed bash pipelines over mounted external data sources from Python, Node.js, or browser runtimes."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @struktoai/mirage-cli"
+  },
+  "quickstartUrl": "https://docs.mirage.strukto.ai/python/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.819Z",
+  "updatedAt": "2027-01-01T00:38:40.819Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Marked experimental in the upstream repository release badge"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "qawolf-cli",
+  "name": "QA Wolf CLI",
+  "slug": "qawolf-cli",
+  "description": "Runs and manages QA Wolf end-to-end browser test flows from terminals, CI pipelines, and coding agents with local execution and trace inspection.",
+  "providerName": "QA Wolf",
+  "providerUrl": "https://github.com/qawolf",
+  "agentUrl": "https://docs.qawolf.com/libraries/cli/api-reference",
+  "categories": [
+    "code-devtools",
+    "browser-computer"
+  ],
+  "tags": [
+    "end-to-end-testing",
+    "playwright",
+    "browser-testing",
+    "qa",
+    "ci-cd",
+    "testing"
+  ],
+  "skills": [
+    {
+      "id": "run-browser-flows",
+      "name": "Run Browser Flows",
+      "description": "Executes QA Wolf browser test flows locally from cached environment files or standalone flow scripts."
+    },
+    {
+      "id": "trigger-platform-runs",
+      "name": "Trigger Platform Runs",
+      "description": "Triggers and manages cloud test runs on the QA Wolf platform through the public CLI API."
+    },
+    {
+      "id": "inspect-run-attempts",
+      "name": "Inspect Run Attempts",
+      "description": "Summarizes and inspects traces and logs from finished test run attempts to diagnose failures."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @qawolf/cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.883Z",
+  "updatedAt": "2027-01-01T00:38:40.883Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "limitations": [
+    "Requires Node.js 24.14.1+ for npm install (or standalone binaries) and a QA Wolf account or QAWOLF_API_KEY."
+  ]
+}

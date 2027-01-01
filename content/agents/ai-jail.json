@@ -1,0 +1,61 @@
+{
+  "id": "ai-jail",
+  "name": "ai-jail",
+  "slug": "ai-jail",
+  "description": "Sandboxes AI coding agents inside OS-level isolation using bubblewrap, Landlock, and seccomp on Linux and sandbox-exec on macOS.",
+  "providerName": "akitaonrails",
+  "providerUrl": "https://github.com/akitaonrails",
+  "agentUrl": "https://github.com/akitaonrails/ai-jail",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "sandbox",
+    "bubblewrap",
+    "landlock",
+    "seccomp",
+    "macos-sandbox",
+    "rust",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "sandbox-coding-harnesses",
+      "name": "Sandbox AI coding harnesses",
+      "description": "Runs AI coding agents in a project-scoped sandbox using bubblewrap, Landlock, and seccomp on Linux or sandbox-exec on macOS."
+    },
+    {
+      "id": "scope-host-grants",
+      "name": "Scope dev-tool and network grants",
+      "description": "Reviews host dev tools and network access before persisting sandbox permissions."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew tap akitaonrails/tap && brew install ai-jail"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.189Z",
+  "updatedAt": "2027-01-01T00:38:41.189Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Designed for developer accident prevention rather than hard isolation against hostile code or malware.",
+    "Linux sandboxing requires bubblewrap (bwrap), preferring version 0.12.0 or later."
+  ]
+}

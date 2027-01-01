@@ -1,0 +1,66 @@
+{
+  "id": "infisical",
+  "name": "Infisical",
+  "slug": "infisical",
+  "description": "Manages application secrets, PKI certificates, and RBAC-scoped AI agent access via an OAuth remote MCP server, REST API, and CLI.",
+  "providerName": "Infisical",
+  "providerUrl": "https://infisical.com",
+  "agentUrl": "https://infisical.com/docs/documentation/platform/mcp-server",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "secrets-management",
+    "pki",
+    "rbac",
+    "remote-mcp",
+    "oauth2",
+    "devsecops"
+  ],
+  "skills": [
+    {
+      "id": "manage-project-secrets",
+      "name": "Manage Project Secrets",
+      "description": "Lists, reads, creates, and updates environment secrets across Infisical projects within user-approved RBAC scopes."
+    },
+    {
+      "id": "manage-pki-certificates",
+      "name": "Manage PKI Certificates",
+      "description": "Requests and inspects internal TLS certificates through Infisical Certificate Manager with full audit logging."
+    },
+    {
+      "id": "sync-and-rotate-secrets",
+      "name": "Sync and Rotate Secrets",
+      "description": "Synchronizes secrets to cloud providers and rotates database or service credentials with point-in-time recovery."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://app.infisical.com/api/mcp",
+  "quickstartUrl": "https://infisical.com/docs/documentation/platform/mcp-server",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.625Z",
+  "updatedAt": "2027-01-01T00:38:40.625Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Core platform is MIT-licensed while enterprise features under the ee/ directory carry a separate commercial license",
+    "Remote MCP server requires interactive browser OAuth sign-in by an Infisical user to establish scoped access"
+  ]
+}

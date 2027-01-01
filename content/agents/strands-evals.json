@@ -1,0 +1,43 @@
+{
+  "id": "strands-evals",
+  "name": "Strands Evals SDK",
+  "slug": "strands-evals",
+  "description": "Evaluates AI agents and LLM applications with a Python framework supporting structured evaluators and skill workflows.",
+  "providerName": "AWS",
+  "providerUrl": "https://aws.amazon.com",
+  "agentUrl": "https://github.com/strands-agents/evals",
+  "categories": [
+    "code-devtools",
+    "data-analytics"
+  ],
+  "tags": [
+    "agent-evaluation",
+    "llm-evaluation",
+    "strands-agents",
+    "python-sdk",
+    "testing",
+    "benchmarks"
+  ],
+  "skills": [],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://strandsagents.com/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.489Z",
+  "updatedAt": "2027-01-01T00:38:40.489Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

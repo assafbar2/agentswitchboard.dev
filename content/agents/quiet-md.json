@@ -1,0 +1,51 @@
+{
+  "id": "quiet-md",
+  "name": "Quiet",
+  "slug": "quiet-md",
+  "description": "Stores local-first Markdown notes in plain files with a native Rust/GPUI app and quiet CLI for human and AI agent collaboration.",
+  "providerName": "s1dashu",
+  "providerUrl": "https://github.com/s1dashu",
+  "agentUrl": "https://quiet.md/",
+  "categories": [
+    "productivity",
+    "memory-state"
+  ],
+  "tags": [
+    "markdown-notes",
+    "local-first",
+    "rust",
+    "plain-files",
+    "cli",
+    "knowledge-base"
+  ],
+  "skills": [
+    {
+      "id": "read-write-local-notes",
+      "name": "Read and Write Local Notes",
+      "description": "Reads, creates, and updates plain-file Markdown notes from coding agents using the quiet command-line interface."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.693Z",
+  "updatedAt": "2027-01-01T00:38:40.693Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Project is in beta and changing quickly; optional multi-device sync requires Quiet cloud or self-hosted Cloudflare deployment"
+  ]
+}

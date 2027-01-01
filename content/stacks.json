@@ -1,5 +1,33 @@
 [
   {
+    "slug": "hardened-coding-agent-stack",
+    "title": "Hardened & Tested Coding Agent Stack",
+    "promise": "Run coding agents inside micro-VM sandboxes with secret brokering, tool-call guardrails, and pytest red-teaming.",
+    "week": "2027-01-01",
+    "items": [
+      {
+        "slug": "microsoft-nvx",
+        "why": "Isolates coding-agent execution inside ultra-light cross-platform micro-VMs."
+      },
+      {
+        "slug": "infisical",
+        "why": "Injects scoped secrets into agent runs over hosted MCP and CLI without exposing static keys."
+      },
+      {
+        "slug": "huggingface-safeagents",
+        "why": "Inspects and gates coding-agent tool calls through a lightweight local security proxy."
+      },
+      {
+        "slug": "playwright-cli",
+        "why": "Gives coding agents token-efficient browser automation and UI checks from the terminal."
+      },
+      {
+        "slug": "microsoft-rampart",
+        "why": "Runs pytest-native safety and red-teaming regressions before agent changes ship."
+      }
+    ]
+  },
+  {
     "slug": "production-agent-auth-and-evals",
     "title": "Auth, Testing & Guardrails for Production Agents",
     "promise": "Gate what your agents can touch with scoped identity, red-team them before launch, and evaluate every trajectory.",

@@ -1,0 +1,63 @@
+{
+  "id": "deja-vu-memory",
+  "name": "Deja Vu",
+  "slug": "deja-vu-memory",
+  "description": "Indexes local session logs from 50+ coding agents into a single Go binary with sub-millisecond search, cross-agent handoff, and local MCP recall.",
+  "providerName": "vshulcz",
+  "providerUrl": "https://github.com/vshulcz",
+  "agentUrl": "https://vshulcz.github.io/deja-vu/",
+  "categories": [
+    "memory-state",
+    "code-devtools"
+  ],
+  "tags": [
+    "session-history",
+    "local-memory",
+    "coding-agents",
+    "go-binary",
+    "agent-handoff",
+    "local-mcp"
+  ],
+  "skills": [
+    {
+      "id": "index-session-logs",
+      "name": "Index Session Logs",
+      "description": "Builds a local inverted index over on-disk session logs from Claude Code, Codex, Cursor, Gemini CLI, and 50+ agents."
+    },
+    {
+      "id": "recall-prior-fixes",
+      "name": "Recall Prior Fixes",
+      "description": "Searches months of local coding agent history in sub-millisecond time over MCP with zero LLM API calls."
+    },
+    {
+      "id": "handoff-and-restore-work",
+      "name": "Handoff Restore Work",
+      "description": "Restores overwritten files via deja restore and hands off active task context across agents via deja handoff."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx @vshulcz/deja-vu install --auto"
+  },
+  "quickstartUrl": "https://vshulcz.github.io/deja-vu/guide/getting-started.html",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.103Z",
+  "updatedAt": "2027-01-01T00:38:41.103Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

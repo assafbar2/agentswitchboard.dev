@@ -1,0 +1,61 @@
+{
+  "id": "spec-workflow-mcp",
+  "name": "Spec Workflow MCP",
+  "slug": "spec-workflow-mcp",
+  "description": "Enforces approval-gated requirements, design, and task specifications for AI coding agents via local MCP, web dashboard, and VS Code.",
+  "providerName": "Pimzino",
+  "providerUrl": "https://github.com/Pimzino",
+  "agentUrl": "https://github.com/Pimzino/spec-workflow-mcp",
+  "categories": [
+    "code-devtools",
+    "orchestration"
+  ],
+  "tags": [
+    "spec-driven-dev",
+    "workflow-approval",
+    "local-mcp",
+    "dashboard",
+    "vs-code",
+    "markdown"
+  ],
+  "skills": [
+    {
+      "id": "author-structured-specs",
+      "name": "Author Structured Specs",
+      "description": "Guides coding agents to draft sequential requirements, design, and task Markdown documents under .spec-workflow."
+    },
+    {
+      "id": "gate-spec-approvals",
+      "name": "Gate Spec Approvals",
+      "description": "Pauses agent implementation until reviewers comment on and approve each specification document in the live dashboard."
+    },
+    {
+      "id": "track-task-progress",
+      "name": "Track Task Progress",
+      "description": "Monitors task execution status, build logs, and searchable spec history from the local web dashboard or VS Code."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y @pimzino/spec-workflow-mcp@latest --dashboard",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.780Z",
+  "updatedAt": "2027-01-01T00:38:40.780Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "GPL-3.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 26 or newer and an MCP-compatible coding client"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "helix-foundry",
+  "name": "Helix Foundry",
+  "slug": "helix-foundry",
+  "description": "Connects databases, SaaS tools, and documents so an AI agent drafts an ontology and loads it into a cited HelixDB knowledge graph.",
+  "providerName": "HelixDB",
+  "providerUrl": "https://github.com/HelixDB",
+  "agentUrl": "https://foundry.helix-db.com/",
+  "categories": [
+    "data-analytics",
+    "memory-state"
+  ],
+  "tags": [
+    "knowledge-graph",
+    "ontology",
+    "helixdb",
+    "data-integration",
+    "rbac",
+    "mcp"
+  ],
+  "skills": [
+    {
+      "id": "draft-data-ontology",
+      "name": "Draft Data Ontology",
+      "description": "Ingests company databases, SaaS tools, and documents and drafts a unified ontology loaded into HelixDB."
+    },
+    {
+      "id": "query-cited-graph",
+      "name": "Query Cited Graph",
+      "description": "Answers questions over the connected knowledge graph via Helix MCP or Analyst with every value traced to its source."
+    },
+    {
+      "id": "enforce-source-rbac",
+      "name": "Enforce Source RBAC",
+      "description": "Authorizes graph fact visibility using role-based access control and directory sync aligned with source permissions."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://docs.helix-db.com/foundry",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.993Z",
+  "updatedAt": "2027-01-01T00:38:40.993Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted",
+    "local"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "freebuff",
+  "name": "Freebuff",
+  "slug": "freebuff",
+  "description": "Runs ad-funded unlimited AI coding agents and full-stack app deployment across terminal CLI, desktop, and browser workspaces.",
+  "providerName": "CodebuffAI",
+  "providerUrl": "https://github.com/CodebuffAI",
+  "agentUrl": "https://freebuff.com/",
+  "categories": [
+    "code-devtools",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "coding-cli",
+    "ad-funded",
+    "full-stack",
+    "code-generation",
+    "open-source",
+    "terminal"
+  ],
+  "skills": [
+    {
+      "id": "edit-codebase-cli",
+      "name": "Edit Codebases from CLI",
+      "description": "Locates relevant files, applies multi-file code edits, and runs project verification checks from any terminal."
+    },
+    {
+      "id": "build-fullstack-apps",
+      "name": "Build Full-Stack Apps",
+      "description": "Generates and deploys full-stack web applications with built-in authentication and databases from browser or desktop."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g freebuff"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.630Z",
+  "updatedAt": "2027-01-01T00:38:40.630Z",
+  "pricing": "free",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "hosted"
+  ],
+  "limitations": [
+    "Free unlimited model usage is ad-funded and relies on Freebuff's hosted inference rather than offline execution"
+  ]
+}

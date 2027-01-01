@@ -1,0 +1,62 @@
+{
+  "id": "nvidia-nemo-helix",
+  "name": "NVIDIA NeMo Helix",
+  "slug": "nvidia-nemo-helix",
+  "description": "Evaluates, sandboxes, and hardens production AI agents through a modular local or Kubernetes control plane with REST and CLI.",
+  "providerName": "NVIDIA",
+  "providerUrl": "https://www.nvidia.com",
+  "agentUrl": "https://docs.nvidia.com/nemo-helix",
+  "categories": [
+    "orchestration",
+    "security"
+  ],
+  "tags": [
+    "control-plane",
+    "kubernetes",
+    "agent-evaluation",
+    "sandboxing",
+    "nemo",
+    "llmops"
+  ],
+  "skills": [
+    {
+      "id": "agent-hardening-workflows",
+      "name": "Agent Hardening Workflows",
+      "description": "Evaluates production agent behavior, tests configuration changes, and measures results via REST APIs, CLI, or Python SDK."
+    },
+    {
+      "id": "modular-infra-plugins",
+      "name": "Modular Infrastructure Plugins",
+      "description": "Composes pluggable sandboxing, file storage, secrets, auth, and inference middleware locally or on Kubernetes with Studio."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "uv tool install \"nemo-helix[all]\""
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.517Z",
+  "updatedAt": "2027-01-01T00:38:40.517Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires Python 3.12–3.14, uv, an inference provider API key, and Docker for default local services."
+  ]
+}

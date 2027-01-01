@@ -1,0 +1,64 @@
+{
+  "id": "logto",
+  "name": "Logto",
+  "slug": "logto",
+  "description": "Authenticates multi-tenant SaaS applications and AI agents with OIDC, OAuth 2.1, RBAC, and an official remote MCP server.",
+  "providerName": "Logto",
+  "providerUrl": "https://logto.io",
+  "agentUrl": "https://logto.io/",
+  "categories": [
+    "agent-identity",
+    "security"
+  ],
+  "tags": [
+    "oauth2",
+    "oidc",
+    "multi-tenancy",
+    "rbac",
+    "remote-mcp",
+    "authentication"
+  ],
+  "skills": [
+    {
+      "id": "integrate-app-auth",
+      "name": "Integrate App Authentication",
+      "description": "Detects project frameworks across 38+ stacks, creates a Logto application, and generates working OIDC/OAuth integration code."
+    },
+    {
+      "id": "query-logto-docs",
+      "name": "Query Logto Documentation",
+      "description": "Searches official Logto authentication, OAuth 2.1, and MCP Auth documentation to return sourced configuration guidance."
+    },
+    {
+      "id": "enforce-agent-oauth",
+      "name": "Enforce Agent OAuth and RBAC",
+      "description": "Issues scoped OAuth 2.1 tokens and organization RBAC policies so AI agents act strictly within each user's permissions."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.logto.io",
+  "quickstartUrl": "https://docs.logto.io/logto-cloud/logto-mcp-server",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.637Z",
+  "updatedAt": "2027-01-01T00:38:40.637Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "MPL-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Remote Logto MCP server connects to Logto Cloud accounts; self-hosted OSS deployments require PostgreSQL or Docker"
+  ]
+}

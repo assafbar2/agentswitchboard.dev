@@ -1,0 +1,64 @@
+{
+  "id": "longmemory",
+  "name": "LongMemory",
+  "slug": "longmemory",
+  "description": "Persists durable, temporal, provenance-backed memory for AI agents in local SQLite across MCP, CLI, HTTP, SDKs, and VS Code.",
+  "providerName": "CaviraOSS",
+  "providerUrl": "https://github.com/CaviraOSS",
+  "agentUrl": "https://cavira.app/projects/longmemory",
+  "categories": [
+    "memory-state"
+  ],
+  "tags": [
+    "agent-memory",
+    "temporal-memory",
+    "sqlite",
+    "local-mcp",
+    "local-first",
+    "context-graph"
+  ],
+  "skills": [
+    {
+      "id": "recall-temporal-memory",
+      "name": "Recall Temporal Memory",
+      "description": "Queries local SQLite memory graphs using strict, historical, associative, or world-grounded retrieval contracts."
+    },
+    {
+      "id": "import-agent-sessions",
+      "name": "Import Agent Sessions",
+      "description": "Ingests chat histories, documents, and coding sessions into immutable provenance-tracked memory nodes."
+    },
+    {
+      "id": "connect-mcp-hosts",
+      "name": "Connect Local MCP Hosts",
+      "description": "Configures project-scoped MCP memory servers automatically across Cursor, Claude Desktop, Zed, Goose, and Copilot."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y longmemory@latest mcp --project current",
+  "install": {
+    "type": "npm",
+    "command": "npm install --global longmemory"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.721Z",
+  "updatedAt": "2027-01-01T00:38:40.721Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

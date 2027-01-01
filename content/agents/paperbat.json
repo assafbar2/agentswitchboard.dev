@@ -1,0 +1,53 @@
+{
+  "id": "paperbat",
+  "name": "Paperbat",
+  "slug": "paperbat",
+  "description": "Edits, inspects, and processes PDFs completely offline in pure Rust via a lightweight desktop app, a 46-command CLI, and a 44-tool MCP server.",
+  "providerName": "TargetZero1",
+  "providerUrl": "https://github.com/TargetZero1",
+  "agentUrl": "https://github.com/TargetZero1/paperbat",
+  "categories": [
+    "productivity",
+    "content-media"
+  ],
+  "tags": [
+    "pdf-editor",
+    "offline-first",
+    "rust",
+    "mcp-server",
+    "cli",
+    "ocr"
+  ],
+  "skills": [
+    {
+      "id": "edit-pdfs-via-cli",
+      "name": "Edit and inspect PDFs from the CLI",
+      "description": "Executes 46 offline PDF manipulation commands locally in pure Rust with zero telemetry across Windows, Linux, and macOS."
+    },
+    {
+      "id": "operate-sandboxed-pdf-mcp",
+      "name": "Run sandboxed PDF tools over MCP",
+      "description": "Invokes 44 sandboxed PDF reading, editing, and OCR tools from MCP clients without uploading documents to external cloud services."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.215Z",
+  "updatedAt": "2027-01-01T00:38:41.215Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

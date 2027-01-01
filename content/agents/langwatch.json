@@ -1,0 +1,67 @@
+{
+  "id": "langwatch",
+  "name": "LangWatch",
+  "slug": "langwatch",
+  "description": "Traces, evaluates, routes, and governs production LLM apps and coding agents with OpenTelemetry observability and simulation tests.",
+  "providerName": "LangWatch",
+  "providerUrl": "https://github.com/langwatch",
+  "agentUrl": "https://langwatch.ai/",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "observability",
+    "llm-evals",
+    "opentelemetry",
+    "agent-testing",
+    "ai-gateway",
+    "governance"
+  ],
+  "skills": [
+    {
+      "id": "trace-llm-and-coding-agents",
+      "name": "Trace LLM and Coding Agents",
+      "description": "Captures OpenTelemetry traces, session costs per pull request, and usage metrics across custom and coding agents."
+    },
+    {
+      "id": "run-agent-simulations",
+      "name": "Run Agent Simulation Tests",
+      "description": "Executes scenario-based simulation benchmarks and automated evaluations against text and voice agents."
+    },
+    {
+      "id": "route-and-govern-traffic",
+      "name": "Route and Govern Model Traffic",
+      "description": "Routes OpenAI- and Anthropic-compatible requests through virtual keys with spend budgets and anomaly controls."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npx @langwatch/server"
+  },
+  "quickstartUrl": "https://langwatch.ai/docs/introduction",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.705Z",
+  "updatedAt": "2027-01-01T00:38:40.705Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Open-core model with Apache-2.0 core and commercial Enterprise extensions; self-hosting server requires Node.js 24+"
+  ]
+}

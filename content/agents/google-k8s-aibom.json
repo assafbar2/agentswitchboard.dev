@@ -1,0 +1,57 @@
+{
+  "id": "google-k8s-aibom",
+  "name": "Google Cloud k8s-aibom",
+  "slug": "google-k8s-aibom",
+  "description": "Derives AI model, runtime, and agent framework identities across Kubernetes clusters as CycloneDX 1.6 ML-BOMs.",
+  "providerName": "Google Cloud",
+  "providerUrl": "https://cloud.google.com",
+  "agentUrl": "https://github.com/GoogleCloudPlatform/k8s-aibom",
+  "categories": [
+    "agent-identity",
+    "security"
+  ],
+  "tags": [
+    "aibom",
+    "cyclonedx",
+    "kubernetes-controller",
+    "ml-bom",
+    "supply-chain-security",
+    "ai-governance"
+  ],
+  "skills": [
+    {
+      "id": "workload-identity-discovery",
+      "name": "Workload Identity Discovery",
+      "description": "Inspects Kubernetes inference, RAG, training, and agent pods read-only without labels to derive models and frameworks."
+    },
+    {
+      "id": "cyclonedx-mlbom-emission",
+      "name": "CycloneDX ML-BOM Generation",
+      "description": "Publishes graded CycloneDX 1.6 ML-BOM documents and AIBOM custom resource summaries on GKE, EKS, AKS, or on-prem."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.547Z",
+  "updatedAt": "2027-01-01T00:38:40.547Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted"
+  ],
+  "limitations": [
+    "Runs read-only on conformant Kubernetes clusters; production-suitable for non-critical observation use cases."
+  ]
+}

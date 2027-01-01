@@ -1,0 +1,55 @@
+{
+  "id": "xbow",
+  "name": "XBOW",
+  "slug": "xbow",
+  "description": "Runs autonomous offensive security and penetration testing with validated exploit proofs, accessible via the XBOW Console REST API and MCP server.",
+  "providerName": "XBOW",
+  "providerUrl": "https://xbow.com",
+  "agentUrl": "https://xbow.com/",
+  "categories": [
+    "security",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "pentesting",
+    "offensive-security",
+    "exploit-validation",
+    "remote-mcp",
+    "appsec",
+    "vulnerability-testing"
+  ],
+  "skills": [
+    {
+      "id": "review-pentest-findings",
+      "name": "Inspect assessments and validated findings",
+      "description": "Connects Claude Code or Codex to XBOW over MCP or REST API to review authorized assets, security assessments, and working exploit proofs."
+    },
+    {
+      "id": "retest-remediated-vulns",
+      "name": "Validate deployed security fixes",
+      "description": "Automates penetration testing against scoped web apps and APIs and re-tests deployed fixes to confirm vulnerabilities are closed."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://console.xbow.com/api/mcp",
+  "quickstartUrl": "https://docs.xbow.com/console/get-started/console-quickstart/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.398Z",
+  "updatedAt": "2027-01-01T00:38:41.398Z",
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Enterprise onboarding is required to authorize target assets and access the XBOW Console API and MCP server."
+  ]
+}

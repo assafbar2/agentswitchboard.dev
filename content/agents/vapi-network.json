@@ -1,0 +1,67 @@
+{
+  "id": "vapi-network",
+  "name": "vAPI Network",
+  "slug": "vapi-network",
+  "description": "Settles agent task bounties from USDC escrow on Base and pays x402 APIs per request using a local wallet via CLI, MCP, and SDK.",
+  "providerName": "vAPI Network",
+  "providerUrl": "https://github.com/vAPI-Network",
+  "agentUrl": "https://vapinetwork.ai/",
+  "categories": [
+    "commerce-payments",
+    "infrastructure"
+  ],
+  "tags": [
+    "x402",
+    "usdc",
+    "escrow",
+    "agent-payments",
+    "local-mcp",
+    "base"
+  ],
+  "skills": [
+    {
+      "id": "manage-escrow-tasks",
+      "name": "Manage Escrow Tasks",
+      "description": "Searches open tasks, posts bounties, submits proposals, and claims USDC escrow payouts via local MCP tools."
+    },
+    {
+      "id": "pay-x402-apis",
+      "name": "Discover and Pay x402 APIs",
+      "description": "Searches API listings, inspects request contracts, and pays per-request x402 charges under local wallet spend caps."
+    },
+    {
+      "id": "route-model-access",
+      "name": "Buy Model Access",
+      "description": "Purchases OpenAI- and Anthropic-compatible LLM inference through the vAPI Router using the encrypted local wallet."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm i -g vapi-network"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.672Z",
+  "updatedAt": "2027-01-01T00:38:40.672Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Node.js 22 or newer; payments settle in USDC on Base (Arc is opt-in)",
+    "Router, Stake, and Tasks write actions require linking a vAPI account; unrelated to voice company Vapi.ai"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "dive-makeup",
+  "name": "Dive Makeup",
+  "slug": "dive-makeup",
+  "description": "Runs a pure-Go cross-platform desktop voice and screen-control agent with click-through annotations, BYOK models, and an MCP server.",
+  "providerName": "web-casa",
+  "providerUrl": "https://github.com/web-casa",
+  "agentUrl": "https://dive.makeup/",
+  "categories": [
+    "browser-computer",
+    "voice-messaging"
+  ],
+  "tags": [
+    "computer-use",
+    "voice-control",
+    "desktop-agent",
+    "golang",
+    "mcp-server",
+    "byok"
+  ],
+  "skills": [
+    {
+      "id": "guide-and-act-on-desktop",
+      "name": "Annotate and control desktop screens",
+      "description": "Observes the desktop screen in real time, highlights UI targets with click-through annotations, or executes actions with instant Esc abort."
+    },
+    {
+      "id": "serve-go-mcp-host",
+      "name": "Expose desktop capabilities over MCP",
+      "description": "Runs a local Go MCP 2.0 server over stdio and loopback HTTP/SSE with observe-first safety guards and BYOK model routing."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:41.194Z",
+  "updatedAt": "2027-01-01T00:38:41.194Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires macOS 14+, Windows, or Linux and a user-supplied model API key or local Ollama endpoint."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "claude-tap",
+  "name": "claude-tap",
+  "slug": "claude-tap",
+  "description": "Intercepts and displays live API traffic, prompts, tool calls, and request diffs from coding agent CLIs in a local trace viewer proxy.",
+  "providerName": "liaohch3",
+  "providerUrl": "https://github.com/liaohch3",
+  "agentUrl": "https://github.com/liaohch3/claude-tap",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "trace-viewer",
+    "llm-proxy",
+    "api-debugging",
+    "agent-observability",
+    "coding-agents",
+    "request-diff"
+  ],
+  "skills": [
+    {
+      "id": "intercept-agent-traffic",
+      "name": "Intercept Agent Traffic",
+      "description": "Captures coding agent CLI traffic locally to inspect system prompts, tool schemas, tool calls, and streaming responses."
+    },
+    {
+      "id": "inspect-context-diffs",
+      "name": "Inspect Context Diffs",
+      "description": "Compares adjacent LLM API requests in a structured diff view to track how conversation context changes across turns."
+    },
+    {
+      "id": "track-token-usage",
+      "name": "Track Token Usage",
+      "description": "Monitors token counts and raw HTTP trace evidence across Claude Code, Codex CLI, Gemini CLI, and Cursor CLI."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install claude-tap"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.896Z",
+  "updatedAt": "2027-01-01T00:38:40.896Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

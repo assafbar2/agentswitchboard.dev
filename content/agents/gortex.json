@@ -1,0 +1,58 @@
+{
+  "id": "gortex",
+  "name": "Gortex",
+  "slug": "gortex",
+  "description": "Indexes multi-repository codebases across 258+ languages into a local real-time knowledge graph so coding agents query exact callers over MCP and CLI.",
+  "providerName": "zzet",
+  "providerUrl": "https://github.com/zzet",
+  "agentUrl": "https://gortex.dev/",
+  "categories": [
+    "code-devtools",
+    "memory-state"
+  ],
+  "tags": [
+    "code-graph",
+    "code-intelligence",
+    "blast-radius",
+    "knowledge-graph",
+    "local-mcp",
+    "multi-repo"
+  ],
+  "skills": [
+    {
+      "id": "query-code-graph",
+      "name": "Query Code Graph",
+      "description": "Queries exact symbol source, callers, types, and blast radius across repositories in a single MCP or CLI graph call."
+    },
+    {
+      "id": "trace-cross-service-contracts",
+      "name": "Trace Service Contracts",
+      "description": "Matches HTTP routes, gRPC, GraphQL, message topics, WebSocket events, and OpenAPI contracts across repositories."
+    },
+    {
+      "id": "watch-live-edits",
+      "name": "Watch Live Edits",
+      "description": "Updates the local knowledge graph automatically on file saves and editor-buffer overlays with index freshness reporting."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.953Z",
+  "updatedAt": "2027-01-01T00:38:40.953Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

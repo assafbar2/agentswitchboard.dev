@@ -1,0 +1,62 @@
+{
+  "id": "skillshare-cli",
+  "name": "skillshare",
+  "slug": "skillshare-cli",
+  "description": "Synchronizes agent skills, rules, hooks, and MCP configs across Claude Code, Codex, Cursor, Pi, and OpenCode with one CLI and security audits.",
+  "providerName": "runkids",
+  "providerUrl": "https://github.com/runkids",
+  "agentUrl": "https://skillshare.runkids.cc/",
+  "categories": [
+    "code-devtools",
+    "productivity"
+  ],
+  "tags": [
+    "skills-manager",
+    "config-sync",
+    "mcp-config",
+    "cli",
+    "team-sharing",
+    "golang"
+  ],
+  "skills": [
+    {
+      "id": "sync-agent-configs",
+      "name": "Sync Skills and MCP Configs",
+      "description": "Links skills, rules, hooks, and MCP server entries from one source folder across Claude, Cursor, Codex, Gemini, and OpenCode."
+    },
+    {
+      "id": "audit-installed-skills",
+      "name": "Audit Installed Skills",
+      "description": "Scans newly installed third-party skills for security findings and blocks installs when critical issues are detected."
+    },
+    {
+      "id": "share-team-skill-repos",
+      "name": "Share Team Skill Repositories",
+      "description": "Pushes, pulls, diffs, and tracks shared skill collections across GitHub, GitLab, or self-hosted Git remotes."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install skillshare"
+  },
+  "quickstartUrl": "https://skillshare.runkids.cc/docs",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.831Z",
+  "updatedAt": "2027-01-01T00:38:40.831Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ]
+}

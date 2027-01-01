@@ -1,0 +1,62 @@
+{
+  "id": "google-cage",
+  "name": "Google CAGE",
+  "slug": "google-cage",
+  "description": "Enforces deterministic policy pipelines, hard budget limits, and signed tamper-evident receipts over every agent action.",
+  "providerName": "Google",
+  "providerUrl": "https://google.com",
+  "agentUrl": "https://github.com/google/cybernetic-agent-governance-engine",
+  "categories": [
+    "security",
+    "agent-identity"
+  ],
+  "tags": [
+    "agent-governance",
+    "policy-engine",
+    "signed-receipts",
+    "audit-trail",
+    "budget-limits",
+    "langgraph"
+  ],
+  "skills": [
+    {
+      "id": "signed-routing-seals",
+      "name": "Signed Action Routing Seals",
+      "description": "Issues single-use asymmetrically signed seals before any tool actuation executes, blocking unapproved agent actions."
+    },
+    {
+      "id": "hash-chained-decision-ledger",
+      "name": "Hash-Chained Decision Receipts",
+      "description": "Records ALLOW, DENY, DEFER, and REQUIRE_APPROVAL outcomes in an externally verifiable hash-chained evidence stream."
+    },
+    {
+      "id": "atomic-budget-barriers",
+      "name": "Atomic Budget Barriers",
+      "description": "Checks and commits hard arithmetic spend and safety limits atomically in the state store without an LLM in the path."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.542Z",
+  "updatedAt": "2027-01-01T00:38:40.542Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Reference architecture only; not an officially supported Google product."
+  ]
+}

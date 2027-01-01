@@ -1,0 +1,61 @@
+{
+  "id": "fastsh",
+  "name": "fastsh",
+  "slug": "fastsh",
+  "description": "Accelerates Windows coding agents with a persistent Rust command runner, 59 built-in tools, parallel batching, web distiller, and MCP server.",
+  "providerName": "QwinkleTee",
+  "providerUrl": "https://github.com/QwinkleTee",
+  "agentUrl": "https://github.com/QwinkleTee/fastsh",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "windows-shell",
+    "command-runner",
+    "rust",
+    "web-distiller",
+    "local-mcp",
+    "batch-execution"
+  ],
+  "skills": [
+    {
+      "id": "execute-persistent-commands",
+      "name": "Execute Persistent Commands",
+      "description": "Runs 59 built-in developer tools and shell commands in a persistent Windows process with zero shell startup delay."
+    },
+    {
+      "id": "batch-parallel-commands",
+      "name": "Batch Parallel Commands",
+      "description": "Executes 10 to 15 independent commands in one run_batch call and closes hanging child pipes after 150 ms."
+    },
+    {
+      "id": "distill-web-pages",
+      "name": "Distill Web Pages",
+      "description": "Summarizes fetched web pages into compact structural maps under 8.8 KB via smart_digest for targeted section reads."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.984Z",
+  "updatedAt": "2027-01-01T00:38:40.984Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Windows 10/11 only; distributed as a standalone native Windows Rust executable."
+  ]
+}

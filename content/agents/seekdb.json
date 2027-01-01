@@ -1,0 +1,64 @@
+{
+  "id": "seekdb",
+  "name": "seekdb",
+  "slug": "seekdb",
+  "description": "Unifies vector, full-text, and structured SQL search in a MySQL-compatible embedded or server database with copy-on-write agent sandboxes.",
+  "providerName": "OceanBase",
+  "providerUrl": "https://github.com/oceanbase",
+  "agentUrl": "https://www.seekdb.ai/",
+  "categories": [
+    "vector-databases",
+    "memory-state"
+  ],
+  "tags": [
+    "vector-search",
+    "hybrid-search",
+    "mysql-compatible",
+    "embedded-database",
+    "copy-on-write",
+    "rag"
+  ],
+  "skills": [
+    {
+      "id": "query-hybrid-search",
+      "name": "Query Hybrid Search",
+      "description": "Combines vector similarity, full-text search, and structured SQL scalar filters in a single MySQL-compatible query."
+    },
+    {
+      "id": "fork-agent-sandboxes",
+      "name": "Fork Agent Sandboxes",
+      "description": "Creates copy-on-write FORK and MERGE database sandboxes so agents safely explore and revert state changes."
+    },
+    {
+      "id": "embed-agent-storage",
+      "name": "Embed Agent Storage",
+      "description": "Runs an ACID search database embedded inside Python or Node.js processes or as a standalone MySQL-protocol server."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install seekdb"
+  },
+  "quickstartUrl": "https://docs.seekdb.ai/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.911Z",
+  "updatedAt": "2027-01-01T00:38:40.911Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gptme",
+  "name": "gptme",
+  "slug": "gptme",
+  "description": "Executes coding and knowledge tasks in the terminal using local shell, Python, web, and vision tools with Git-tracked persistent memory.",
+  "providerName": "Superuser Labs",
+  "providerUrl": "https://github.com/gptme",
+  "agentUrl": "https://gptme.org/",
+  "categories": [
+    "autonomous-agents",
+    "code-devtools"
+  ],
+  "tags": [
+    "terminal-agent",
+    "coding-cli",
+    "local-first",
+    "python",
+    "autonomous-loop",
+    "open-source"
+  ],
+  "skills": [
+    {
+      "id": "execute-local-tools",
+      "name": "Execute Shell and Python Tools",
+      "description": "Runs shell commands, edits files, executes Python code, and browses web pages directly from local or headless terminals."
+    },
+    {
+      "id": "run-persistent-agent-loops",
+      "name": "Run Scheduled Autonomous Loops",
+      "description": "Maintains Git-tracked journals, lessons, and task queues on systemd or launchd schedules across multi-agent workspaces."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pipx install gptme"
+  },
+  "quickstartUrl": "https://gptme.org/docs/getting-started.html",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.728Z",
+  "updatedAt": "2027-01-01T00:38:40.728Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

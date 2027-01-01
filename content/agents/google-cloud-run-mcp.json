@@ -1,0 +1,62 @@
+{
+  "id": "google-cloud-run-mcp",
+  "name": "Google Cloud Run MCP Server",
+  "slug": "google-cloud-run-mcp",
+  "description": "Deploys code and local folders to Google Cloud Run and inspects services and logs via an official MCP server.",
+  "providerName": "Google Cloud",
+  "providerUrl": "https://cloud.google.com",
+  "agentUrl": "https://github.com/GoogleCloudPlatform/cloud-run-mcp",
+  "categories": [
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "google-cloud-run",
+    "deployment",
+    "mcp-server",
+    "serverless",
+    "google-cloud",
+    "service-logs"
+  ],
+  "skills": [
+    {
+      "id": "deploy-to-cloud-run",
+      "name": "Deploy to Cloud Run",
+      "description": "Deploys file contents or local project folders directly to Google Cloud Run services from any MCP client."
+    },
+    {
+      "id": "inspect-services-and-logs",
+      "name": "Inspect Services and Logs",
+      "description": "Lists Cloud Run services by project and region, retrieves service metadata, and fetches runtime logs and errors."
+    },
+    {
+      "id": "manage-gcp-projects",
+      "name": "Manage GCP Projects",
+      "description": "Lists available Google Cloud projects and creates new projects attached to an available billing account locally."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y @google-cloud/cloud-run-mcp",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.414Z",
+  "updatedAt": "2027-01-01T00:38:40.414Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Local-folder deployment, project listing, and project creation tools only run in local mode."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "aws-iam-policy-autopilot",
+  "name": "AWS IAM Policy Autopilot",
+  "slug": "aws-iam-policy-autopilot",
+  "description": "Analyzes application code and Terraform plans locally to generate baseline AWS IAM policies via CLI or MCP.",
+  "providerName": "AWS Labs",
+  "providerUrl": "https://aws.amazon.com",
+  "agentUrl": "https://github.com/awslabs/iam-policy-autopilot",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "aws-iam",
+    "policy-generation",
+    "static-analysis",
+    "mcp-server",
+    "terraform",
+    "cloud-security"
+  ],
+  "skills": [
+    {
+      "id": "static-code-iam-generation",
+      "name": "Static Code IAM Generation",
+      "description": "Scans Python, Go, TypeScript, JavaScript, Java, and Rust source files locally to synthesize baseline AWS IAM policies."
+    },
+    {
+      "id": "terraform-plan-policy-synthesis",
+      "name": "Terraform Plan Policy Synthesis",
+      "description": "Maps Terraform JSON plan resources and AWS CLI shell scripts to required least-privilege identity-based IAM actions."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "uvx iam-policy-autopilot mcp-server",
+  "install": {
+    "type": "pip",
+    "command": "pip install iam-policy-autopilot"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.433Z",
+  "updatedAt": "2027-01-01T00:38:40.433Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

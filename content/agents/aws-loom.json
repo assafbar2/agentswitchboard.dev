@@ -1,0 +1,61 @@
+{
+  "id": "aws-loom",
+  "name": "Loom for AWS",
+  "slug": "aws-loom",
+  "description": "Deploys, governs, evaluates, and cost-tracks multi-team AI agents on Amazon Bedrock AgentCore from one management plane.",
+  "providerName": "AWS Labs",
+  "providerUrl": "https://aws.amazon.com",
+  "agentUrl": "https://github.com/awslabs/loom",
+  "categories": [
+    "orchestration",
+    "infrastructure"
+  ],
+  "tags": [
+    "amazon-bedrock",
+    "agentcore",
+    "governance",
+    "cost-attribution",
+    "multi-tenant",
+    "aws-iam"
+  ],
+  "skills": [
+    {
+      "id": "agentcore-provisioning",
+      "name": "AgentCore Provisioning",
+      "description": "Provisions IAM execution roles, OAuth2 credential providers, log groups, and group tags for multi-team Bedrock agents."
+    },
+    {
+      "id": "pre-ship-agent-gating",
+      "name": "Pre-Ship Evaluation Gating",
+      "description": "Runs AgentCore evaluator test cases against live agents and gates releases on pass/fail thresholds with judge history."
+    },
+    {
+      "id": "tool-governance-and-cost",
+      "name": "Tool Governance and Cost Tracking",
+      "description": "Enforces AWS Agent Registry approvals, human-in-the-loop tool policies, audit trails, and per-agent token cost tracking."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.503Z",
+  "updatedAt": "2027-01-01T00:38:40.503Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted"
+  ],
+  "limitations": [
+    "Requires an AWS account configured for Amazon Bedrock AgentCore."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "grafana-agento11y",
+  "name": "Grafana Agent Observability",
+  "slug": "grafana-agento11y",
+  "description": "Captures coding-agent sessions and OpenTelemetry GenAI traces, token usage, costs, and evals into Grafana Cloud.",
+  "providerName": "Grafana Labs",
+  "providerUrl": "https://grafana.com",
+  "agentUrl": "https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/",
+  "categories": [
+    "infrastructure",
+    "data-analytics"
+  ],
+  "tags": [
+    "grafana",
+    "agent-observability",
+    "opentelemetry",
+    "cost-tracking",
+    "tracing",
+    "coding-agents"
+  ],
+  "skills": [
+    {
+      "id": "coding-session-capture",
+      "name": "Coding Session Capture",
+      "description": "Wraps Claude Code, Codex, Copilot CLI, OpenCode, and other coding agents via the agento11y launcher to log usage."
+    },
+    {
+      "id": "otel-genai-instrumentation",
+      "name": "OTel GenAI Instrumentation",
+      "description": "Exports prompts, tool calls, token counts, costs, and evals via OpenTelemetry GenAI spans or multi-language SDKs."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "brew",
+    "command": "brew install grafana/grafana/agento11y"
+  },
+  "quickstartUrl": "https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/get-started/opentelemetry/",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.484Z",
+  "updatedAt": "2027-01-01T00:38:40.484Z",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "hosted",
+    "local"
+  ],
+  "limitations": [
+    "Sends telemetry to Grafana Cloud Agent Observability; Hermes requires a separate Python plugin."
+  ]
+}

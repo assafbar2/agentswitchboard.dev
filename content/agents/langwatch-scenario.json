@@ -1,0 +1,56 @@
+{
+  "id": "langwatch-scenario",
+  "name": "Scenario",
+  "slug": "langwatch-scenario",
+  "description": "Simulates multi-turn users and edge cases to test and judge AI agent behavior inside pytest, Vitest, and CI pipelines across Python, TS, and Go.",
+  "providerName": "LangWatch",
+  "providerUrl": "https://github.com/langwatch",
+  "agentUrl": "https://langwatch.ai/scenario/",
+  "categories": [
+    "code-devtools"
+  ],
+  "tags": [
+    "agent-testing",
+    "simulation",
+    "pytest",
+    "vitest",
+    "multi-turn-evals",
+    "red-teaming"
+  ],
+  "skills": [
+    {
+      "id": "simulate-multi-turn-users",
+      "name": "Simulate multi-turn user conversations",
+      "description": "Drives realistic user simulator agents against any agent implementing call() to test edge cases, tool calls, and multimodal turns."
+    },
+    {
+      "id": "assert-and-judge-runs",
+      "name": "Run scripted assertions and LLM judges",
+      "description": "Combines deterministic tool-call assertions with judge agents inside pytest or Vitest suites, including red-teaming and SSE testing."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "pnpm install @langwatch/scenario vitest"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.344Z",
+  "updatedAt": "2027-01-01T00:38:41.344Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ]
+}

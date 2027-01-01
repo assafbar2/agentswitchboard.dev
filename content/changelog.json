@@ -1,6 +1,1252 @@
 [
   {
     "action": "removed",
+    "slug": "unquant",
+    "name": "Unquant",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "removed",
+    "slug": "explorium-agentsource-mcp",
+    "name": "Explorium AgentSource MCP",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "updated",
+    "slug": "openpencil-zseven",
+    "name": "OP Studio",
+    "note": "accessMethods updated",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "updated",
+    "slug": "openpencil-zseven",
+    "name": "OP Studio",
+    "note": "agentUrl updated",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "updated",
+    "slug": "openpencil-zseven",
+    "name": "OP Studio",
+    "note": "name updated",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "updated",
+    "slug": "backblaze-b2-mcp",
+    "name": "Backblaze B2 MCP",
+    "note": "agentUrl updated",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "xbow",
+    "name": "XBOW",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "torq-mcp",
+    "name": "Torq MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "nekuda",
+    "name": "Nekuda",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "cubic-mcp",
+    "name": "cubic MCP",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "doppler",
+    "name": "Doppler",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "revyl",
+    "name": "Revyl",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "plumb",
+    "name": "Plumb",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "mcp-framework",
+    "name": "MCP Framework",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "sandboxd",
+    "name": "sandboxd",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "langwatch-scenario",
+    "name": "Scenario",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "lumreels",
+    "name": "LumReels",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "opencrabs",
+    "name": "OpenCrabs",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "judgment-labs",
+    "name": "Judgment Labs (Judgeval)",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "useagent",
+    "name": "UseAgent",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "pipelock",
+    "name": "Pipelock",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "gguf-radar",
+    "name": "GGUF Radar",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "mcp-gateway-registry",
+    "name": "MCP Gateway Registry",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agenticos",
+    "name": "AgenticOS",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "apify-mcpc",
+    "name": "mcpc",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "second-brain-for-ai",
+    "name": "Second Brain for AI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "okou",
+    "name": "Okou",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "computer-use-linux",
+    "name": "computer-use-linux",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "obelisk-context",
+    "name": "Obelisk",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "droidpod",
+    "name": "DroidPod",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "cuga-agent",
+    "name": "CUGA",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "prismor",
+    "name": "Prismor",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "chorus-aidlc",
+    "name": "Chorus",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "testzeus-hercules",
+    "name": "TestZeus Hercules",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "tanstack-cli",
+    "name": "TanStack CLI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "scansci-pdf",
+    "name": "ScanSci PDF",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "autocontext",
+    "name": "autocontext",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "imsg",
+    "name": "imsg",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "paperbat",
+    "name": "Paperbat",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agenticx",
+    "name": "AgenticX",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "fastctx",
+    "name": "Fastctx",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agentconnect",
+    "name": "AgentConnect",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "dive-makeup",
+    "name": "Dive Makeup",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "ai-jail",
+    "name": "ai-jail",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openappa",
+    "name": "OpenAPPA",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "bub-agent",
+    "name": "Bub",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "anomaly-browse",
+    "name": "Browse (Anomaly)",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "rustxng",
+    "name": "RustXNG",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "spec-kitty",
+    "name": "Spec Kitty",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "rust-blender-mcp",
+    "name": "rust-blender-mcp",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "backplane-cad",
+    "name": "Backplane",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "cozyclay",
+    "name": "CozyClay",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "iwe",
+    "name": "IWE",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "sweetpad",
+    "name": "SweetPad",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openadapt",
+    "name": "OpenAdapt",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "ontology-anything",
+    "name": "Ontology Anything",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "cedar-policy",
+    "name": "Cedar",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "trpc-agent-go",
+    "name": "tRPC-Agent-Go",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "gitguardian",
+    "name": "GitGuardian",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "deja-vu-memory",
+    "name": "Deja Vu",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "0security",
+    "name": "0security",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "rustyard",
+    "name": "Rustyard",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openosint",
+    "name": "OpenOSINT",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "scenario-blender-mcp",
+    "name": "Scenario for Blender",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agent-safehouse",
+    "name": "Agent Safehouse",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "mirabase",
+    "name": "Mirabase",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openboard",
+    "name": "OpenBoard",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "nexting",
+    "name": "Nexting",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "cc-safety-net",
+    "name": "CC Safety Net",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "baguette",
+    "name": "Baguette",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "memmy-agent",
+    "name": "Memmy",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "langalpha",
+    "name": "LangAlpha",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agent-hud",
+    "name": "Agent HUD",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "waku-agent",
+    "name": "Waku Agent",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "docmd",
+    "name": "docmd",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agentfield",
+    "name": "AgentField",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "mcp-excalidraw",
+    "name": "Excalidraw MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "tirith",
+    "name": "tirith",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "webcmd",
+    "name": "Webcmd",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "memoh",
+    "name": "Memoh",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "helix-foundry",
+    "name": "Helix Foundry",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "jcodemunch-mcp",
+    "name": "jCodeMunch MCP",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "fastsh",
+    "name": "fastsh",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "autocua",
+    "name": "AutoCua",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "sleepytoken",
+    "name": "sleepytoken",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "moltis",
+    "name": "Moltis",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "doop",
+    "name": "Doop",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "seep-reverse-lab",
+    "name": "Seep Reverse Lab",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "gortex",
+    "name": "Gortex",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "vexa",
+    "name": "Vexa",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "memsearch",
+    "name": "memsearch",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "manimgx",
+    "name": "ManimGX",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openlit",
+    "name": "OpenLIT",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "cloudroom",
+    "name": "Cloudroom",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "toolknit",
+    "name": "ToolKnit",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "ralph-orchestrator",
+    "name": "Ralph Orchestrator",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "seekdb",
+    "name": "seekdb",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "powercontext",
+    "name": "PowerContext",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "arxiv-mcp-server",
+    "name": "arXiv MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "claude-tap",
+    "name": "claude-tap",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "socraticode",
+    "name": "SocratiCode",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "qawolf-cli",
+    "name": "QA Wolf CLI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "qwen-audio-agent",
+    "name": "Qwen Audio Agent",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "mobile-use",
+    "name": "mobile-use",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "acpx",
+    "name": "acpx",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "trustgraph",
+    "name": "TrustGraph",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "open-ontologies",
+    "name": "Open Ontologies",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "laravel-boost",
+    "name": "Laravel Boost",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "trulens",
+    "name": "TruLens",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "simbox",
+    "name": "simbox",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agentenv",
+    "name": "AgentENV",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "skillshare-cli",
+    "name": "skillshare",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "tracecat",
+    "name": "Tracecat",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "mirage-agentvfs",
+    "name": "Mirage",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "lean-ctx",
+    "name": "LeanCTX",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "letta-code",
+    "name": "Letta Code",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "biomni",
+    "name": "Biomni",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "kicad-mcp-server",
+    "name": "KiCAD MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "penguin-harness",
+    "name": "Penguin Harness",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "playwriter",
+    "name": "Playwriter",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "spec-workflow-mcp",
+    "name": "Spec Workflow MCP",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "holmesgpt",
+    "name": "HolmesGPT",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "freehire",
+    "name": "freehire.me",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "docetl",
+    "name": "DocETL",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "optillm",
+    "name": "OptiLLM",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "dembrandt",
+    "name": "Dembrandt",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "mercury-agent",
+    "name": "Mercury Agent",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "dingtalk-workspace-cli",
+    "name": "DingTalk Workspace CLI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "zvec-grep",
+    "name": "zvec-grep",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "godot-ai",
+    "name": "Godot AI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "gptme",
+    "name": "gptme",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "longmemory",
+    "name": "LongMemory",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "x-cmd",
+    "name": "X-CMD",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "api-anything",
+    "name": "API Anything",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "langwatch",
+    "name": "LangWatch",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "pomerium",
+    "name": "Pomerium",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "quiet-md",
+    "name": "Quiet",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "zenml",
+    "name": "ZenML",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openfga",
+    "name": "OpenFGA",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "ardia-browser",
+    "name": "Ardia",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "vapi-network",
+    "name": "vAPI Network",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "zword",
+    "name": "Zword",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "deskdive",
+    "name": "DeskDive",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "evidently",
+    "name": "Evidently",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "dubias",
+    "name": "Dubias",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "bla-agents",
+    "name": "BLA (Blind LLM Agents)",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "opensky",
+    "name": "Opensky",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "logto",
+    "name": "Logto",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "freebuff",
+    "name": "Freebuff",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "infisical",
+    "name": "Infisical",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "sculta",
+    "name": "Sculta",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "freefall",
+    "name": "Freefall",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "gitnexus",
+    "name": "GitNexus",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "remotion",
+    "name": "Remotion",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "vanta-mcp",
+    "name": "Vanta MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "upwind-mcp",
+    "name": "Upwind Security",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "splunk-agent-observability",
+    "name": "Splunk Agent Observability",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "drata-mcp",
+    "name": "Drata MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "chainguard",
+    "name": "Chainguard",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-fsq",
+    "name": "Microsoft FSQ",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "google-aetherux",
+    "name": "Google AetherUX",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "sap-astonish",
+    "name": "SAP Astonish",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "brave-bravebot",
+    "name": "Brave bravebot",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "hashicorp-vault-mcp",
+    "name": "HashiCorp Vault MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "netlify-axis",
+    "name": "Netlify AXIS",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "google-k8s-aibom",
+    "name": "Google Cloud k8s-aibom",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "google-cage",
+    "name": "Google CAGE",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "google-deepmind-amplio",
+    "name": "Google DeepMind Amplio",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "ant-ai-vision",
+    "name": "Ant AI Vision",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "clickhouse-nerve",
+    "name": "ClickHouse Nerve",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "azure-aks-mcp",
+    "name": "Azure AKS MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "nvidia-nemo-helix",
+    "name": "NVIDIA NeMo Helix",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "alibaba-neug",
+    "name": "Alibaba NeuG",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "traceloop-opentelemetry-mcp",
+    "name": "Traceloop OpenTelemetry MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "aws-loom",
+    "name": "Loom for AWS",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "perplexity-cli",
+    "name": "Perplexity CLI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openai-guardrails",
+    "name": "OpenAI Guardrails",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "strands-evals",
+    "name": "Strands Evals SDK",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "grafana-agento11y",
+    "name": "Grafana Agent Observability",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "nvidia-nemo-relay",
+    "name": "NVIDIA NeMo Relay",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "alibaba-loongsuite-pilot",
+    "name": "Alibaba LoongSuite Pilot",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "strands-shell",
+    "name": "Strands Shell",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "volcengine-veadk",
+    "name": "Volcengine ADK (VeADK)",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "block-ghost",
+    "name": "Block Ghost",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "clickhouse-loom",
+    "name": "ClickHouse Loom",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "minimax-openagentcore",
+    "name": "MiniMax OpenAgentCore",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-rampart",
+    "name": "Microsoft RAMPART",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "huggingface-safeagents",
+    "name": "Hugging Face SafeAgents",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "aws-iam-policy-autopilot",
+    "name": "AWS IAM Policy Autopilot",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-conductor",
+    "name": "Microsoft Conductor",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "vercel-screen-relay",
+    "name": "Vercel screen-relay",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-debugmcp",
+    "name": "Microsoft DebugMCP",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "google-cloud-run-mcp",
+    "name": "Google Cloud Run MCP Server",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "google-three-live",
+    "name": "Google Three-Live",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "openai-secure-mcp-tunnel",
+    "name": "OpenAI Secure MCP Tunnel Client",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "grafana-gcx",
+    "name": "Grafana gcx CLI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "huggingface-repo2rlenv",
+    "name": "Hugging Face Repo2RLEnv",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-nvx",
+    "name": "Microsoft NVX",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "microsoft-wassette",
+    "name": "Microsoft Wassette",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "nvidia-autofa",
+    "name": "NVIDIA AutoFA",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "datadog-pup",
+    "name": "Datadog Pup CLI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "google-genmedia-creative-studio",
+    "name": "Google Cloud GenMedia Creative Studio",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "nvidia-nemo-gym",
+    "name": "NVIDIA NeMo Gym",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "agensh",
+    "name": "Agensh",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "nvidia-oo-agents",
+    "name": "NVIDIA OO-Agents",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "tencent-loopforge",
+    "name": "Tencent LoopForge",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "added",
+    "slug": "playwright-cli",
+    "name": "Playwright CLI",
+    "date": "2027-01-01"
+  },
+  {
+    "action": "removed",
     "slug": "flowise",
     "name": "Flowise",
     "date": "2026-12-26"

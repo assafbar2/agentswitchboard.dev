@@ -1,0 +1,58 @@
+{
+  "id": "vanta-mcp",
+  "name": "Vanta MCP Server",
+  "slug": "vanta-mcp",
+  "description": "Queries compliance controls, failing security tests, and audit posture through Vanta's official OAuth remote MCP server and API.",
+  "providerName": "Vanta",
+  "providerUrl": "https://www.vanta.com",
+  "agentUrl": "https://developer.vanta.com/docs/vanta-mcp",
+  "categories": [
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "compliance",
+    "security-audits",
+    "grc",
+    "remote-mcp",
+    "oauth2",
+    "vanta"
+  ],
+  "skills": [
+    {
+      "id": "query-compliance-controls",
+      "name": "Query Compliance Controls",
+      "description": "Retrieves Vanta compliance controls, policy status, and audit evidence scoped to the authenticated user's role."
+    },
+    {
+      "id": "remediate-failing-tests",
+      "name": "Remediate Failing Tests",
+      "description": "Inspects failing Vanta security checks and guides remediation actions across connected infrastructure via MCP."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://mcp.vanta.com/mcp",
+  "quickstartUrl": "https://developer.vanta.com/docs/vanta-mcp",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.601Z",
+  "updatedAt": "2027-01-01T00:38:40.601Z",
+  "openSource": false,
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Remote MCP server is in beta and lacks a read-only mode or per-connection tool subset restrictions",
+    "Refresh tokens are single-use; replaying an expired token revokes the session and requires signing in again"
+  ]
+}

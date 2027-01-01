@@ -1,0 +1,61 @@
+{
+  "id": "minimax-openagentcore",
+  "name": "MiniMax OpenAgentCore",
+  "slug": "minimax-openagentcore",
+  "description": "Runs long-session AI agents across stateless runners and isolated Docker sandboxes on self-hosted infrastructure.",
+  "providerName": "MiniMax AI",
+  "providerUrl": "https://www.minimax.io",
+  "agentUrl": "https://github.com/MiniMax-AI/OpenAgentCore",
+  "categories": [
+    "orchestration",
+    "infrastructure"
+  ],
+  "tags": [
+    "agent-runtime",
+    "sandbox",
+    "self-hosted",
+    "long-sessions",
+    "sub-agents",
+    "golang"
+  ],
+  "skills": [
+    {
+      "id": "event-logged-session-runs",
+      "name": "Event-Logged Session Runs",
+      "description": "Executes durable long-running agent sessions on stateless runners backed by a single event log for automatic failover."
+    },
+    {
+      "id": "sandboxed-subagent-scaling",
+      "name": "Sandboxed Sub-Agent Scaling",
+      "description": "Splits tasks across leased sub-agents in isolated CPU- and memory-bounded sandboxes with pluggable models and MCP."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://openagentcore.dev/cli.sh | bash"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.448Z",
+  "updatedAt": "2027-01-01T00:38:40.448Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "self-hosted"
+  ],
+  "limitations": [
+    "Quickstart requires Linux with Docker for sandboxed agent sessions."
+  ]
+}

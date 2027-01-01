@@ -1,0 +1,64 @@
+{
+  "id": "google-aetherux",
+  "name": "Google AetherUX",
+  "slug": "google-aetherux",
+  "description": "Verifies, repairs, and pixel-fits AI-generated Compose, SwiftUI, React, and Flutter UIs natively via a Rust MCP server.",
+  "providerName": "Google",
+  "providerUrl": "https://google.com",
+  "agentUrl": "https://github.com/google/aetherux",
+  "categories": [
+    "code-devtools",
+    "browser-computer"
+  ],
+  "tags": [
+    "ui-verification",
+    "mcp-server",
+    "rust",
+    "jetpack-compose",
+    "swiftui",
+    "visual-testing"
+  ],
+  "skills": [
+    {
+      "id": "aether-inspect-audit",
+      "name": "Layout and Accessibility Audit",
+      "description": "Measures PNG or Figma exports and audits rendered screens for WCAG AA contrast, tap targets, overlap, scaling, and RTL."
+    },
+    {
+      "id": "aether-validate-and-fix",
+      "name": "Zero-Token UI Repair",
+      "description": "Validates Compose, SwiftUI, React, Flutter, and A2UI syntax and fixes mechanical compiler findings without model tokens."
+    },
+    {
+      "id": "aether-pixel-fit",
+      "name": "Numeric Style Pixel Fitting",
+      "description": "Tunes spacing, padding, font size, and dimensions mechanically to align rendered screens with design mockups."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "mcpCommand": "npx -y @aetherux/mcp",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.571Z",
+  "updatedAt": "2027-01-01T00:38:40.571Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Not an officially supported Google product.",
+    "Standalone mode targets self-contained AI-generated screens rather than arbitrary existing app code."
+  ]
+}

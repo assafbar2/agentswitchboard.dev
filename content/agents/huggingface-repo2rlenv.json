@@ -1,0 +1,61 @@
+{
+  "id": "huggingface-repo2rlenv",
+  "name": "Hugging Face Repo2RLEnv",
+  "slug": "huggingface-repo2rlenv",
+  "description": "Converts code repositories, trajectories, and PR diffs into verifiable Harbor RL environments for coding agents.",
+  "providerName": "Hugging Face",
+  "providerUrl": "https://huggingface.co",
+  "agentUrl": "https://github.com/huggingface/Repo2RLEnv",
+  "categories": [
+    "code-devtools",
+    "research"
+  ],
+  "tags": [
+    "reinforcement-learning",
+    "harbor",
+    "rl-environments",
+    "coding-benchmarks",
+    "hugging-face",
+    "verifiers"
+  ],
+  "skills": [
+    {
+      "id": "repo-to-harbor-generation",
+      "name": "Repo-to-Harbor Generation",
+      "description": "Builds verifiable Harbor RL tasks with starting workspaces, reference solutions, and test verifiers from git PR diffs."
+    },
+    {
+      "id": "oracle-task-validation",
+      "name": "Oracle Task Validation",
+      "description": "Validates generated coding-agent environments against reference oracle solutions before training or sharing on HF Hub."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pip install repo2rlenv"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.389Z",
+  "updatedAt": "2027-01-01T00:38:40.389Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.12+; anonymous usage reporting is on by default unless REPO2RLENV_USAGE=0."
+  ]
+}

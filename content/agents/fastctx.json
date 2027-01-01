@@ -1,0 +1,54 @@
+{
+  "id": "fastctx",
+  "name": "Fastctx",
+  "slug": "fastctx",
+  "description": "Routes coding-agent commands and file edits across your Windows, macOS, and Linux machines through a single context-efficient MCP `run` tool.",
+  "providerName": "yc-duan",
+  "providerUrl": "https://github.com/yc-duan",
+  "agentUrl": "https://github.com/yc-duan/fastctx",
+  "categories": [
+    "code-devtools",
+    "infrastructure"
+  ],
+  "tags": [
+    "mcp-server",
+    "remote-execution",
+    "multi-machine",
+    "shell",
+    "file-editing",
+    "context-efficiency"
+  ],
+  "skills": [
+    {
+      "id": "run-remote-commands",
+      "name": "Execute commands across machines",
+      "description": "Runs shell commands, edits files, copies artifacts, and leaves background jobs across desktops, laptops, and servers via one MCP tool."
+    },
+    {
+      "id": "connect-coding-agents",
+      "name": "Auto-configure installed coding agents",
+      "description": "Detects installed agents such as Claude Code, Codex, and Cursor, previews exact config diffs, and records all actions in per-machine Activity."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.205Z",
+  "updatedAt": "2027-01-01T00:38:41.205Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ]
+}

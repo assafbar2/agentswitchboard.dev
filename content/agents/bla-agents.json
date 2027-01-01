@@ -1,0 +1,65 @@
+{
+  "id": "bla-agents",
+  "name": "BLA (Blind LLM Agents)",
+  "slug": "bla-agents",
+  "description": "Hardens JavaScript, Electron, WebAssembly, Python, SQLite, model, and native binaries against AI reverse-engineering agents via MCP and CLI.",
+  "providerName": "qybaihe",
+  "providerUrl": "https://github.com/qybaihe",
+  "agentUrl": "https://bla.tools/",
+  "categories": [
+    "security",
+    "code-devtools"
+  ],
+  "tags": [
+    "binary-protection",
+    "obfuscation",
+    "anti-reverse-engineering",
+    "blue-team",
+    "local-mcp",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "harden-build-artifacts",
+      "name": "Harden Build Artifacts",
+      "description": "Applies counter-reverse-engineering layers across 26 artifact formats while preserving runtime behavioral equivalence."
+    },
+    {
+      "id": "benchmark-defense-suite",
+      "name": "Benchmark Defense Coverage",
+      "description": "Runs the local 16-target fixture benchmark to measure static analyzer disruption and token budget exhaustion."
+    },
+    {
+      "id": "verify-mcp-handshake",
+      "name": "Verify Protection and Restore",
+      "description": "Audits protected builds with dry-run previews, restores backups, and validates MCP server tool connectivity."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm i bla-agents"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.647Z",
+  "updatedAt": "2027-01-01T00:38:40.647Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Intended strictly for defensive hardening of software releases you own or are authorized to modify"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pomerium",
+  "name": "Pomerium",
+  "slug": "pomerium",
+  "description": "Secures internal and upstream Streamable HTTP MCP servers behind an identity-aware proxy with OAuth 2.1 and per-tool policies.",
+  "providerName": "Pomerium",
+  "providerUrl": "https://www.pomerium.com",
+  "agentUrl": "https://www.pomerium.com/docs/capabilities/mcp/reference",
+  "categories": [
+    "agent-identity",
+    "security",
+    "infrastructure"
+  ],
+  "tags": [
+    "mcp-gateway",
+    "zero-trust",
+    "oauth2",
+    "identity-proxy",
+    "policy-enforcement",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "protect-internal-mcp",
+      "name": "Protect Internal MCP Servers",
+      "description": "Proxies internal MCP servers externally behind zero-trust user authentication without modifying server auth code."
+    },
+    {
+      "id": "enforce-per-tool-policies",
+      "name": "Enforce Per-Tool Policies",
+      "description": "Evaluates Pomerium Policy Language rules on every MCP request to restrict which tools each identity can invoke."
+    },
+    {
+      "id": "broker-upstream-oauth",
+      "name": "Broker Upstream OAuth",
+      "description": "Manages OAuth 2.1 and Dynamic Client Registration flows between external MCP clients and protected upstream services."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://www.pomerium.com/docs/capabilities/mcp/reference",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.700Z",
+  "updatedAt": "2027-01-01T00:38:40.700Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "hosted"
+  ],
+  "limitations": [
+    "Source code is Apache-2.0 while official prebuilt binaries and container images use the modified Pomerium Community License 1.0"
+  ]
+}

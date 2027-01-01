@@ -1,0 +1,64 @@
+{
+  "id": "ralph-orchestrator",
+  "name": "Ralph Orchestrator",
+  "slug": "ralph-orchestrator",
+  "description": "Orchestrates autonomous coding agents in continuous hat-driven feedback loops from planning to verified completion in a Rust CLI.",
+  "providerName": "mikeyobrien",
+  "providerUrl": "https://github.com/mikeyobrien",
+  "agentUrl": "https://github.com/mikeyobrien/ralph-orchestrator",
+  "categories": [
+    "orchestration",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "agent-loops",
+    "coding-agents",
+    "rust",
+    "software-factory",
+    "multi-agent",
+    "autonomous-coding"
+  ],
+  "skills": [
+    {
+      "id": "run-autonomous-loops",
+      "name": "Run Autonomous Loops",
+      "description": "Executes hat-driven coding agent loops iteratively until completion criteria or iteration limits are reached."
+    },
+    {
+      "id": "plan-feature-specs",
+      "name": "Plan Feature Specs",
+      "description": "Generates structured requirements, design documents, and implementation plans before autonomous code execution."
+    },
+    {
+      "id": "verify-with-invariants",
+      "name": "Verify With Invariants",
+      "description": "Validates factory configurations and enforces SHA-256 locked black-box invariants with parallel read-only verifiers."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @ralph-orchestrator/ralph-cli"
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.916Z",
+  "updatedAt": "2027-01-01T00:38:40.916Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Web dashboard is in alpha and under active development; Homebrew formula is not published."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "memoh",
+  "name": "Memoh",
+  "slug": "memoh",
+  "description": "Provisions always-on cloud computers with filesystem, desktop, browser, and long-term memory for self-hosted or hosted multi-agent fleets.",
+  "providerName": "Felinics",
+  "providerUrl": "https://github.com/felinics",
+  "agentUrl": "https://memoh.ai/",
+  "categories": [
+    "infrastructure",
+    "orchestration"
+  ],
+  "tags": [
+    "agent-workspace",
+    "cloud-computer",
+    "multi-agent",
+    "long-term-memory",
+    "self-hosted",
+    "mcp"
+  ],
+  "skills": [
+    {
+      "id": "provision-agent-workspaces",
+      "name": "Provision Agent Workspaces",
+      "description": "Launches persistent cloud workspaces equipped with filesystem, desktop, browser, network, and long-term memory."
+    },
+    {
+      "id": "host-coding-agents",
+      "name": "Host Coding Agents",
+      "description": "Runs built-in BYOK agents or hosts Claude Code and Codex inside always-on workspaces with MCP tool access."
+    },
+    {
+      "id": "bridge-chat-channels",
+      "name": "Bridge Chat Channels",
+      "description": "Connects persistent agents to Telegram, Discord, Lark, WeChat, and web UI with scheduled background tasks."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://memoh.sh | sh"
+  },
+  "quickstartUrl": "https://docs.memoh.ai",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:40.999Z",
+  "updatedAt": "2027-01-01T00:38:40.999Z",
+  "pricing": "freemium",
+  "openSource": true,
+  "license": "AGPL-3.0",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ]
+}

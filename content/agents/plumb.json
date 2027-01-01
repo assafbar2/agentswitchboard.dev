@@ -1,0 +1,58 @@
+{
+  "id": "plumb",
+  "name": "Plumb",
+  "slug": "plumb",
+  "description": "Orchestrates multi-agent vulnerability research on authorized private software with isolated deployment, dynamic verification, and trace export.",
+  "providerName": "Exploit-Garbage",
+  "providerUrl": "https://github.com/Exploit-Garbage",
+  "agentUrl": "https://github.com/Exploit-Garbage/Plumb",
+  "categories": [
+    "security",
+    "autonomous-agents"
+  ],
+  "tags": [
+    "vulnerability-research",
+    "offensive-security",
+    "appsec",
+    "multi-agent",
+    "codex",
+    "reasoning-traces"
+  ],
+  "skills": [
+    {
+      "id": "orchestrate-vuln-audits",
+      "name": "Orchestrate isolated vulnerability audits",
+      "description": "Automates private lab deployment, bytecode or binary restoration, dynamic verification, and reproducible PoC generation over Codex CLI."
+    },
+    {
+      "id": "export-reasoning-traces",
+      "name": "Export lossless post-training traces",
+      "description": "Records structured multi-agent security reasoning trajectories in lossless formats suitable for SFT and DPO training datasets."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.362Z",
+  "updatedAt": "2027-01-01T00:38:41.362Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Strictly for authorized security auditing and research on software you own or have written permission to test in isolated labs.",
+    "Orchestrates Codex CLI and requires Python 3.13+ or Docker."
+  ]
+}

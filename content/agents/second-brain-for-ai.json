@@ -1,0 +1,58 @@
+{
+  "id": "second-brain-for-ai",
+  "name": "Second Brain for AI",
+  "slug": "second-brain-for-ai",
+  "description": "Self-hosts a shared MCP and REST memory layer on your own Cloudflare Workers account so Claude, ChatGPT, and Cursor recall the same notes.",
+  "providerName": "rahilp",
+  "providerUrl": "https://github.com/rahilp",
+  "agentUrl": "https://www.thesecondbrain.dev",
+  "categories": [
+    "memory-state",
+    "productivity"
+  ],
+  "tags": [
+    "cloudflare-workers",
+    "second-brain",
+    "shared-memory",
+    "mcp-server",
+    "semantic-search",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "store-cross-client-memories",
+      "name": "Save notes across AI clients",
+      "description": "Stores notes, decisions, and project context once in your own Cloudflare Worker so every connected MCP client reads the same record."
+    },
+    {
+      "id": "recall-semantic-memories",
+      "name": "Recall memories with source attribution",
+      "description": "Searches stored memories semantically and returns matching entries with original source attribution inside Claude, ChatGPT, or Cursor."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://github.com/rahilp/second-brain-cloudflare/wiki",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:41.284Z",
+  "updatedAt": "2027-01-01T00:38:41.284Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "MIT",
+  "deployment": [
+    "self-hosted",
+    "local"
+  ],
+  "limitations": [
+    "Requires your own Cloudflare account to host the Worker and persistent memory database."
+  ]
+}

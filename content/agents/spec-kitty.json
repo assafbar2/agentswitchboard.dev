@@ -1,0 +1,64 @@
+{
+  "id": "spec-kitty",
+  "name": "Spec Kitty",
+  "slug": "spec-kitty",
+  "description": "Coordinates spec-driven development and parallel AI coding agents across isolated Git worktrees with repo-native plans and review gates.",
+  "providerName": "Open Kitty",
+  "providerUrl": "https://github.com/open-kitty",
+  "agentUrl": "https://open-kitty.github.io/spec-kitty/",
+  "categories": [
+    "code-devtools",
+    "orchestration"
+  ],
+  "tags": [
+    "spec-driven-development",
+    "git-worktrees",
+    "coding-workflows",
+    "multi-agent",
+    "governance",
+    "cli"
+  ],
+  "skills": [
+    {
+      "id": "manage-spec-workflow",
+      "name": "Manage spec-to-merge workflows",
+      "description": "Tracks specifications, implementation plans, work packages, acceptance criteria, and merge decisions directly inside the Git repository."
+    },
+    {
+      "id": "isolate-parallel-worktrees",
+      "name": "Isolate parallel agent worktrees",
+      "description": "Assigns coding agents such as Claude Code, Codex, and Cursor to isolated Git worktrees so parallel tasks execute without branch conflicts."
+    },
+    {
+      "id": "enforce-review-gates",
+      "name": "Enforce human review gates",
+      "description": "Routes completed work packages through explicit accept, reject, and merge checkpoints with a repository audit trail."
+    }
+  ],
+  "authType": "none",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "pip",
+    "command": "pipx install --pip-args=\"--extra-index-url https://open-kitty.github.io/spec-kitty/simple/\" \"spec-kitty-cli==4.0.0\""
+  },
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "cli"
+  ],
+  "createdAt": "2027-01-01T00:38:41.162Z",
+  "updatedAt": "2027-01-01T00:38:41.162Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "EUPL-1.2",
+  "deployment": [
+    "local"
+  ],
+  "limitations": [
+    "Requires Python 3.11+; version 4.0 is distributed via the project GitHub release index rather than PyPI."
+  ]
+}

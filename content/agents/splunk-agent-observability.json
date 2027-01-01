@@ -1,0 +1,62 @@
+{
+  "id": "splunk-agent-observability",
+  "name": "Splunk Agent Observability",
+  "slug": "splunk-agent-observability",
+  "description": "Traces, evaluates, and guards production AI agents across SaaS or on-premises Splunk deployments via SDKs, REST API, and MCP.",
+  "providerName": "Splunk (Cisco)",
+  "providerUrl": "https://www.splunk.com",
+  "agentUrl": "https://www.splunk.com/en_us/products/agent-observability.html",
+  "categories": [
+    "code-devtools",
+    "infrastructure",
+    "security"
+  ],
+  "tags": [
+    "splunk",
+    "cisco",
+    "agent-observability",
+    "llm-evaluation",
+    "runtime-guardrails",
+    "mcp-server"
+  ],
+  "skills": [
+    {
+      "id": "distributed-agent-tracing",
+      "name": "Distributed Agent Tracing",
+      "description": "Captures multimodal traces, sessions, costs, and OpenTelemetry spans from Python, TypeScript, and major agent frameworks."
+    },
+    {
+      "id": "eval-experiments-and-tuning",
+      "name": "Eval Experiments and Tuning",
+      "description": "Runs out-of-the-box or custom LLM-as-a-judge evaluators, prompt experiments, and dataset workflows from IDEs or CI."
+    },
+    {
+      "id": "centralized-runtime-guardrails",
+      "name": "Centralized Runtime Guardrails",
+      "description": "Evaluates agent inputs and outputs via Agent Control rules to block prompt injections and PII leaks without redeploying."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "quickstartUrl": "https://agent-observability-docs.splunk.com/getting-started/quickstart",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T00:38:40.591Z",
+  "updatedAt": "2027-01-01T00:38:40.591Z",
+  "deployment": [
+    "hosted",
+    "self-hosted"
+  ],
+  "limitations": [
+    "MCP server endpoint is deployment-specific and requires a Splunk Agent Observability API key."
+  ]
+}

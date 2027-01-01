@@ -1,0 +1,64 @@
+{
+  "id": "clickhouse-loom",
+  "name": "ClickHouse Loom",
+  "slug": "clickhouse-loom",
+  "description": "Links persistent coding-agent memory, AST code graphs, docs, and run history on a self-hosted ClickHouse MCP server.",
+  "providerName": "ClickHouse",
+  "providerUrl": "https://clickhouse.com",
+  "agentUrl": "https://loom.clickhouse.com/docs",
+  "categories": [
+    "memory-state",
+    "code-devtools"
+  ],
+  "tags": [
+    "agent-memory",
+    "code-graph",
+    "context-plane",
+    "clickhouse",
+    "mcp-server",
+    "self-hosted"
+  ],
+  "skills": [
+    {
+      "id": "symbol-linked-memory",
+      "name": "Symbol-Linked Memory",
+      "description": "Stores lessons anchored to functions and files, tracks refactors automatically, and flags stale memories on code changes."
+    },
+    {
+      "id": "unified-code-and-doc-search",
+      "name": "Unified Code and Doc Search",
+      "description": "Queries a shared code index, documentation, decision records, and run history over MCP or HTTP API for coding agents."
+    }
+  ],
+  "authType": "bearer",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "install": {
+    "type": "binary",
+    "command": "curl -fsSL https://github.com/ClickHouse/loom/releases/latest/download/install.sh -o loom-install.sh && sh loom-install.sh && rm loom-install.sh"
+  },
+  "quickstartUrl": "https://loom.clickhouse.com/docs/features/integrations/mcp-clients",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.452Z",
+  "updatedAt": "2027-01-01T00:38:40.452Z",
+  "pricing": "open-source",
+  "openSource": true,
+  "license": "Apache-2.0",
+  "deployment": [
+    "local",
+    "self-hosted"
+  ],
+  "limitations": [
+    "Not an officially supported ClickHouse product."
+  ]
+}

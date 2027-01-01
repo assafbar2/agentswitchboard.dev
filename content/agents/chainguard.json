@@ -1,0 +1,63 @@
+{
+  "id": "chainguard",
+  "name": "Chainguard",
+  "slug": "chainguard",
+  "description": "Serves live container SBOMs, Wolfi package metadata, upstream EOL history, and platform APIs across seven hosted MCP servers.",
+  "providerName": "Chainguard",
+  "providerUrl": "https://www.chainguard.dev",
+  "agentUrl": "https://www.chainguard.dev/docs/platform/mcp-servers",
+  "categories": [
+    "security",
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "supply-chain-security",
+    "sbom",
+    "wolfi",
+    "container-security",
+    "mcp-server",
+    "oauth2"
+  ],
+  "skills": [
+    {
+      "id": "container-sbom-and-provenance",
+      "name": "Container SBOM and Provenance Lookup",
+      "description": "Retrieves live manifests, image configs, SBOMs, apko configs, and provenance for cgr.dev container references via MCP."
+    },
+    {
+      "id": "wolfi-package-and-eol-lookup",
+      "name": "Wolfi Package and EOL Lookup",
+      "description": "Queries Wolfi package replacements, melange build configs, and upstream release or end-of-life histories via MCP."
+    },
+    {
+      "id": "platform-iam-and-advisories",
+      "name": "Platform IAM and Advisories",
+      "description": "Reads Chainguard organization IAM, registry metadata, and security advisories over OAuth-authenticated Streamable HTTP."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "mcpEndpoint": "https://cgr.dev/mcp",
+  "status": "published",
+  "featured": false,
+  "verified": true,
+  "official": true,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "createdAt": "2027-01-01T00:38:40.582Z",
+  "updatedAt": "2027-01-01T00:38:40.582Z",
+  "pricing": "freemium",
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Product data MCP servers require OAuth 2.0 authentication against a Chainguard account."
+  ]
+}

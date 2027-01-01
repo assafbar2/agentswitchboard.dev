@@ -1,11 +1,11 @@
 {
   "id": "openpencil-zseven",
-  "name": "OpenPencil",
+  "name": "OP Studio",
   "slug": "openpencil-zseven",
   "description": "Generates and edits vector designs from text with agent teams on an AI-native canvas that has a built-in MCP server.",
   "providerName": "ZSeven-W",
   "providerUrl": "https://github.com/ZSeven-W",
-  "agentUrl": "https://op.zseven.tech",
+  "agentUrl": "https://github.com/ZSeven-W/op-studio",
   "categories": [
     "content-media",
     "code-devtools"
@@ -42,9 +42,10 @@
   "tier": "free",
   "discoveredBy": "manual",
   "accessMethods": [
+    "api",
     "mcp",
     "cli"
   ],
   "createdAt": "2026-11-20T17:42:21.699Z",
-  "updatedAt": "2026-11-20T17:42:21.699Z"
+  "updatedAt": "2027-01-01T00:38:45.071Z"
 }
