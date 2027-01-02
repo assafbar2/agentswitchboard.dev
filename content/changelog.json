@@ -1,5 +1,11 @@
 [
   {
+    "action": "added",
+    "slug": "samva",
+    "name": "Samva",
+    "date": "2027-01-02"
+  },
+  {
     "action": "removed",
     "slug": "unquant",
     "name": "Unquant",
