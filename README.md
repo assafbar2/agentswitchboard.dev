@@ -1,6 +1,6 @@
 # Agent Switchboard
 
-**The curated directory for the agentic web** — 1,260+ AI agents, MCP servers,
+**The curated directory for the agentic web** — 1,606 AI agents, MCP servers,
 and agentic tools across 56 tasks and 23 categories, with real API, MCP, CLI,
 or browser-extension access. Live at **[agentswitchboard.dev](https://agentswitchboard.dev)**.
 
