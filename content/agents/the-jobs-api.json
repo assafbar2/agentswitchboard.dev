@@ -1,0 +1,64 @@
+{
+  "id": "the-jobs-api",
+  "name": "The Jobs API",
+  "slug": "the-jobs-api",
+  "description": "Build job alerts and hiring dashboards across 59 countries. Search by role and location, read employer requirements and track changes with REST or MCP.",
+  "providerName": "Bookify Software Inc.",
+  "providerUrl": "https://thejobsapi.com",
+  "agentUrl": "https://thejobsapi.com/docs",
+  "categories": [
+    "data-analytics",
+    "research"
+  ],
+  "tags": [
+    "job-search",
+    "job-postings",
+    "labor-market",
+    "hiring-trends",
+    "job-alerts",
+    "recruiting"
+  ],
+  "skills": [
+    {
+      "id": "search-jobs",
+      "name": "Search job postings",
+      "description": "Find openings by role and location, then read the full posting to check requirements and get the application link."
+    },
+    {
+      "id": "sync-job-changes",
+      "name": "Sync job changes",
+      "description": "Update a job board by fetching new, modified and expired postings instead of downloading the whole feed again."
+    },
+    {
+      "id": "compare-hiring",
+      "name": "Compare hiring trends",
+      "description": "Compare daily job counts and weekly trends across the five markets in the public JSON datasets without an API key."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": false,
+  "supportsPushNotifications": false,
+  "pricing": "paid",
+  "pricingUrl": "https://thejobsapi.com/pricing",
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Full job search requires an account and uses the plan allowance. Coverage varies by endpoint.",
+    "The keyless statistics and weekly reports cover five markets."
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "mcp"
+  ],
+  "createdAt": "2027-01-01T20:00:00Z",
+  "updatedAt": "2027-01-01T20:00:00Z",
+  "mcpEndpoint": "https://api.thejobsapi.com/mcp",
+  "apiBaseUrl": "https://api.thejobsapi.com",
+  "quickstartUrl": "https://thejobsapi.com/docs/mcp"
+}
