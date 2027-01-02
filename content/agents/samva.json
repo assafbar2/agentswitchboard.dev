@@ -1,0 +1,94 @@
+{
+  "id": "samva",
+  "name": "Samva",
+  "slug": "samva",
+  "description": "Gives developers' AI agents email mailboxes to send messages and read replies through an API, CLI and hosted MCP server, with optional human approval rules.",
+  "providerName": "Arya Labs, Inc.",
+  "providerUrl": "https://samva.dev",
+  "agentUrl": "https://samva.dev/solutions/ai-agents",
+  "categories": [
+    "communication",
+    "infrastructure",
+    "code-devtools"
+  ],
+  "tags": [
+    "samva",
+    "email",
+    "agent-mailboxes",
+    "inbound-email",
+    "transactional-email",
+    "human-approval",
+    "whatsapp",
+    "remote-mcp"
+  ],
+  "skills": [
+    {
+      "id": "create-agent-mailboxes",
+      "name": "Create Agent Mailboxes",
+      "description": "Create email mailboxes for agents on the included samva.email address or on your own verified domain."
+    },
+    {
+      "id": "read-and-reply",
+      "name": "Read and Reply",
+      "description": "Read and search mailbox threads, reply in the same thread, or forward messages through the API, CLI or hosted MCP."
+    },
+    {
+      "id": "send-transactional-email",
+      "name": "Send Transactional Email",
+      "description": "Send and schedule email for applications using the REST API, TypeScript SDK, CLI or hosted MCP server."
+    },
+    {
+      "id": "human-approvals",
+      "name": "Review Agent Actions",
+      "description": "Set rules that allow mailbox sends and tool calls, refuse them, or hold them until a person approves or denies them."
+    },
+    {
+      "id": "scoped-keys",
+      "name": "Restrict Agent Access",
+      "description": "Give an agent a mailbox-scoped API key that reaches only selected mailboxes with the permissions you choose."
+    },
+    {
+      "id": "receive-events",
+      "name": "Receive Mailbox Events",
+      "description": "Receive events for incoming mail, deliveries, failures and approvals through signed webhooks or a resumable WebSocket stream."
+    },
+    {
+      "id": "whatsapp-messaging",
+      "name": "Message Over WhatsApp",
+      "description": "On paid plans, read and answer WhatsApp conversations from a connected WhatsApp Business number in a shared mailbox."
+    }
+  ],
+  "authType": "apiKey",
+  "supportsStreaming": true,
+  "supportsPushNotifications": true,
+  "pricing": "freemium",
+  "pricingUrl": "https://samva.dev/pricing",
+  "deployment": [
+    "hosted"
+  ],
+  "limitations": [
+    "Free plan: 1 mailbox, 500 sending credits a month and 100 emails a day; sending stops at the monthly allowance",
+    "WhatsApp requires a paid plan, starting with Starter at $9/month; Meta's fees are billed separately",
+    "Samva may review a new organization before its first send; new accounts start with lower daily sending limits",
+    "With send permission and no matching rule, an API key can send without approval; set approval rules to hold its sends"
+  ],
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "free",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "api",
+    "cli",
+    "mcp"
+  ],
+  "createdAt": "2027-01-02T08:44:58.000Z",
+  "updatedAt": "2027-01-02T08:44:58.000Z",
+  "mcpEndpoint": "https://mcp.samva.dev",
+  "install": {
+    "type": "npm",
+    "command": "npm install -g @samva/cli"
+  },
+  "quickstartUrl": "https://samva.dev/docs/mailboxes",
+  "apiBaseUrl": "https://api.samva.dev/v1"
+}
